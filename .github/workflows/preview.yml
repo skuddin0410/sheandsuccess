@@ -1,0 +1,87 @@
+name: Full preview (old vs new)
+
+# Builds the whole new site inside the runner (Postgres + CMS + website), imports everything from
+# sheandsuccess.ca READ-ONLY (articles, pages, authors, categories, images, site setup), then takes
+# screenshots of the same pages on the WordPress site and on the new site, and checks every
+# WordPress address on the new site. Nothing is written anywhere except the `preview-results` branch.
+# Start: push any commit to the `run-preview` branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: [run-preview]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: payload
+          POSTGRES_PASSWORD: payload
+          POSTGRES_DB: payload
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U payload" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://payload:payload@localhost:5432/payload
+      PAYLOAD_SECRET: preview-only-secret-0123456789abcdef0123456789
+      NEXT_PUBLIC_SERVER_URL: http://localhost:3000
+      NEXT_PUBLIC_SITE_URL: http://localhost:3001
+      WEBSITE_URL: http://localhost:3001
+      CMS_URL: http://localhost:3000
+      SITE_URL: http://localhost:3001
+      SITE_NOINDEX: 'true'
+      FORMS_SECRET: preview-forms-secret-0123456789abcdef0123456789
+      WP_BASE_URL: https://sheandsuccess.ca
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pnpm install --frozen-lockfile
+      - name: Database
+        run: pnpm migrate
+      - name: Import from WordPress (read-only, with images)
+        run: |
+          mkdir -p /tmp/out
+          pnpm import:wp --concurrency=8 2>&1 | tee /tmp/out/import.log | grep -vE "^\s+(download|blocked)" | tail -60
+      - name: Build CMS and website
+        run: |
+          pnpm --filter @sheandsuccess/cms build 2>&1 | tail -20
+          pnpm --filter @sheandsuccess/web build 2>&1 | tail -30
+      - name: Start
+        run: |
+          (cd apps/cms && nohup pnpm start > /tmp/out/cms.log 2>&1 &)
+          (cd apps/web && nohup pnpm start > /tmp/out/web.log 2>&1 &)
+          for i in $(seq 1 60); do curl -sf http://localhost:3001/ -o /dev/null && break; sleep 3; done
+          curl -s -o /dev/null -w "home %{http_code}\n" http://localhost:3001/
+      - name: Install Playwright
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i --no-save playwright@1.49.1 >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
+      - name: Compare old vs new
+        run: PW_DIR=/tmp/pw node .github/scripts/compare.mjs https://sheandsuccess.ca http://localhost:3001 /tmp/out 2>&1 | tail -40
+      - name: Database counts
+        if: always()
+        run: |
+          psql "$DATABASE_URL" -At -c "select 'posts', count(*) from posts union all select 'published posts', count(*) from posts where _status='published' union all select 'pages', count(*) from pages union all select 'categories', count(*) from categories union all select 'tags', count(*) from tags union all select 'authors', count(*) from authors union all select 'media', count(*) from media union all select 'directory cards', count(*) from directory_pages_items union all select 'posts without image', count(*) from posts where featured_image_id is null" > /tmp/out/counts.txt || true
+          cat /tmp/out/counts.txt
+      - name: Publish results
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cd /tmp/out
+          rm -rf .git
+          git init -q -b preview-results
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A; git commit -qm "preview $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" preview-results
