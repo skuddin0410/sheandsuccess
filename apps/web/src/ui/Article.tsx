@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 import type { Card, ChromeData, ListData, PostData } from '@sheandsuccess/shared'
 import { absolute } from '@/lib/seo'
-import { BlockHead, GridCard, SmallCard } from './Cards'
+import { BlockHead, CatLabel, GridCard, SmallCard, Thumb } from './Cards'
 import { CopyLink } from './Client'
 import { Icon } from './Icons'
 import { Crumbs } from './Site'
@@ -178,11 +178,12 @@ export function ListView({ d, query = '' }: { d: ListData; query?: string }) {
   return (
     <div className="wrap list-page">
       <Crumbs items={[{ label: 'Home', href: '/' }, { label: crumb }]} />
+      {d.kind === 'author' && d.author ? <h1 className="archive-head">Author: {d.author.name}</h1> : null}
       {d.kind === 'author' && d.author ? (
-        <div className="author-box">
+        <div className="author-box author-first">
           {d.author.avatar ? <img src={d.author.avatar.src} alt="" width={90} height={90} /> : null}
           <div>
-            <h1 className="author-name">{d.author.name}</h1>
+            <h2 className="author-name">{d.author.name}</h2>
             {d.author.bio ? <p>{d.author.bio}</p> : null}
           </div>
         </div>
@@ -193,7 +194,25 @@ export function ListView({ d, query = '' }: { d: ListData; query?: string }) {
         </h1>
       )}
       {d.description && d.kind !== 'author' ? <p className="archive-desc">{d.description}</p> : null}
-      {d.posts.length ? (
+      {d.posts.length && d.kind === 'author' ? (
+        <div className="large-list">
+          {d.posts.map((p, i) => (
+            <article key={p.id} className="card">
+              <Thumb c={p} ratio="16/9" sizes="(max-width: 900px) 100vw, 900px" eager={i === 0} />
+              <div className="card-body">
+                <CatLabel c={p} />
+                <h2 className="post-title t-md">
+                  <Link href={p.href}>{p.title}</Link>
+                </h2>
+                {p.excerpt ? <p className="excerpt">{p.excerpt}</p> : null}
+                <Link href={p.href} className="read-more">
+                  Read More
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      ) : d.posts.length ? (
         <div className="grid cols-3 archive-grid">
           {d.posts.map((p, i) => (
             <GridCard key={p.id} c={p} showCat excerpt titleSize="md" eager={i < 3} />
