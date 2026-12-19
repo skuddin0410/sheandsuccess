@@ -1,0 +1,33 @@
+name: Fetch site assets
+
+# READ-ONLY on WordPress. Downloads the fixed website files listed in .github/assets.txt (logo, favicons,
+# default share image) to the `assets` branch, to be copied into apps/web/public/assets.
+on:
+  workflow_dispatch:
+  push:
+    branches: [run-assets]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          mkdir -p /tmp/out
+          while read -r url name; do
+            [ -z "$url" ] && continue
+            curl -fsSL --max-time 60 -A "Mozilla/5.0 SheSuccessMigration/1.0" -o "/tmp/out/$name" "$url" && echo "ok $name" || echo "FAILED $name"
+          done < .github/assets.txt
+          ls -la /tmp/out
+      - name: Publish
+        run: |
+          cd /tmp/out
+          git init -q -b assets
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A; git commit -qm "site assets"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" assets

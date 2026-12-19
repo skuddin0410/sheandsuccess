@@ -29,8 +29,8 @@ export const htmlToText = (html: unknown): string =>
     .replace(/\s+/g, ' ')
     .trim()
 
-/** Minutes to read at ~230 words per minute (minimum 1). */
+/** Minutes to read, like the WordPress theme (SmartMag): words ÷ 200, rounded up (minimum 1). */
 export const readingMinutes = (text: string): number => {
   const words = text ? text.split(/\s+/).filter(Boolean).length : 0
-  return Math.max(1, Math.round(words / 230))
+  return Math.max(1, Math.ceil(words / 200))
 }

@@ -58,7 +58,8 @@ export const mediaUrl = (m: unknown, base: string, size?: Size): string => {
 }
 export const mediaAlt = (m: unknown): string => str(obj(m)?.alt)
 
-const TZ = 'America/Toronto'
+/** Dates are shown in the WordPress site's time zone (Settings › General), so they match the old site. */
+const TZ = process.env.SITE_TIMEZONE || 'Asia/Kolkata'
 const parts = (iso: unknown) => {
   const s = str(iso)
   if (!s) return null
