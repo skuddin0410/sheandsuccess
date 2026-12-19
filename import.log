@@ -1,0 +1,69 @@
+
+> sheandsuccess@ import:wp /home/runner/work/sheandsuccess/sheandsuccess
+> pnpm --filter @sheandsuccess/cms import:wp --concurrency=8
+
+
+> @sheandsuccess/cms@1.0.0 import:wp /home/runner/work/sheandsuccess/sheandsuccess/apps/cms
+> cross-env NODE_OPTIONS=--no-deprecation tsx --env-file-if-exists=.env src/scripts/import-wordpress.ts --concurrency=8
+
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+[12:25:36] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Importing from https://sheandsuccess.ca (read-only) (published only)
+Categories & tags
+  categories: 111
+  tags: 17
+Authors
+  authors: 10
+Posts
+  articles with their own MP3: 0
+  posts: 50 read, 50 saved, 0 errors (0.2 min)
+  posts: 100 read, 100 saved, 0 errors (0.5 min)
+  posts: 150 read, 150 saved, 0 errors (0.8 min)
+  posts: 200 read, 200 saved, 0 errors (1.0 min)
+  posts: 250 read, 250 saved, 0 errors (1.2 min)
+  posts: 300 read, 300 saved, 0 errors (1.5 min)
+    download 404: https://sheandsuccess.ca/wp-content/uploads/2026/04/16B07D67-D80C-4D41-A97E-50A04370D084-1.jpeg
+    download 404: https://sheandsuccess.ca/wp-content/uploads/2026/04/51365F93-7F55-4B06-A2BA-AB3D9E38752B-1.jpg
+    download 404: https://sheandsuccess.ca/wp-content/uploads/2026/04/392DC60E-72DF-4780-AFE1-DFDFBAF3CA27-1.jpeg
+  posts: 350 read, 350 saved, 0 errors (1.8 min)
+  posts: 400 read, 400 saved, 0 errors (2.0 min)
+  posts: 450 read, 450 saved, 0 errors (2.3 min)
+  posts: 500 read, 500 saved, 0 errors (2.6 min)
+  posts: 517 read, 517 saved, 0 errors (2.7 min)
+  posts: 517
+Pages
+  pages: 25
+Site setup (menus, homepage, settings, designed pages, resources & partners)
+  menu: 9 items
+  site settings
+  homepage: 12 sections
+  page /about-us/: 10 sections
+  page /podcast/: 5 sections
+  page /subscription/: 1 sections
+  page /contact-us/: 1 sections
+  /alberta/: 22 cards
+  /british-columbia/: 21 cards
+  /manitoba/: 20 cards
+  /new-brunswick/: 20 cards
+  /newfoundland-and-labrador/: 20 cards
+  /northwest-territories/: 19 cards
+  /nova-scotia/: 20 cards
+  /nunavut/: 20 cards
+  /ontario/: 22 cards
+  /prince-edward-island/: 20 cards
+  /quebec/: 21 cards
+  /saskatchewan/: 20 cards
+  /yukon/: 19 cards
+  /media-partners/: 6 cards
+  /strategic-partners/: 7 cards
+
+Done in 218s {
+  categories: 111,
+  media: 1105,
+  authors: 10,
+  bodyImages: 515,
+  posts: 517,
+  pages: 25
+}

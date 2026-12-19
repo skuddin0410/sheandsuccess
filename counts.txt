@@ -1,0 +1,9 @@
+posts|517
+published posts|517
+pages|25
+categories|111
+tags|17
+authors|10
+media|1105
+directory cards|277
+posts without image|1

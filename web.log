@@ -1,0 +1,10 @@
+
+> @sheandsuccess/web@1.0.0 start /home/runner/work/sheandsuccess/sheandsuccess/apps/web
+> next start -p 3001
+
+   ▲ Next.js 15.5.28
+   - Local:        http://localhost:3001
+   - Network:      http://10.1.0.138:3001
+
+ ✓ Starting...
+ ✓ Ready in 375ms

@@ -1,0 +1,5 @@
+WordPress addresses checked: 680
+OK (200): 679
+Redirect: 1
+Broken: 0
+

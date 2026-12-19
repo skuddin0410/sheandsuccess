@@ -1,0 +1,11 @@
+
+> @sheandsuccess/cms@1.0.0 start /home/runner/work/sheandsuccess/sheandsuccess/apps/cms
+> cross-env NODE_OPTIONS=--no-deprecation next start -p 3000
+
+   ▲ Next.js 15.5.28
+   - Local:        http://localhost:3000
+   - Network:      http://10.1.0.138:3000
+
+ ✓ Starting...
+ ✓ Ready in 421ms
+[12:30:03] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
