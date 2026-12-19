@@ -1,0 +1,487 @@
+[
+ {
+  "id": 10,
+  "name": "Ashley Drew",
+  "url": "",
+  "description": "Ashley Drew is an award-winning marketing leader with more than 15 years of experience. She connects audiences through strategic full-funnel digital marketing strategies that accelerate revenue growth and elevate brand performance. She leads a high-performing team of digital professionals in executing innovative content, SEO/SEM, CRO, and demand generation strategies. Ashley is passionate about building creative, data-driven marketing strategies that turn every customer interaction into a measurable driver of growth and engagement while leading and growing teams by coaching, inspiring and mentoring.",
+  "link": "https://sheandsuccess.ca/author/ashley-drew/",
+  "slug": "ashley-drew",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-24x24.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-48x48.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-96x96.jpg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-24x24.jpg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-32x32.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-48x48.jpg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-64x64.jpg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-95x95.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-96x96.jpg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-190x190.jpg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-192x192.jpg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4-300x300.jpg",
+   "media_id": 8651,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/10/cropped-bec4fe63-a620-4ca4-a3bb-962f0fddc8c4.jpg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/10",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "name": "FEGC Canada",
+  "url": "",
+  "description": "FEGC promeut l’égalité pour les femmes et leur pleine participation à la vie économique, sociale et démocratique du Canada.",
+  "link": "https://sheandsuccess.ca/author/fegc-canada/",
+  "slug": "fegc-canada",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-24x24.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-48x48.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-96x96.jpg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-24x24.jpg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-32x32.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-48x48.jpg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-64x64.jpg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-95x95.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-96x96.jpg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-190x190.jpg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-192x192.jpg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-300x300.jpg",
+   "media_id": 5627,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11.jpg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/4",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "name": "Francesca Pellegrino",
+  "url": "",
+  "description": "Francesca Pellegrino is the Founder and CEO of Pellegrino Events, an award-winning boutique\r\nevent planning company based in Toronto. With over a decade of experience in the hospitality\r\nindustry, Francesca built her career from the ground up, beginning as a host before advancing\r\ninto roles including Guest Experience Manager, Operations Manager, and General Manager.\r\nThroughout her journey, she developed a deep understanding of customer service, event\r\nexecution, team leadership, and the importance of creating memorable guest experiences.\r\nHer years in hospitality allowed her to build an extensive professional network, gain invaluable\r\nindustry insight, and learn the nuances that separate exceptional events from ordinary ones.\r\nToday, Francesca brings that expertise to every celebration she plans through Pellegrino Events,\r\nwhere her commitment to personalized service, attention to detail, and client relationships has\r\nhelped establish the company as one of Toronto's most trusted event planning firms.",
+  "link": "https://sheandsuccess.ca/author/francesca-pellegrino/",
+  "slug": "francesca-pellegrino",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-24x24.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-48x48.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-96x96.jpg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-24x24.jpg",
+   "28": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-28x28.jpg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-32x32.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-48x48.jpg",
+   "56": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-56x56.jpg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-64x64.jpg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-95x95.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-96x96.jpg",
+   "128": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-128x128.jpg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-190x190.jpg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-192x192.jpg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854-300x300.jpg",
+   "media_id": 7813,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/07/cropped-IMG_3854.jpg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/8",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "name": "Kripa Anand",
+  "url": "https://sheandsuccess.ca/",
+  "description": "Kripa Anand is the Founder &amp; Editor of She &amp; Success Business Magazine, an entrepreneur, journalist and national podcast host who brings a founder’s vision and a journalist’s curiosity to business media. She also drives media relations, partnerships and sponsorships at the CanadianSME Media Network, building relationships that connect businesses, brands and communities.\nWith a background in television journalism, radio broadcasting and public relations, Kripa combines editorial insight, an engaging on-air presence and commercial perspective. Her work centres on strengthening Canada’s small business community through education, practical resources, visibility and opportunities for growth, while developing B2B connections across Canada and North America.\nHer involvement with the She &amp; Success Foundation and the Small Business Foundation extends that commitment to curating national resources and opportunity. A central focus of her work is advancing women in business—creating platforms where their expertise is recognized, their stories reach wider audiences and their ambitions find meaningful support.",
+  "link": "https://sheandsuccess.ca/author/skuddin0410gmail-com/",
+  "slug": "skuddin0410gmail-com",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-24x24.jpeg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-48x48.jpeg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-96x96.jpeg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "22": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-22x22.jpeg",
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-24x24.jpeg",
+   "26": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-26x26.jpeg",
+   "28": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-28x28.jpeg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-32x32.jpeg",
+   "44": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-44x44.jpeg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-48x48.jpeg",
+   "52": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-52x52.jpeg",
+   "56": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-56x56.jpeg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-64x64.jpeg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-95x95.jpeg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-96x96.jpeg",
+   "128": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-128x128.jpeg",
+   "148": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-148x148.jpeg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-190x190.jpeg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-192x192.jpeg",
+   "296": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-296x296.jpeg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-300x300.jpeg",
+   "media_id": 3932,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1.jpeg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": true,
+  "elementor_introduction": {
+   "ai-get-started-announcement": true,
+   "globals_introduction": true,
+   "aioseo-introduction": true,
+   "upload_json_warning_generic_message": true,
+   "e-editor-one-notice-pointer": true
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/1",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "name": "Lindsey Martin",
+  "url": "",
+  "description": "Lindsey Martin is the Manager of SMB Retention at Purolator, where she leads strategic initiatives to strengthen customer loyalty and engagement. With a focus on integrated digital retention strategies, Lindsey helps small businesses navigate shifting market dynamics through data-driven insights and personalized experiences. She is passionate about empowering SMBs to thrive by aligning promotional efforts with behavioural trends and operational realities.",
+  "link": "https://sheandsuccess.ca/author/lindsey-martin/",
+  "slug": "lindsey-martin",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-24x24.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-48x48.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-96x96.jpg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-24x24.jpg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-32x32.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-48x48.jpg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-64x64.jpg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-95x95.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-96x96.jpg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-190x190.jpg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-192x192.jpg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2-300x300.jpg",
+   "media_id": 7997,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/07/square-image-2.jpg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/9",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "name": "Maheen Bari",
+  "url": "",
+  "description": "Maheen is the Senior Media Manager at She &amp; Success Business Magazine, bringing hands-on experience in media, interviews, and campaigns.",
+  "link": "https://sheandsuccess.ca/author/maheen-bari/",
+  "slug": "maheen-bari",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-24x24.jpeg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-48x48.jpeg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-96x96.jpeg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-24x24.jpeg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-32x32.jpeg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-48x48.jpeg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-64x64.jpeg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-95x95.jpeg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-96x96.jpeg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-190x190.jpeg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-192x192.jpeg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683-300x300.jpeg",
+   "media_id": 5643,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/02/cropped-69754e2177b298a096971807_relume-721683.jpeg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/5",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "name": "SK Uddin",
+  "url": "",
+  "description": "As the founder of CanadianSME Small Business Magazine, SK Uddin brings a wealth of knowledge and passion for the Canadian SME landscape. His experience in providing valuable insights into business tools, trends, and success stories makes him a compelling host who understands the needs and challenges of entrepreneurs. He also brings his expertise from organizing the annual Small Business Summit and Small Business Expo, further enriching the podcast’s content with real-world perspectives on collaboration and growth.",
+  "link": "https://sheandsuccess.ca/author/sk-uddin/",
+  "slug": "sk-uddin",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-24x24.png",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-48x48.png",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-96x96.png"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-24x24.png",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-32x32.png",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-48x48.png",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-64x64.png",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-95x95.png",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-96x96.png",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-190x190.png",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-192x192.png",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2-300x300.png",
+   "media_id": 6379,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/04/image-2.png",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/7",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "name": "Tricia Chapman",
+  "url": "",
+  "description": "Tricia Chapman is Senior Director, Sales Effectiveness &amp; SMB at Purolator, where she leads initiatives that drive sales performance, customer growth, and small business success. A results-driven leader with extensive experience in sales, customer experience, and business transformation, Tricia is known for her collaborative leadership style and passion for developing people. She has built high-performing teams that consistently deliver customer-focused solutions and strategic growth. A strong advocate for empowering others, Tricia is committed to fostering an inclusive environment where individuals are encouraged to challenge themselves, grow their careers, and achieve their full potential.",
+  "link": "https://sheandsuccess.ca/author/tricia-chapman/",
+  "slug": "tricia-chapman",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-24x24.png",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-48x48.png",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-96x96.png"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-24x24.png",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-32x32.png",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-48x48.png",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-64x64.png",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-95x95.png",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-96x96.png",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-190x190.png",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-192x192.png",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1-300x300.png",
+   "media_id": 8957,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/11/cropped-Tricia-Headshot-Update1.png",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/11",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "name": "WAGE Canada",
+  "url": "",
+  "description": "WAGE promotes equality for women and their full participation in the economic, social and democratic life of Canada.",
+  "link": "https://sheandsuccess.ca/author/wage-canada/",
+  "slug": "wage-canada",
+  "avatar_urls": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-24x24.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-48x48.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-96x96.jpg"
+  },
+  "meta": [],
+  "simple_local_avatar": {
+   "24": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-24x24.jpg",
+   "32": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-32x32.jpg",
+   "48": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-48x48.jpg",
+   "64": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-64x64.jpg",
+   "95": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-95x95.jpg",
+   "96": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-96x96.jpg",
+   "190": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-190x190.jpg",
+   "192": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-192x192.jpg",
+   "300": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11-300x300.jpg",
+   "media_id": 5627,
+   "full": "https://sheandsuccess.ca/wp-content/uploads/2026/02/Untitled-design-11.jpg",
+   "blog_id": 1
+  },
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/3",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "name": "Wireless PnC",
+  "url": "",
+  "description": "",
+  "link": "https://sheandsuccess.ca/author/wireless-pnc/",
+  "slug": "wireless-pnc",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/63c51e6af29c2bed466cff59ac0bb65641733f9ee96cba7633bf363ee55af56b?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/63c51e6af29c2bed466cff59ac0bb65641733f9ee96cba7633bf363ee55af56b?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/63c51e6af29c2bed466cff59ac0bb65641733f9ee96cba7633bf363ee55af56b?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "simple_local_avatar": null,
+  "amp_review_panel_dismissed_for_template_mode": "",
+  "amp_dev_tools_enabled": false,
+  "elementor_introduction": "",
+  "_links": {
+   "self": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users/6",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sheandsuccess.ca/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ }
+]

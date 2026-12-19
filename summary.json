@@ -1,0 +1,1026 @@
+{
+ "base": "https://sheandsuccess.ca",
+ "started": "2026-12-19T11:26:41.792Z",
+ "collections": {
+  "posts": {
+   "total": 517,
+   "saved": 517
+  },
+  "pages": {
+   "total": 25,
+   "saved": 25
+  },
+  "categories": {
+   "total": 111,
+   "saved": 111
+  },
+  "tags": {
+   "total": 17,
+   "saved": 17
+  },
+  "users": {
+   "total": 10,
+   "saved": 10
+  },
+  "media": {
+   "total": 1515,
+   "saved": 1509
+  },
+  "type-elementor_snippet": {
+   "total": 0,
+   "saved": 0
+  },
+  "type-elementskit_content": {
+   "total": 0,
+   "saved": 0
+  },
+  "type-elementskit_template": {
+   "total": 0,
+   "saved": 0
+  }
+ },
+ "pages": [
+  {
+   "key": "home",
+   "url": "https://sheandsuccess.ca/",
+   "title": "She & Success | Empowering Women Entrepreneurs & Leaders",
+   "height": 13131,
+   "css": 25,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Lora, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(62, 60, 61)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(236, 236, 236)",
+    "rgb(128, 127, 130)"
+   ]
+  },
+  {
+   "key": "page-media-partners",
+   "url": "https://sheandsuccess.ca/media-partners/",
+   "title": "Media Partners - She & Success Business Magazine",
+   "height": 3146,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-strategic-partners",
+   "url": "https://sheandsuccess.ca/strategic-partners/",
+   "title": "Strategic Partners - She & Success Business Magazine",
+   "height": 3771,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-northwest-territories",
+   "url": "https://sheandsuccess.ca/northwest-territories/",
+   "title": "Northwest Territories - She & Success Business Magazine",
+   "height": 6491,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-yukon",
+   "url": "https://sheandsuccess.ca/yukon/",
+   "title": "Yukon - She & Success Business Magazine",
+   "height": 6491,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-prince-edward-island",
+   "url": "https://sheandsuccess.ca/prince-edward-island/",
+   "title": "Prince Edward Island - She & Success Business Magazine",
+   "height": 6813,
+   "css": 25,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif",
+    "Montserrat, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(150, 109, 17)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-nunavut",
+   "url": "https://sheandsuccess.ca/nunavut/",
+   "title": "Nunavut - She & Success Business Magazine",
+   "height": 6805,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-newfoundland-and-labrador",
+   "url": "https://sheandsuccess.ca/newfoundland-and-labrador/",
+   "title": "Newfoundland and Labrador - She & Success Business Magazine",
+   "height": 6805,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-manitoba",
+   "url": "https://sheandsuccess.ca/manitoba/",
+   "title": "Manitoba - She & Success Business Magazine",
+   "height": 6805,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-british-columbia",
+   "url": "https://sheandsuccess.ca/british-columbia/",
+   "title": "British Columbia - She & Success Business Magazine",
+   "height": 7119,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-nova-scotia",
+   "url": "https://sheandsuccess.ca/nova-scotia/",
+   "title": "Nova Scotia - She & Success Business Magazine",
+   "height": 6805,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-saskatchewan",
+   "url": "https://sheandsuccess.ca/saskatchewan/",
+   "title": "Saskatchewan - She & Success Business Magazine",
+   "height": 6805,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-new-brunswick",
+   "url": "https://sheandsuccess.ca/new-brunswick/",
+   "title": "New Brunswick - She & Success Business Magazine",
+   "height": 6835,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-quebec",
+   "url": "https://sheandsuccess.ca/quebec/",
+   "title": "Quebec - She & Success Business Magazine",
+   "height": 7089,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-ontario",
+   "url": "https://sheandsuccess.ca/ontario/",
+   "title": "Ontario - She & Success Business Magazine",
+   "height": 7459,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-alberta",
+   "url": "https://sheandsuccess.ca/alberta/",
+   "title": "Alberta - She & Success Business Magazine",
+   "height": 7403,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Lora, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-digital-marketing",
+   "url": "https://sheandsuccess.ca/digital-marketing/",
+   "title": "Digital Marketing - She & Success Business Magazine",
+   "height": 2661,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Outfit, sans-serif",
+    "\"Red Hat Display\", sans-serif",
+    "Montserrat, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(161, 87, 32)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-digital-marketing-2",
+   "url": "https://sheandsuccess.ca/digital-marketing-2/",
+   "title": "Digital Marketing 2 - She & Success Business Magazine",
+   "height": 3966,
+   "css": 34,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "\"Red Hat Display\", sans-serif",
+    "Fraunces, sans-serif",
+    "Montserrat, sans-serif",
+    "Figtree, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(237, 50, 55)",
+    "rgb(18, 32, 53)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-subscription",
+   "url": "https://sheandsuccess.ca/subscription/",
+   "title": "Subscription - She & Success Business Magazine",
+   "height": 1573,
+   "css": 26,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Montserrat, sans-serif",
+    "Outfit, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(161, 87, 32)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-podcast",
+   "url": "https://sheandsuccess.ca/podcast/",
+   "title": "Podcast - She & Success Business Magazine",
+   "height": 5194,
+   "css": 31,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Lora, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Outfit, sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-terms-of-use",
+   "url": "https://sheandsuccess.ca/terms-of-use/",
+   "title": "Terms of Use - She & Success Business Magazine",
+   "height": 3609,
+   "css": 21,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Montserrat, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-privacy-policy",
+   "url": "https://sheandsuccess.ca/privacy-policy/",
+   "title": "Privacy Policy - She & Success Business Magazine",
+   "height": 2958,
+   "css": 21,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Montserrat, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-about-us",
+   "url": "https://sheandsuccess.ca/about-us/",
+   "title": "About Us - She & Success Business Magazine",
+   "height": 7449,
+   "css": 31,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Lora, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Outfit, sans-serif",
+    "\"Red Hat Display\", sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(62, 60, 61)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-contact-us",
+   "url": "https://sheandsuccess.ca/contact-us/",
+   "title": "Contact Us - She & Success Business Magazine",
+   "height": 2444,
+   "css": 24,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Lora, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(62, 60, 61)",
+    "rgb(105, 114, 125)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "page-homepage-2",
+   "url": "https://sheandsuccess.ca/",
+   "title": "She & Success | Empowering Women Entrepreneurs & Leaders",
+   "height": 13131,
+   "css": 25,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Lora, sans-serif",
+    "\"Cormorant Garamond\", sans-serif",
+    "Jost, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(62, 60, 61)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(236, 236, 236)",
+    "rgb(128, 127, 130)"
+   ]
+  },
+  {
+   "key": "page-home",
+   "url": "https://sheandsuccess.ca/home/",
+   "title": "Home - She & Success Business Magazine",
+   "height": 822,
+   "css": 18,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "post-latest",
+   "url": "https://sheandsuccess.ca/the-courage-to-be-heard-julie-blue-on-voice-creativity-and-connection/",
+   "title": "The Courage to Be Heard: Julie Blue on Voice, Creativity and Connection - She & Success Business Magazine",
+   "height": 7558,
+   "css": 16,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Arial, system-ui, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(138, 138, 138)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(26, 109, 212)",
+    "rgb(85, 172, 239)",
+    "rgb(2, 102, 154)",
+    "rgb(35, 199, 97)",
+    "rgb(34, 36, 51)",
+    "rgb(153, 153, 153)",
+    "rgb(247, 247, 247)",
+    "rgb(193, 53, 132)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "category-email-interview",
+   "url": "https://sheandsuccess.ca/category/email-interview/",
+   "title": "Email Interview - She & Success Business Magazine",
+   "height": 2892,
+   "css": 16,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Arial, system-ui, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(138, 138, 138)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(80, 80, 80)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "category-podcast",
+   "url": "https://sheandsuccess.ca/category/podcast/",
+   "title": "Podcast - She & Success Business Magazine",
+   "height": 2892,
+   "css": 16,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Arial, system-ui, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(138, 138, 138)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(80, 80, 80)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "author-sk-uddin",
+   "url": "https://sheandsuccess.ca/author/sk-uddin/",
+   "title": "SK Uddin - She & Success Business Magazine",
+   "height": 11734,
+   "css": 16,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Arial, system-ui, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(138, 138, 138)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(80, 80, 80)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "search",
+   "url": "https://sheandsuccess.ca/?s=women",
+   "title": "women - She & Success Business Magazine",
+   "height": 4266,
+   "css": 16,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Arial, system-ui, sans-serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(138, 138, 138)",
+    "rgb(62, 60, 61)",
+    "rgb(128, 127, 130)",
+    "rgb(80, 80, 80)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  },
+  {
+   "key": "not-found",
+   "url": "https://sheandsuccess.ca/this-page-does-not-exist-xyz/",
+   "title": "Page not found – She & Success Business Magazine",
+   "height": 1227,
+   "css": 16,
+   "fonts": [
+    "\"Times New Roman\"",
+    "\"Cormorant Garamond\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "ts-icons",
+    "Lora, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Jost, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "Georgia, Times, serif"
+   ],
+   "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(22, 22, 22)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(193, 145, 26)",
+    "rgb(240, 240, 240)",
+    "rgb(221, 221, 221)",
+    "rgb(62, 60, 61)",
+    "rgb(192, 192, 192)",
+    "rgb(15, 15, 17)",
+    "rgba(255, 255, 255, 0.12)",
+    "rgb(236, 236, 236)"
+   ]
+  }
+ ],
+ "errors": [],
+ "finished": "2026-12-19T11:40:01.576Z"
+}

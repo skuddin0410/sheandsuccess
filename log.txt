@@ -1,0 +1,112 @@
+posts: 517 saved (X-WP-Total 517)
+pages: 25 saved (X-WP-Total 25)
+categories: 111 saved (X-WP-Total 111)
+tags: 17 saved (X-WP-Total 17)
+users: 10 saved (X-WP-Total 10)
+media: 1509 saved (X-WP-Total 1515)
+type-elementor_snippet: 0 saved (X-WP-Total 0)
+type-elementskit_content: 0 saved (X-WP-Total 0)
+type-elementskit_template: 0 saved (X-WP-Total 0)
+captured home desktop
+captured home mobile
+captured page-media-partners desktop
+captured page-media-partners mobile
+captured page-strategic-partners desktop
+captured page-strategic-partners mobile
+captured page-northwest-territories desktop
+captured page-northwest-territories mobile
+captured page-yukon desktop
+captured page-yukon mobile
+captured page-prince-edward-island desktop
+captured page-prince-edward-island mobile
+captured page-nunavut desktop
+captured page-nunavut mobile
+captured page-newfoundland-and-labrador desktop
+captured page-newfoundland-and-labrador mobile
+captured page-manitoba desktop
+captured page-manitoba mobile
+captured page-british-columbia desktop
+captured page-british-columbia mobile
+captured page-nova-scotia desktop
+captured page-nova-scotia mobile
+captured page-saskatchewan desktop
+captured page-saskatchewan mobile
+captured page-new-brunswick desktop
+captured page-new-brunswick mobile
+captured page-quebec desktop
+captured page-quebec mobile
+captured page-ontario desktop
+captured page-ontario mobile
+captured page-alberta desktop
+captured page-alberta mobile
+captured page-digital-marketing desktop
+captured page-digital-marketing mobile
+captured page-digital-marketing-2 desktop
+captured page-digital-marketing-2 mobile
+captured page-subscription desktop
+captured page-subscription mobile
+captured page-podcast desktop
+captured page-podcast mobile
+captured page-terms-of-use desktop
+captured page-terms-of-use mobile
+captured page-privacy-policy desktop
+captured page-privacy-policy mobile
+captured page-about-us desktop
+captured page-about-us mobile
+captured page-contact-us desktop
+captured page-contact-us mobile
+captured page-homepage-2 desktop
+captured page-homepage-2 mobile
+captured page-home desktop
+captured page-home mobile
+captured post-latest desktop
+captured post-latest mobile
+captured category-email-interview desktop
+captured category-email-interview mobile
+captured category-podcast desktop
+captured category-podcast mobile
+captured author-sk-uddin desktop
+captured author-sk-uddin mobile
+captured search desktop
+captured search mobile
+captured not-found desktop
+captured not-found mobile
+{
+ "posts": {
+  "total": 517,
+  "saved": 517
+ },
+ "pages": {
+  "total": 25,
+  "saved": 25
+ },
+ "categories": {
+  "total": 111,
+  "saved": 111
+ },
+ "tags": {
+  "total": 17,
+  "saved": 17
+ },
+ "users": {
+  "total": 10,
+  "saved": 10
+ },
+ "media": {
+  "total": 1515,
+  "saved": 1509
+ },
+ "type-elementor_snippet": {
+  "total": 0,
+  "saved": 0
+ },
+ "type-elementskit_content": {
+  "total": 0,
+  "saved": 0
+ },
+ "type-elementskit_template": {
+  "total": 0,
+  "saved": 0
+ }
+}
+errors: 0
