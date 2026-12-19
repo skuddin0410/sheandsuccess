@@ -1539,7 +1539,7 @@ button {
 }
 @media (max-width: 767px) {
   .post-content-wrap {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .share-float {
     display: none;
@@ -1689,4 +1689,10 @@ button {
 .author-box p {
   font-size: 13px;
   color: var(--excerpt);
+}
+
+.main-col,
+.home-main,
+.entry-content {
+  min-width: 0;
 }
