@@ -1,0 +1,36 @@
+{
+  "name": "sheandsuccess",
+  "private": true,
+  "description": "She & Success: public website (Next.js) and CMS (Payload) in one repo, backed by Supabase",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:cms": "pnpm --filter @sheandsuccess/cms dev",
+    "dev:web": "pnpm --filter @sheandsuccess/web dev",
+    "build": "turbo run build",
+    "build:cms": "pnpm --filter @sheandsuccess/cms build",
+    "build:web": "pnpm --filter @sheandsuccess/web build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "migrate": "pnpm --filter @sheandsuccess/cms migrate",
+    "import:wp": "pnpm --filter @sheandsuccess/cms import:wp",
+    "generate": "pnpm --filter @sheandsuccess/cms generate:types && pnpm --filter @sheandsuccess/cms generate:importmap"
+  },
+  "devDependencies": {
+    "turbo": "2.5.8",
+    "typescript": "5.7.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["sharp", "esbuild", "unrs-resolver"],
+    "overrides": {
+      "dompurify": "3.4.17",
+      "sharp": "0.35.5",
+      "postcss": "8.5.31",
+      "happy-dom": "^21.0.4"
+    }
+  }
+}

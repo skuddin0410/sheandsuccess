@@ -1,0 +1,2714 @@
+{
+ "navigation": {
+  "items": [
+   {
+    "label": "Home",
+    "href": "/"
+   },
+   {
+    "label": "About Us",
+    "href": "/about-us/"
+   },
+   {
+    "label": "Industry",
+    "href": "/category/industry/",
+    "children": [
+     {
+      "label": "Women in Entrepreneurship",
+      "href": "/category/industry/women-in-entrepreneurship/"
+     },
+     {
+      "label": "Women in Tech",
+      "href": "/category/industry/women-in-tech/"
+     },
+     {
+      "label": "Women in Finance & Wealth",
+      "href": "/category/industry/women-in-finance-wealth/"
+     },
+     {
+      "label": "Women in Real Estate",
+      "href": "/category/industry/women-in-real-estate/"
+     },
+     {
+      "label": "Women in E-Commerce / Retail / Beauty",
+      "href": "/category/industry/women-in-e-commerce-retail-beauty/"
+     },
+     {
+      "label": "Women in Healthcare & Wellness",
+      "href": "/category/industry/women-in-healthcare-wellness/"
+     },
+     {
+      "label": "Women in Media, PR & Creative",
+      "href": "/category/industry/women-in-media-pr-creative/"
+     },
+     {
+      "label": "Women in Professional Services",
+      "href": "/category/industry/women-in-professional-services/"
+     },
+     {
+      "label": "Women in Logistics / Trades / Transport",
+      "href": "/category/industry/women-in-logistics-trades-transport/"
+     },
+     {
+      "label": "Women in Sustainability & Clean Energy",
+      "href": "/category/industry/women-in-sustainability-clean-energy/"
+     }
+    ]
+   },
+   {
+    "label": "Podcast",
+    "href": "/podcast/"
+   },
+   {
+    "label": "Partners",
+    "href": "/media-partners/",
+    "children": [
+     {
+      "label": "Media Partners",
+      "href": "/media-partners/"
+     },
+     {
+      "label": "Strategic Partners",
+      "href": "/strategic-partners/"
+     }
+    ]
+   },
+   {
+    "label": "Interviews",
+    "href": "/category/email-interview/"
+   },
+   {
+    "label": "Latest News",
+    "href": "/category/latest-news/"
+   },
+   {
+    "label": "Resources",
+    "href": "/ontario/",
+    "children": [
+     {
+      "label": "Alberta",
+      "href": "/alberta/"
+     },
+     {
+      "label": "British Columbia",
+      "href": "/british-columbia/"
+     },
+     {
+      "label": "Manitoba",
+      "href": "/manitoba/"
+     },
+     {
+      "label": "Newfoundland and Labrador",
+      "href": "/newfoundland-and-labrador/"
+     },
+     {
+      "label": "New Brunswick",
+      "href": "/new-brunswick/"
+     },
+     {
+      "label": "Northwest Territories",
+      "href": "/northwest-territories/"
+     },
+     {
+      "label": "Nova Scotia",
+      "href": "/nova-scotia/"
+     },
+     {
+      "label": "Nunavut",
+      "href": "/nunavut/"
+     },
+     {
+      "label": "Ontario",
+      "href": "/ontario/"
+     },
+     {
+      "label": "Prince Edward Island",
+      "href": "/prince-edward-island/"
+     },
+     {
+      "label": "Quebec",
+      "href": "/quebec/"
+     },
+     {
+      "label": "Saskatchewan",
+      "href": "/saskatchewan/"
+     },
+     {
+      "label": "Yukon",
+      "href": "/yukon/"
+     }
+    ]
+   },
+   {
+    "label": "Contact Us",
+    "href": "/contact-us/"
+   }
+  ]
+ },
+ "settings": {
+  "siteName": "She & Success Business Magazine",
+  "tagline": "Empowering Women Entrepreneurs & Leaders",
+  "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/Business-Magazine-2.png",
+  "social": {
+   "facebook": "https://www.facebook.com/sheandsuccessbusinessmagazine/",
+   "x": "https://x.com/shesuccessmag",
+   "instagram": "https://www.instagram.com/sheandsuccess_businessmagazine/",
+   "linkedin": "https://www.linkedin.com/company/she-and-success-business-magazine"
+  },
+  "subscribeLabel": "Subscribe",
+  "subscribeHref": "/subscription/",
+  "footerAbout": "She & Success is a vibrant, empowering, digital-only business magazine dedicated to Canadian women entrepreneurs. Building on the established credibility of CanadianSME Small Business Magazine, She & Success serves as the ultimate resource for women at every stage of their entrepreneurial journey—from sparking an idea to scaling a thriving business.",
+  "copyright": "All Rights Reserved. © Copyright {year}. She & Success Business Magazine",
+  "footerPicksTitle": "Our Picks",
+  "footerPicksCategory": "women-empowerment",
+  "footerPopularTitle": "Most Popular",
+  "footerPopularCategory": "women-in-entrepreneurship",
+  "address": "Cmarketing Inc, 6345 Dixie Rd, Unit 202, Mississauga, ON L5T 1M9",
+  "emails": "info@sheandsuccess.ca\nkripa@canadiansme.ca\nraoof@canadiansme.ca",
+  "phones": "+1 647 395 7552 / +1 437 778 4446",
+  "contactFormUrl": "https://forms.canadiansme.ca/t/8dSNhkR88eus"
+ },
+ "homepage": {
+  "flipbookUrl": "https://e.issuu.com/embed.html?d=she_success_business_magazine_novem_5a890ab22cba36&u=canadiansme",
+  "editorPicksTitle": "Editor Picks",
+  "editorPicks": [
+   9023,
+   8606
+  ],
+  "brandLogos": [
+   {
+    "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/Business-Magazine.png",
+    "alt": "She & Success Magazine",
+    "href": "https://sheandsuccess.ca/"
+   },
+   {
+    "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/Business-Magazine-5.png",
+    "alt": "She & Success Business Awards",
+    "href": "https://sheandsuccessawards.ca/"
+   },
+   {
+    "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/Business-Magazine-3.png",
+    "alt": "She & Success Foundation",
+    "href": "https://sheandsuccessfoundation.ca/"
+   }
+  ],
+  "award": {
+   "show": true,
+   "kicker": "She & Success Award",
+   "title": "Celebrating Canadian women driving progress.",
+   "text": "The She & Success Business Awards recognize the outstanding contributions of women entrepreneurs, founders, executives, creators, and community leaders who are transforming the landscape of business and society. This pioneering national awards program is the first of its kind, and it begins with your participation.",
+   "buttonLabel": "Nominations Closed",
+   "buttonHref": "https://sheandsuccessawards.ca/",
+   "image": "https://sheandsuccess.ca/wp-content/uploads/2026/01/Azhar-1080jpg.jpeg"
+  },
+  "sections": [
+   {
+    "title": "Workplace",
+    "layout": "grid",
+    "count": 6,
+    "source": "category",
+    "categories": [
+     "workplace"
+    ]
+   },
+   {
+    "title": "Women-Led Business",
+    "layout": "grid",
+    "count": 6,
+    "source": "picked",
+    "posts": [
+     8996,
+     8946,
+     8941,
+     8806,
+     8598,
+     8600
+    ]
+   },
+   {
+    "title": "",
+    "layout": "dark-feature",
+    "count": 3,
+    "source": "category",
+    "categories": [
+     "women-in-trade"
+    ]
+   },
+   {
+    "title": "Business Woman Of The Month",
+    "layout": "grid",
+    "count": 6,
+    "source": "category",
+    "categories": [
+     "business-woman-of-the-month"
+    ]
+   },
+   {
+    "title": "Women In Finance",
+    "layout": "overlay",
+    "count": 6,
+    "source": "category",
+    "categories": [
+     "women-in-finance"
+    ]
+   },
+   {
+    "title": "Women Entrepreneur",
+    "layout": "grid",
+    "count": 6,
+    "source": "picked",
+    "posts": [
+     8930,
+     8899,
+     7252,
+     6081,
+     6084,
+     5672
+    ],
+    "side": {
+     "enabled": true,
+     "title": "Women In Tech",
+     "layout": "small-list",
+     "count": 5,
+     "source": "category",
+     "categories": [
+      "women-in-tech"
+     ]
+    }
+   },
+   {
+    "title": "Email Interviews",
+    "layout": "grid",
+    "count": 6,
+    "source": "category",
+    "categories": [
+     "email-interview"
+    ]
+   },
+   {
+    "title": "Leadership",
+    "layout": "slider",
+    "count": 9,
+    "source": "category",
+    "categories": [
+     "leadership"
+    ]
+   },
+   {
+    "title": "Women Empowerment",
+    "layout": "list",
+    "count": 4,
+    "source": "picked",
+    "posts": [
+     8996,
+     8946,
+     8941,
+     8600
+    ],
+    "side": {
+     "enabled": true,
+     "title": "Business Growth",
+     "layout": "small-grid",
+     "count": 6,
+     "source": "category",
+     "categories": [
+      "business-growth"
+     ]
+    }
+   },
+   {
+    "title": "Artificial Intelligence",
+    "layout": "dark-slider",
+    "count": 9,
+    "source": "category",
+    "categories": [
+     "artificial-intelligence"
+    ]
+   },
+   {
+    "title": "Latest News",
+    "layout": "grid",
+    "count": 6,
+    "viewMoreHref": "/category/latest-news/",
+    "source": "category",
+    "categories": [
+     "latest-news"
+    ]
+   },
+   {
+    "title": "Our Picks",
+    "layout": "label-grid",
+    "count": 12,
+    "source": "picked",
+    "posts": [
+     9116,
+     9216,
+     9213,
+     9209,
+     9206,
+     9203,
+     9199,
+     9197,
+     9194,
+     9191,
+     9185,
+     9186
+    ]
+   }
+  ]
+ },
+ "pages": {
+  "about-us": [
+   {
+    "blockType": "textImage",
+    "kicker": "",
+    "title": "",
+    "body": "Dear Readers,\n\nWelcome to **She & Success Business Magazine**, a platform created to champion and empower Canadian women entrepreneurs.\n\nIn a world where women continue to shape economies and communities, this magazine exists to amplify your voices and celebrate your contributions. Women-led businesses are among the fastest-growing in Canada, yet the journey often comes with unique challenges. Our commitment is to support you by creating a space that encourages inspiration, meaningful connection, and sustained growth.\n\nWithin these pages, you will find thoughtful insights, practical guidance, and real stories from women who are building and leading with purpose. From funding and strategy to marketing and leadership, our goal is to bring you content that is both relevant and actionable. We are proud to highlight women who are making an impact and to share experiences that resonate across different stages of the entrepreneurial journey.\n\nShe & Success is more than a magazine. It is a growing community. Through our publication, podcast, and annual summit, we aim to bring women together, encourage collaboration, and support one another in meaningful ways.\n\nThank you for being part of this journey. Your voice, your work, and your story are what make this community strong.\n\nSincerely,\n**Kripa Anand**\n**Editor, She & Success Business Magazine**",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/10/She-Success.png"
+    ],
+    "imageSide": "right",
+    "background": "light"
+   },
+   {
+    "blockType": "textImage",
+    "kicker": "She & Success",
+    "title": "What is She & Success Business Magazine?",
+    "body": "She & Success is a vibrant, empowering, digital-only business magazine dedicated to Canadian women entrepreneurs. Building on the established credibility of CanadianSME Small Business Magazine, She & Success serves as the ultimate resource for women at every stage of their entrepreneurial journey—from sparking an idea to scaling a thriving business.\n\nBut She & Success is more than just a publication. It’s a dynamic platform, designed to be your trusted guide and community hub. Whether you’re a startup founder or a seasoned business owner, we provide tools, insights, and inspiration to help women navigate the unique challenges they face while seizing the incredible opportunities in the Canadian business landscape.\n\nWe’re here to amplify your voice and your journey, connect you with like-minded women, and celebrate your success as you break through barriers and create a lasting impact on your community and industry.",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/Untitled-design-19.jpg"
+    ],
+    "imageSide": "right",
+    "background": "white"
+   },
+   {
+    "blockType": "iconList",
+    "kicker": "",
+    "title": "Whom Does She & Success Cater To?",
+    "image": "https://sheandsuccess.ca/wp-content/uploads/2025/09/Your-Canadian-Partner-for-Small-Business-Succes-e1740459867383.jpg",
+    "imageSide": "left",
+    "background": "light",
+    "items": [
+     {
+      "icon": "users",
+      "title": "",
+      "text": "**The Aspiring Entrepreneur** – Women with a business idea who need guidance on **transforming their vision** into reality."
+     },
+     {
+      "icon": "user-lock",
+      "title": "",
+      "text": "**The Early-Stage Founder** – Women in the first few years of their business, seeking **practical advice** on finance, marketing, and operations."
+     },
+     {
+      "icon": "briefcase",
+      "title": "",
+      "text": "**The Seasoned Business Owner** – Experienced entrepreneurs focused on **scaling**, **innovating**, and **leading** in a competitive market."
+     },
+     {
+      "icon": "network",
+      "title": "",
+      "text": "**The Side-Hustler** – Women balancing a **day job** with a passion project, seeking advice on how to **grow** it into a full-time venture."
+     },
+     {
+      "icon": "gem",
+      "title": "",
+      "text": "**The Leader & Innovator** – Women at the forefront of their industries, seeking **thought leadership** and in-depth analysis on emerging trends, technology, and corporate strategy."
+     }
+    ]
+   },
+   {
+    "blockType": "textImage",
+    "kicker": "",
+    "title": "Our Vision",
+    "body": "She & Success envisions a world where Canadian women entrepreneurs are not only the drivers of economic growth but are also leaders of innovation, creators of opportunities, and shapers of a more equitable society. We strive to be the leading platform where women from all walks of life can connect, learn, and grow together, knowing that their voices matter and their contributions are transforming the business landscape.\n\nOur vision is to create a world-class hub where women can learn, connect, and grow, while also addressing the barriers they face to ensure that their businesses thrive in Canada’s competitive entrepreneurial landscape.",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/0d6520e1-frame-427323042.png",
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-04-at-10.26.08-AM-1.jpeg"
+    ],
+    "imageSide": "right",
+    "background": "white"
+   },
+   {
+    "blockType": "textImage",
+    "kicker": "",
+    "title": "Our Mission",
+    "body": "She & Success envisions a world where Canadian women entrepreneurs are not only the drivers of economic growth but are also leaders of innovation, creators of opportunities, and shapers of a more equitable society. We strive to be the leading platform where women from all walks of life can connect, learn, and grow together, knowing that their voices matter and their contributions are transforming the business landscape.\n\nOur vision is to create a world-class hub where women can learn, connect, and grow, while also addressing the barriers they face to ensure that their businesses thrive in Canada’s competitive entrepreneurial landscape.",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/0d6520e1-frame-427323042.png",
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-04-at-10.26.08-AM-1.jpeg"
+    ],
+    "imageSide": "left",
+    "background": "white"
+   },
+   {
+    "blockType": "heading",
+    "kicker": "She & Success",
+    "title": "Empowering Business Through Women Entrepreneurs",
+    "background": "white"
+   },
+   {
+    "blockType": "embed",
+    "url": "https://e.issuu.com/embed.html?d=she_success_business_magazine_october_2026&u=canadiansme",
+    "label": "She & Success Business Magazine October 2026",
+    "background": "white"
+   },
+   {
+    "blockType": "textImage",
+    "kicker": "She & Success",
+    "title": "The Importance of Women Entrepreneurs in Society",
+    "body": "Women entrepreneurs play a vital role in reshaping economies and communities. They contribute over $150 billion annually to the Canadian economy, yet their businesses often face unique challenges—limited access to capital, underrepresentation in leadership, and gender biases.\n\nHowever, women-led businesses are also some of the fastest-growing companies in the country. By empowering women to scale their businesses, we can ignite a transformational shift in Canada’s entrepreneurial landscape.\n\nWhen women lead, entire communities benefit—job creation, innovation, and diverse leadership contribute to a stronger, more resilient economy. It’s time to break barriers, remove systemic obstacles, and ensure women entrepreneurs can build the future they deserve.",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/Untitled-design-6.jpg",
+     "https://sheandsuccess.ca/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-04-at-10.26.07-AM.jpeg"
+    ],
+    "imageSide": "right",
+    "background": "light"
+   },
+   {
+    "blockType": "iconList",
+    "kicker": "She & Success",
+    "title": "What She & Success Business Magazine Will Do for Canadian Women Entrepreneurs",
+    "image": "https://sheandsuccess.ca/wp-content/uploads/2025/09/getty-images-vXQYaeWnyKk-unsplash-scaled-e1740460262177.jpg",
+    "imageSide": "left",
+    "background": "white",
+    "items": [
+     {
+      "icon": "tools",
+      "title": "Tools and Resources",
+      "text": "Reach a broad audience of motivated entrepreneurs and small business owners across Canada through our website, social media channels, email newsletters, and events."
+     },
+     {
+      "icon": "handshake",
+      "title": "Networking and Mentorship",
+      "text": "Creating a supportive ecosystem that fosters connections with other women entrepreneurs, mentors, investors, and industry leaders."
+     },
+     {
+      "icon": "megaphone",
+      "title": "Representation",
+      "text": "Offering a platform for underrepresented voices and showcasing the diversity of Canada’s entrepreneurial ecosystem."
+     },
+     {
+      "icon": "door",
+      "title": "Access to Opportunities",
+      "text": "Ensuring that women entrepreneurs can access funding, grants, and partnerships, and create opportunities to expand into new markets, both nationally and globally."
+     },
+     {
+      "icon": "star",
+      "title": "Inspiration and Empowerment",
+      "text": "Ensuring that women entrepreneurs can access funding, grants, and partnerships, and create opportunities to expand into new markets, both nationally and globally."
+     }
+    ]
+   },
+   {
+    "blockType": "team",
+    "kicker": "Team",
+    "title": "Powered by our people",
+    "people": [
+     {
+      "photo": "https://sheandsuccess.ca/wp-content/uploads/2026/01/Untitled-design-56-3.jpg",
+      "name": "SK Uddin",
+      "role": "Publisher"
+     },
+     {
+      "photo": "https://sheandsuccess.ca/wp-content/uploads/2026/01/WhatsApp-Image-2025-10-08-at-124632-PM-1-2.jpeg",
+      "name": "Kripa Anand",
+      "role": "Editor"
+     },
+     {
+      "photo": "https://sheandsuccess.ca/wp-content/uploads/2026/01/WhatsApp-Image-2025-10-08-at-124632-PM.jpeg",
+      "name": "Maheen Bari",
+      "role": "Sr. Media Manager"
+     }
+    ]
+   }
+  ],
+  "podcast": [
+   {
+    "blockType": "textImage",
+    "kicker": "She & Success Podcast",
+    "title": "",
+    "body": "In a world full of noise, the She & Success Podcast cuts through the clutter. We bring you real, practical insights from women entrepreneurs who know their business inside out. Each episode delivers actionable strategies, hard-earned lessons, and stories of resilience, offering you tools to navigate growth, leadership, and innovation.\n\n## Featured Episodes\n\nExplore episodes where trailblazing women share what actually works—from funding strategies and marketing hacks to leadership tips and scaling businesses. These aren’t theoretical discussions; these are practical, experience-driven insights you can apply in your own journey.",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/10/Untitled-design-42.jpg"
+    ],
+    "imageSide": "right",
+    "background": "light"
+   },
+   {
+    "blockType": "textImage",
+    "kicker": "She & Success Podcast",
+    "title": "How to Get Featured",
+    "body": "Do you have a story, strategy, or lesson that can empower other women entrepreneurs? We’re looking for practical, insightful voices to share their expertise and experiences. Reach out via our contact form or email info@sheandsuccess.ca and step into a platform that celebrates actionable insights and leadership from women who do it all.",
+    "images": [
+     "https://sheandsuccess.ca/wp-content/uploads/2025/10/Untitled-design-39.jpg",
+     "https://sheandsuccess.ca/wp-content/uploads/2025/10/Untitled-design-40.jpg"
+    ],
+    "imageSide": "right",
+    "background": "white"
+   },
+   {
+    "blockType": "iconList",
+    "kicker": "She & Success Podcast",
+    "title": "Listen, Subscribe & Share",
+    "image": "https://sheandsuccess.ca/wp-content/uploads/2025/10/Untitled-design-41.jpg",
+    "imageSide": "left",
+    "background": "light",
+    "items": [
+     {
+      "icon": "headphones",
+      "title": "Listen",
+      "text": "Tune in on Apple Podcasts, Spotify, Google Podcasts, or right here on our site."
+     },
+     {
+      "icon": "bell",
+      "title": "Subscribe",
+      "text": "Never miss an episode and stay updated on the latest conversations that matter."
+     },
+     {
+      "icon": "share",
+      "title": "Representation",
+      "text": "Share: Amplify the voices of women entrepreneurs and inspire others in your network."
+     }
+    ],
+    "after": "**She & Success Podcast** is your shortcut to **real-world advice, authentic stories, and actionable strategies** from women who know their craft."
+   },
+   {
+    "blockType": "postGrid",
+    "kicker": "She & Success Podcast",
+    "title": "Podcast Series",
+    "categories": [
+     "podcast"
+    ],
+    "count": 6,
+    "buttonLabel": "Explore More",
+    "buttonHref": "/category/podcast/",
+    "background": "white"
+   },
+   {
+    "blockType": "videoGrid",
+    "kicker": "She & Success Podcast",
+    "title": "Video Series",
+    "videos": [
+     {
+      "youtubeId": "bl_uTxquSEg",
+      "title": ""
+     },
+     {
+      "youtubeId": "DwirFvRm7nY",
+      "title": ""
+     },
+     {
+      "youtubeId": "ncJyuZ_mSrc",
+      "title": ""
+     },
+     {
+      "youtubeId": "L7d6OAwS3G8",
+      "title": ""
+     },
+     {
+      "youtubeId": "CZnOSFvirqw",
+      "title": ""
+     },
+     {
+      "youtubeId": "UN88B6_PzSw",
+      "title": ""
+     }
+    ],
+    "buttonLabel": "Explore More",
+    "buttonHref": "https://www.youtube.com/@Canadian-SME/videos",
+    "background": "light"
+   }
+  ],
+  "subscription": [
+   {
+    "blockType": "subscribe",
+    "kicker": "She & Success",
+    "title": "Subscribe Now For Free",
+    "body": "She & Success is a vibrant, empowering, digital-only business magazine dedicated to Canadian women entrepreneurs. Building on the established credibility of CanadianSME Small Business Magazine, She & Success serves as the ultimate resource for women at every stage of their entrepreneurial journey—from sparking an idea to scaling a thriving business.",
+    "image": "https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-11.50.15-AM.jpeg"
+   }
+  ],
+  "contact-us": [
+   {
+    "blockType": "contact",
+    "note": ""
+   }
+  ]
+ },
+ "directory": [
+  {
+   "wpId": 4268,
+   "slug": "alberta",
+   "title": "Alberta",
+   "kind": "resources",
+   "order": 0,
+   "items": [
+    {
+     "name": "Alberta Women Entrepreneurs (AWE)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Alberta-Women-Entrepreneurs-AWE.jpg",
+     "text": "Alberta Women Entrepreneurs (AWE) offers a variety of programs for women entrepreneurs at all stages of their business. AWE offers access to capital, training and workshops, and business advising. They also offer the AWE Growth Loan with available financing of up to $150,000.",
+     "url": "https://www.awebusiness.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "YW Calgary",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/YW-Calgary.jpg",
+     "text": "We support our clients in meeting their immediate and most basic needs, then work directly with them to create positive change in their lives. We believe that healthy women and healthy families lead to thriving communities.",
+     "url": "https://www.ywcalgary.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The 51",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-51.jpg",
+     "text": "The51 began with a radical idea: capital markets should reflect the full breadth of talent driving our economy. In 2019, what started as 70 women gathered around a Calgary kitchen table has grown into a venture firm and national financial ecosystem moving billions in women-led capital.",
+     "url": "https://the51.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada:",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6196,
+   "slug": "british-columbia",
+   "title": "British Columbia",
+   "kind": "resources",
+   "order": 1,
+   "items": [
+    {
+     "name": "WeBC",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WeBC.jpg",
+     "text": "WeBC is a not-for-profit that has been supporting women business owners across the province for three decades. Working with our regional partners, we’ve provided thousands of entrepreneurs with business loans and expertise, training, resources, and peer network support to help businesses grow and thrive.",
+     "url": "https://we-bc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BC Women's Business Network",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BC-Womens-Business-Network-1.jpg",
+     "text": "We are a dynamic and inclusive community of women in business dedicated to empowering and supporting women entrepreneurs, professionals, and leaders throughout the region. If you’re a woman-led business or woman entrepreneur in British Columbia, you don’t have to go it alone.",
+     "url": "https://www.bcwomensbusinessnetwork.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6203,
+   "slug": "manitoba",
+   "title": "Manitoba",
+   "kind": "resources",
+   "order": 2,
+   "items": [
+    {
+     "name": "Women’s Enterprise Centre of Manitoba",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Enterprise-Centre-of-Manitoba.jpg",
+     "text": "The Women’s Enterprise Centre of Manitoba helps women looking to start or expand their businesses. Their three core services include advising, financing, and training. They also host a series of events and networking and mentorship opportunities throughout the year!",
+     "url": "https://www.wemb.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6175,
+   "slug": "new-brunswick",
+   "title": "New Brunswick",
+   "kind": "resources",
+   "order": 3,
+   "items": [
+    {
+     "name": "Women in Business NB (WBNB)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Women-in-Business-NB-WBNB.jpg",
+     "text": "Women in Business New Brunswick assists both current and aspiring women entrepreneurs throughout New Brunswick through their business counselling and services. They offer a variety of resources on how to start-up, grow, and export for your business, as well as a variety of programs, including their 11-week business start-up training program.",
+     "url": "https://wbnb-fanb.ca/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6209,
+   "slug": "newfoundland-and-labrador",
+   "title": "Newfoundland and Labrador",
+   "kind": "resources",
+   "order": 4,
+   "items": [
+    {
+     "name": "Newfoundland and Labrador Organization of Women Entrepreneurs (NLOWE)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Newfoundland-and-Labrador-Organization-of-Women-Entrepreneurs-NLOWE.jpg",
+     "text": "Newfoundland and Labrador Organization of Women Entrepreneurs (NLOWE) offers programs and services for women in Newfoundland and Labrador to start, grow, and advance their businesses. Their services include start-up, growth, export, and networking support. Services are free of charge no matter where in the province you are located!",
+     "url": "https://www.nlowe.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6273,
+   "slug": "northwest-territories",
+   "title": "Northwest Territories",
+   "kind": "resources",
+   "order": 5,
+   "items": [
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6184,
+   "slug": "nova-scotia",
+   "title": "Nova Scotia",
+   "kind": "resources",
+   "order": 6,
+   "items": [
+    {
+     "name": "Centre for Women in Business",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Centre-for-Women-in-Business.jpg",
+     "text": "The Centre for Women in Business offers a full spectrum of support for women entrepreneurs from the pre-startup to high-growth stages. They offer a membership program, monthly events, learning opportunities, and funding through the Women’s Enterprise Organizations of Canada (WEOC) National Loan Program.",
+     "url": "https://www.centreforwomeninbusiness.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6219,
+   "slug": "nunavut",
+   "title": "Nunavut",
+   "kind": "resources",
+   "order": 7,
+   "items": [
+    {
+     "name": "Pauktuutit",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Pauktuutit.jpg",
+     "text": "Pauktuutit Inuit Women of Canada advocates for the rights, safety, and well-being of Inuit women, children, and gender-diverse Inuit through policy development, research, and partnerships. Guided by Inuit Qaujimajatuqangit, we drive change through policy, research, and partnerships to support thriving Inuit communities.",
+     "url": "https://pauktuutit.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6157,
+   "slug": "ontario",
+   "title": "Ontario",
+   "kind": "resources",
+   "order": 8,
+   "items": [
+    {
+     "name": "PARO Centre for Women’s Enterprise",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/PARO-Centre-for-Womens-Enterprise.jpg",
+     "text": "PARO can support any and every woman to start a new business so what are you waiting for? Helping women to start their own businesses is what PARO does best. At PARO, we help women turn their business ideas into reality through business development programs, advisory services and technical resources.",
+     "url": "https://paro.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FedDev Ontario",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FedDev-Ontario.jpg",
+     "text": "FedDev Ontario helps businesses and organizations in Canada’s most populous region to grow and compete.",
+     "url": "https://feddev-ontario.canada.ca/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "YWCA Hamilton",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/YWCA-Hamilton.jpg",
+     "text": "YWCA Hamilton is situated upon the traditional territories of the Erie, Attawandaron, Huron-Wendat, Haudenosaunee and Anishnaabeg.\n\nThis territory was shared between the Haudenosaunee Confederacy and the Anishinaabeg nations, which was acknowledged in the Dish with One Spoon wampum belt and is directly adjacent to Haldimand Treaty territory. This wampum uses the symbolism of a dish to represent the territory, and one spoon to represent that the people are to share the resources of the land and only take what they need.",
+     "url": "https://the51.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6225,
+   "slug": "prince-edward-island",
+   "title": "Prince Edward Island",
+   "kind": "resources",
+   "order": 9,
+   "items": [
+    {
+     "name": "The Prince Edward Island Business Women’s Association",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/peibwa_tag_Col_high_W.jpg",
+     "text": "The Prince Edward Island Business Women’s Association features a network of women entrepreneurs and business professionals across PEI. Through their membership program, they offer a variety of tools and services, including the Rural Women’s Business Centre and Accelerate HER PEI.",
+     "url": "https://peibwa.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6168,
+   "slug": "quebec",
+   "title": "Quebec",
+   "kind": "resources",
+   "order": 10,
+   "items": [
+    {
+     "name": "Evol",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Evol.jpg",
+     "text": "Working in the 17 regions of Quebec, Evol is dedicated to the development of diverse and inclusive entrepreneurship and has a mission to directly contribute to the creation, growth and acquisition of businesses that have a positive impact on society.",
+     "url": "https://www.evol.ca/en/about/the-organization/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Réseau des femmes d’affaires du Québec (RFAQ)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Reseau-des-femmes-daffaires-du-Quebec-RFAQ.jpg",
+     "text": "The RFAQ is a non-profit organization whose purpose is to accelerate the growth of entrepreneurs and business women so that they experience inspiring success.",
+     "url": "https://www.rfaq.ca/fr/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6181,
+   "slug": "saskatchewan",
+   "title": "Saskatchewan",
+   "kind": "resources",
+   "order": 11,
+   "items": [
+    {
+     "name": "Women's Business Hub (Saskatoon)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Business-Hub-Saskatoon.jpg",
+     "text": "The Women’s Business Hub (WBH) powers the dreams of immigrant women entrepreneurs. At the Women’s Business Hub, we are dedicated to empowering immigrant women entrepreneurs by providing the resources, support, and community they need to succeed.",
+     "url": "https://sods.sk.ca/womens-business-hub",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6233,
+   "slug": "yukon",
+   "title": "Yukon",
+   "kind": "resources",
+   "order": 12,
+   "items": [
+    {
+     "name": "Women’s Enterprise Organizations of Canada (WEOC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WEOC-1.jpg",
+     "text": "Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs",
+     "url": "https://weoc.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Business Development Bank of Canada (BDC)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.",
+     "url": "https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "Futurpreneur Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Futurpreneur-Canada-1.jpg",
+     "text": "Offers financing, mentorship, and training for young women entrepreneurs.",
+     "url": "http://www.futurpreneur.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Startup Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Startup-Canada-1.jpg",
+     "text": "Runs the Startup Women program featuring webinars and regional empowerment events.",
+     "url": "https://www.startupcan.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Forum",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Forum-1.jpg",
+     "text": "The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.",
+     "url": "http://theforum.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BMO Celebrating Women Grant",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BMO-Celebrating-Women-Grant.jpg",
+     "text": "An annual award program giving $10,000 to 10 women-owned businesses that demonstrate a positive impact on sustainability.",
+     "url": "https://www.bmo.com/en-ca/main/personal/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Mastercard Small Business Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Mastercard.jpg",
+     "text": "Offers $10,000 grants plus mentorship to 10 women-owned small businesses in Canada.",
+     "url": "https://www.mastercard.com/ca/en/business/industry-segment/small-medium-business/small-business-fund.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Amber Grant for Women",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Amber-Grant-for-Women.jpg",
+     "text": "A private monthly grant of $10,000 USD available to women-owned businesses in Canada and the US.",
+     "url": "https://ambergrantsforwomen.com/all-grants/",
+     "button": "Learn More"
+    },
+    {
+     "name": "BDC Thrive Venture Fund",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/BDC.jpg",
+     "text": "A $300M fund providing equity financing ($500K–$5M) specifically for women-led technology companies.",
+     "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/women-tech-fund",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Scotiabank Women Initiative",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/The-Scotiabank-Women-Initiative.jpg",
+     "text": "The Scotiabank Women Initiative® is committed to helping women grow their businesses, advance their careers, and invest in their futures, so they can succeed on their own terms.",
+     "url": "https://www.scotiabank.com/women-initiative/ca/en.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "RBC Women Entrepreneur Support",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/RBC-Women-Entrepreneur-Support.jpg",
+     "text": "Women are reshaping the Canadian business landscape, contributing billions of dollars to the economy. At RBC, we are committed to gender parity, empowering women entrepreneurs with a wealth of resources, online tools, and services beyond banking. Whether you’re a seasoned businesswoman, an aspiring small business owner, a young entrepreneur, or a newcomer to Canada, we are here to help you with funding, finances, mentoring, and setting up for success.",
+     "url": "https://www.rbcroyalbank.com/business/advice/women-in-business/index.html",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Presidents Organization (WPO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Presidents-Organization-WPO.jpg",
+     "text": "The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.",
+     "url": "https://www.women-presidents.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women’s Entrepreneurship Day Organization (WEDO)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Womens-Entrepreneurship-Day-Organization-WEDO.jpg",
+     "text": "We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!",
+     "url": "https://www.joinwedo.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "FACE (Federation of African Canadian Economics)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/FACE-Federation-of-African-Canadian-Economics.jpg",
+     "text": "Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.",
+     "url": "https://facecoalition.com/en",
+     "button": "Learn More"
+    },
+    {
+     "name": "ATB Financial (Women by ATB Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/ATB-Financial-Women-by-ATB-Program.jpg",
+     "text": "Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.",
+     "url": "https://www.atb.com/business/industry-expertise/w-by-atb/",
+     "button": "Learn More"
+    },
+    {
+     "name": "TD Bank (Women in Banking Program)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/TD-Bank-Women-in-Banking-Program.jpg",
+     "text": "TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.",
+     "url": "https://www.td.com/ca/en/business-banking/small-business/women-in-business",
+     "button": "Learn More"
+    },
+    {
+     "name": "Community Futures Treaty 7",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Community-Futures-Treaty-7.jpg",
+     "text": "CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.",
+     "url": "https://t7edc.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Indigenous Women Entrepreneurship Fund (IWEF)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/Indigenous-Women-Entrepreneurship-Fund-IWEF.jpg",
+     "text": "Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.",
+     "url": "https://nacca.ca/resources/iwe/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 7523,
+   "slug": "media-partners",
+   "title": "Media Partners",
+   "kind": "partners",
+   "order": 13,
+   "items": [
+    {
+     "name": "Meet the Motivators",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/06/1.jpg",
+     "text": "Meet the Motivators is a vision brought to life by Jacqueline Dixon, a passionate advocate for empowering women in leadership. As the founder and driving force behind this impactful not-for-profit organization, Jacqueline is committed to creating a platform that celebrates, inspires, and connects women who are making significant strides in various leadership roles.",
+     "url": "https://meetthemotivators.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "The Rise Within Conference",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/06/2-2.jpg",
+     "text": "Welcome to The Rise Within Conference—a growing platform created to help individuals strengthen their emotional well-being, develop self-leadership, and rise into the next version of themselves.\n\nThrough live conferences, workshops, online sessions, and transformational experiences, we create spaces where people can reflect, heal, grow, and lead themselves with confidence.",
+     "url": "https://www.therisewithinconference.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Build a Dream",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/5.jpg",
+     "text": "Build a Dream is a national organization dedicated to inspiring and supporting individuals to pursue rewarding careers in skilled trades, STEAM, emergency response, entrepreneurship, leadership and other fields where their talents are needed most.Our mission is to connect skilled workers with industry leaders, providing the resources, guidance and opportunities they need to succeed. Through specialized programs, events and partnerships, we help open doors to careers that offer stability, growth and a bright future.",
+     "url": "http://webuildadream.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "CCL Canada",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/6.jpg",
+     "text": "At CCL Canada, located in Mississauga—one of North America’s largest cities pulsing with economic vigor—we empower leaders and organizations to confidently navigate change. Through expert consulting and tailored solutions, we transform challenges into opportunities, fostering resilient leadership and innovative practices in an evolving world",
+     "url": "https://cclcanada.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "DMZ",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/7.jpg",
+     "text": "Being at the heart of Canada’s most dynamic city adds incredible energy to our campus. Here, opportunity abounds and collaboration runs deep, crossing between our city, classrooms, studios and labs.\n\nAt TMU, we tackle real-world challenges in pursuit of positive change. This commitment is our defining characteristic — it makes us who we are as an institution and community. From our leading academics and cutting-edge research that meets evolving societal needs to our culture of inclusivity and the impact our students make, our determination to improve lives is the force that fuels our creativity and our passion for innovation.",
+     "url": "https://www.torontomu.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "IWB - Immigrant Women in Business",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/05/IWB-logo-2026-Photoroom-1-1.png",
+     "text": "IWB is a non-profit social enterprise association. IWB specializes in integrated multicultural joint ventures that help organizations, governments and private corporations engage and connect with Canada’s diverse ethno-cultural communities to build profile and brands. Our members are committed to improving the world through positive leadership, compassion and dedication to learning, growing and giving.",
+     "url": "https://immigrantwomeninbusiness.com/",
+     "button": "Learn More"
+    }
+   ]
+  },
+  {
+   "wpId": 6592,
+   "slug": "strategic-partners",
+   "title": "Strategic Partners",
+   "kind": "partners",
+   "order": 14,
+   "items": [
+    {
+     "name": "Women Business Enterprises Canada (WBE Canada)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/WBE-Canada.jpg",
+     "text": "Women Business Enterprises Canada Council (WBE Canada) is a Canadian non-profit organization that is opening doors for Canadian women-owned businesses to supply chains across Canada, North America and globally.",
+     "url": "https://wbecanada.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Women Entrepreneurship Knowledge Hub (WEKH)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/08/Wekh-PCFE-Logo.png",
+     "text": "The Women Entrepreneurship Knowledge Hub (WEKH) is a national network dedicated to ensure women entrepreneurs, who anchor Canada’s economy, sustainability and resilience, have the supports needed to thrive. The proportion of women entrepreneurs is growing and so is their impact. WEKH provides research and insights to inform policies, programs and practices to effectively support diverse women across stages of development and sectors. Alongside our network of 10 hubs across the country, WEKH works to identify barriers and highlight enablers for women entrepreneurs throughout the innovation ecosystem.",
+     "url": "https://wekh.ca/",
+     "button": "Learn More"
+    },
+    {
+     "name": "IWB - Immigrant Women in Business",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/05/IWB-logo-2026-Photoroom-1-1.png",
+     "text": "IWB is a non-profit social enterprise association. IWB specializes in integrated multicultural joint ventures that help organizations, governments and private corporations engage and connect with Canada’s diverse ethno-cultural communities to build profile and brands. Our members are committed to improving the world through positive leadership, compassion and dedication to learning, growing and giving.",
+     "url": "https://immigrantwomeninbusiness.com/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Whitby Chamber of Commerce",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/04/whitby_1080_white_padded.png",
+     "text": "Established in 1928, the Whitby Chamber of Commerce is the voice of business. It unites local professionals and empowers a thriving business community through connection, learning and leadership. We are dedicated to driving priorities identified by our membership and contributing to the success of both our members and the community.",
+     "url": "https://www.whitbychamber.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "Canadian Changing Lives Foundation",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/07/Winner.jpg",
+     "text": "The Canadian Changing Lives Foundation advances financial literacy, education, affordable housing access, legal and financial support for underserved children, youth, families, individuals, cultural creators and seniors. Through community-driven programs and access to essential resources and services, the Foundation works to reduce barriers, lower costs for vulnerable populations, and promote equal opportunities. Grounded in accessibility, dignity, and inclusion, our initiatives strengthen economic mobility, build long-term resilience, and foster a sustainable and inclusive future for communities across Canada.\n\nWe focus on impact driven and long-lasting solutions by connecting individuals to trusted services that generate creative financial pathways. Through strategic collaborations and practical resources, we equip people with tools that improve financial wellbeing and create opportunities for sustainable growth.",
+     "url": "https://cclfcharity.org/",
+     "button": "Learn More"
+    },
+    {
+     "name": "GTApreneurs Inc.",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/10/width_768.png",
+     "text": "Founded by Tammy Defoe in 2019, GTApreneurs Inc. has grown from public speaking courses and networking events into a thriving business community supporting entrepreneurs and small business owners across the GTA.\n\nSince incorporating in 2021, we’ve expanded into business coaching, referral networking groups, business directories, and large-scale business expos. In 2024, we launched our annual expo, BizX, and in 2025, expanded our networking events to downtown Toronto.\n\nNow in 2026, we’re growing even further with upcoming networking events in Pickering, Brampton, and Mississauga, plus new Exclusive Referral Networking Groups.\n\nJoin GTApreneurs and connect, collaborate, and grow your business!",
+     "url": "https://gtapreneurs.com",
+     "button": "Learn More"
+    },
+    {
+     "name": "Canada Startup Association (CSA)",
+     "logo": "https://sheandsuccess.ca/wp-content/uploads/2026/08/1690553410420.jpg",
+     "text": "Canada Startup Association (CSA) is an Award Winning inclusive community of underrepresented and immigrant founders, across Canada. We support Entrepreneurs by sharing resources for Innovation, Trade and growth, both in Canada and in the international markets.\n\nCanada Startup Association is the national platform uniting founders, entrepreneurs, scaleups, investors, and innovators building the next generation of Canadian success stories.\n\nWe open doors to powerful connections, growth programs, and global visibility for entrepreneurs that are ready to scale. Through exclusive access to our programs, investor networks, and international acceleration opportunities, we help you turn your startup vision into reality.",
+     "url": "https://canadastartups.co/",
+     "button": "Learn More"
+    }
+   ]
+  }
+ ]
+}
