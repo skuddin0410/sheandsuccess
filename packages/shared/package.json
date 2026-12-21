@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Code shared by the CMS and the website: URL shapes, cache tags, Lexical-to-HTML renderer, design tokens",
+  "description": "Code shared by the CMS and the three websites (magazine, awards, foundation): URL shapes, data contracts, cache tags, Lexical-to-HTML renderer, design tokens",
   "exports": {
     ".": "./src/index.ts",
+    "./awards": "./src/awards.ts",
+    "./foundation": "./src/foundation.ts",
     "./tokens.css": "./src/tokens.css"
   },
   "scripts": {

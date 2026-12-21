@@ -13,7 +13,7 @@
 import { createHash, timingSafeEqual } from 'crypto'
 import type { Endpoint, PayloadRequest } from 'payload'
 
-import { FORM_TYPES, type FormType } from '@sheandsuccess/shared'
+import { FORM_TYPES, siteOfForm, type FormType } from '@sheandsuccess/shared'
 import { clientIp } from '../collections/AuditLogs'
 import { upsertSubscriber } from '../newsletter/subscribers'
 import { mailchimpUpsert } from './mailchimp'
@@ -78,6 +78,7 @@ export const formsEndpoint: Endpoint = {
             collection: 'submissions',
             data: {
               type,
+              site: siteOfForm(type),
               email: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? email : undefined,
               data: body,
               consent: { given: false },
@@ -100,6 +101,7 @@ export const formsEndpoint: Endpoint = {
       collection: 'submissions',
       data: {
         type,
+        site: siteOfForm(type),
         email: v.email || undefined,
         name: v.name || undefined,
         data: v.data,
@@ -113,8 +115,8 @@ export const formsEndpoint: Endpoint = {
       context: { disableRevalidate: true },
     })
 
-    if (type === 'contact') {
-      const notified = await notifyFormEntry(type, payload, doc.id, v.email || '', { ...v.data, name: v.name }).catch((e) => `FAILED: ${String(e).slice(0, 200)}`)
+    if (type === 'contact' || type === 'awards-contact' || type === 'awards-sponsorship') {
+      const notified = await notifyFormEntry(type as 'contact' | 'awards-contact' | 'awards-sponsorship', payload, doc.id, v.email || '', { ...v.data, name: v.name }).catch((e) => `FAILED: ${String(e).slice(0, 200)}`)
       await payload
         .update({ collection: 'submissions', id: doc.id, data: { notified } as any, overrideAccess: true, context: { disableRevalidate: true } })
         .catch(() => undefined)

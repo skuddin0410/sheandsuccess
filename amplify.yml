@@ -1,6 +1,8 @@
-# AWS Amplify Hosting — one repo, two Amplify apps.
-#   App 1 "ss-web": monorepo app root apps/web  -> sheandsuccess.ca
-#   App 2 "ss-cms": monorepo app root apps/cms  -> cms.sheandsuccess.ca
+# AWS Amplify Hosting — one repo, four Amplify apps (one shared CMS for the three She & Success websites).
+#   App 1 "ss-web":        monorepo app root apps/web         -> sheandsuccess.ca (magazine)
+#   App 2 "ss-cms":        monorepo app root apps/cms         -> cms.sheandsuccess.ca (the one CMS for all three)
+#   App 3 "ss-awards":     monorepo app root apps/awards      -> sheandsuccessawards.ca
+#   App 4 "ss-foundation": monorepo app root apps/foundation  -> sheandsuccessfoundation.ca
 # Amplify picks the entry whose appRoot matches the app's AMPLIFY_MONOREPO_APP_ROOT.
 # Commands run inside the appRoot folder; installs run from the repo root (pnpm workspace).
 #
@@ -47,6 +49,50 @@ applications:
             - echo "BUILD_SHA=${AWS_COMMIT_ID:-}" >> .env.production   # lets the post-deploy warm-up know this release is live
             # Applies database migrations, then builds. A failed migration stops the deploy.
             - pnpm run ci
+      artifacts:
+        baseDirectory: .next
+        files:
+          - '**/*'
+      cache:
+        paths:
+          - .next/cache/**/*
+          - ../../node_modules/.pnpm/**/*
+
+  - appRoot: apps/awards
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - nvm install 24 && nvm use 24   # Node 24 (.nvmrc); Amplify's default Node is too old for Next 15
+            - corepack enable
+            - corepack prepare pnpm@10.20.0 --activate
+            - pnpm install --frozen-lockfile   # pnpm finds the workspace root itself
+        build:
+          commands:
+            - env | grep -E '^(CMS_URL|SITE_URL|SUPABASE_URL|FORMS_SECRET|SITE_NOINDEX|GA_ID|GOOGLE_SITE_VERIFICATION)=' >> .env.production || true
+            - pnpm run build
+      artifacts:
+        baseDirectory: .next
+        files:
+          - '**/*'
+      cache:
+        paths:
+          - .next/cache/**/*
+          - ../../node_modules/.pnpm/**/*
+
+  - appRoot: apps/foundation
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - nvm install 24 && nvm use 24   # Node 24 (.nvmrc); Amplify's default Node is too old for Next 15
+            - corepack enable
+            - corepack prepare pnpm@10.20.0 --activate
+            - pnpm install --frozen-lockfile   # pnpm finds the workspace root itself
+        build:
+          commands:
+            - env | grep -E '^(CMS_URL|SITE_URL|SUPABASE_URL|FORMS_SECRET|SITE_NOINDEX|GA_ID|GOOGLE_SITE_VERIFICATION)=' >> .env.production || true
+            - pnpm run build
       artifacts:
         baseDirectory: .next
         files:

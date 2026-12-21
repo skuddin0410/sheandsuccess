@@ -1,4 +1,4 @@
-import { FORM_TYPES, type FormType } from '@sheandsuccess/shared'
+import { FORM_TYPES, siteOfForm, type FormType } from '@sheandsuccess/shared'
 
 import { cmsUrl } from '@/lib/cms'
 import { SITE_URL } from '@/lib/seo'
@@ -33,7 +33,8 @@ const allowedOrigins = () => {
 
 export async function POST(req: Request, { params }: { params: Promise<{ type: string }> }) {
   const { type } = await params
-  if (!(FORM_TYPES as readonly string[]).includes(type)) return Response.json({ ok: false, error: 'Unknown form.' }, { status: 404 })
+  // Only the magazine's own forms (the Awards and Foundation websites post theirs through their own servers).
+  if (!(FORM_TYPES as readonly string[]).includes(type) || siteOfForm(type) !== 'magazine') return Response.json({ ok: false, error: 'Unknown form.' }, { status: 404 })
 
   // Same-origin only (blocks other sites posting forms through a visitor's browser).
   const origin = req.headers.get('origin')

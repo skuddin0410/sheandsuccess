@@ -77,6 +77,14 @@ export interface Config {
     categories: Category;
     tags: Tag;
     authors: Author;
+    'awards-categories': AwardsCategory;
+    'awards-judges': AwardsJudge;
+    'awards-packages': AwardsPackage;
+    'awards-team': AwardsTeam;
+    'awards-faqs': AwardsFaq;
+    'awards-legal-pages': AwardsLegalPage;
+    'foundation-pages': FoundationPage;
+    'foundation-stories': FoundationStory;
     users: User;
     'audit-logs': AuditLog;
     redirects: Redirect;
@@ -98,6 +106,14 @@ export interface Config {
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     tags: TagsSelect<false> | TagsSelect<true>;
     authors: AuthorsSelect<false> | AuthorsSelect<true>;
+    'awards-categories': AwardsCategoriesSelect<false> | AwardsCategoriesSelect<true>;
+    'awards-judges': AwardsJudgesSelect<false> | AwardsJudgesSelect<true>;
+    'awards-packages': AwardsPackagesSelect<false> | AwardsPackagesSelect<true>;
+    'awards-team': AwardsTeamSelect<false> | AwardsTeamSelect<true>;
+    'awards-faqs': AwardsFaqsSelect<false> | AwardsFaqsSelect<true>;
+    'awards-legal-pages': AwardsLegalPagesSelect<false> | AwardsLegalPagesSelect<true>;
+    'foundation-pages': FoundationPagesSelect<false> | FoundationPagesSelect<true>;
+    'foundation-stories': FoundationStoriesSelect<false> | FoundationStoriesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'audit-logs': AuditLogsSelect<false> | AuditLogsSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
@@ -115,11 +131,33 @@ export interface Config {
     homepage: Homepage;
     navigation: Navigation;
     'site-settings': SiteSetting;
+    'awards-homepage': AwardsHomepage;
+    'awards-about': AwardsAbout;
+    'awards-categories-page': AwardsCategoriesPage;
+    'awards-sponsorship': AwardsSponsorship;
+    'awards-judging': AwardsJudging;
+    'awards-faq': AwardsFaq1;
+    'awards-contact': AwardsContact;
+    'awards-nominate': AwardsNominate;
+    'awards-settings': AwardsSetting;
+    'awards-menus': AwardsMenu;
+    'foundation-chrome': FoundationChrome;
   };
   globalsSelect: {
     homepage: HomepageSelect<false> | HomepageSelect<true>;
     navigation: NavigationSelect<false> | NavigationSelect<true>;
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+    'awards-homepage': AwardsHomepageSelect<false> | AwardsHomepageSelect<true>;
+    'awards-about': AwardsAboutSelect<false> | AwardsAboutSelect<true>;
+    'awards-categories-page': AwardsCategoriesPageSelect<false> | AwardsCategoriesPageSelect<true>;
+    'awards-sponsorship': AwardsSponsorshipSelect<false> | AwardsSponsorshipSelect<true>;
+    'awards-judging': AwardsJudgingSelect<false> | AwardsJudgingSelect<true>;
+    'awards-faq': AwardsFaqSelect<false> | AwardsFaqSelect<true>;
+    'awards-contact': AwardsContactSelect<false> | AwardsContactSelect<true>;
+    'awards-nominate': AwardsNominateSelect<false> | AwardsNominateSelect<true>;
+    'awards-settings': AwardsSettingsSelect<false> | AwardsSettingsSelect<true>;
+    'awards-menus': AwardsMenusSelect<false> | AwardsMenusSelect<true>;
+    'foundation-chrome': FoundationChromeSelect<false> | FoundationChromeSelect<true>;
   };
   locale: null;
   widgets: {
@@ -871,14 +909,18 @@ export interface DirectoryPage {
   createdAt: string;
 }
 /**
- * Entries from the website forms. Consent wording and time are kept for CASL.
+ * Entries from the forms of all three websites (magazine, Awards, Foundation). Consent wording and time are kept for CASL.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "submissions".
  */
 export interface Submission {
   id: number;
-  type: 'newsletter' | 'contact';
+  /**
+   * Which website the form was sent from.
+   */
+  site?: ('magazine' | 'awards' | 'foundation') | null;
+  type: 'newsletter' | 'contact' | 'awards-contact' | 'awards-sponsorship' | 'awards-newsletter' | 'foundation-signup';
   email?: string | null;
   name?: string | null;
   data?:
@@ -941,6 +983,274 @@ export interface NewsletterSubscriber {
    * Last Mailchimp sync result.
    */
   mailchimp?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-categories".
+ */
+export interface AwardsCategory {
+  id: number;
+  name: string;
+  /**
+   * The category is linked as /categories#this-name. Do not change it once it is shared.
+   */
+  anchor: string;
+  tagline: string;
+  description: string;
+  image?: (number | null) | Media;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  home?: {
+    show?: boolean | null;
+    featured?: boolean | null;
+    order?: number | null;
+    eyebrow?: string | null;
+    /**
+     * Leave empty to use the name. A line break here breaks the line on the card.
+     */
+    title?: string | null;
+    /**
+     * Leave empty to use the sub-heading.
+     */
+    text?: string | null;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-judges".
+ */
+export interface AwardsJudge {
+  id: number;
+  name: string;
+  role: string;
+  bio: string;
+  photo?: (number | null) | Media;
+  /**
+   * The awards year this judge served (e.g. 2026).
+   */
+  year: string;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-packages".
+ */
+export interface AwardsPackage {
+  id: number;
+  /**
+   * Also the choice in the inquiry form.
+   */
+  name: string;
+  /**
+   * Leave empty to use the name.
+   */
+  heading?: string | null;
+  tagline: string;
+  /**
+   * As shown, e.g. $18,000
+   */
+  price: string;
+  features?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  placement: 'grid' | 'champion';
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-team".
+ */
+export interface AwardsTeam {
+  id: number;
+  name: string;
+  role: string;
+  bio: string;
+  photo?: (number | null) | Media;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-faqs".
+ */
+export interface AwardsFaq {
+  id: number;
+  question: string;
+  answer: string;
+  /**
+   * e.g. Go to the Nominate page →
+   */
+  linkLabel?: string | null;
+  linkHref?: string | null;
+  /**
+   * Pages this question appears on.
+   */
+  pages: ('home' | 'categories' | 'faq' | 'nominate' | 'privacy')[];
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-legal-pages".
+ */
+export interface AwardsLegalPage {
+  id: number;
+  title: string;
+  slug: 'privacy' | 'terms-of-service';
+  lead?: string | null;
+  /**
+   * Links: write [text](/contact) or [text](https://…).
+   */
+  body?:
+    | {
+        kind: 'p' | 'h2' | 'h3' | 'cookies';
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  faq?: {
+    show?: boolean | null;
+    heading?: string | null;
+    text?: string | null;
+    moreHeading?: string | null;
+    moreText?: string | null;
+  };
+  cta?: {
+    show?: boolean | null;
+    line1?: string | null;
+    line2?: string | null;
+    text?: string | null;
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Every page of sheandsuccessfoundation.ca. Open a page, then a section, to edit its words, buttons and pictures.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "foundation-pages".
+ */
+export interface FoundationPage {
+  id: number;
+  title: string;
+  /**
+   * e.g. /about
+   */
+  path: string;
+  fillout?: boolean | null;
+  /**
+   * Open a section to change its texts, links and pictures. The layout of each section stays as designed.
+   */
+  sections?:
+    | {
+        label?: string | null;
+        template?: string | null;
+        slots?:
+          | {
+              key?: string | null;
+              kind?: ('text' | 'link' | 'image') | null;
+              label?: string | null;
+              text?: string | null;
+              /**
+               * A page like /about, or a full https:// link.
+               */
+              href?: string | null;
+              image?: (number | null) | Media;
+              alt?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Stories on the Foundation website. Newest first; the first four show at the top of the Stories page.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "foundation-stories".
+ */
+export interface FoundationStory {
+  id: number;
+  title: string;
+  /**
+   * The story opens at /stories/<this>.
+   */
+  slug: string;
+  date: string;
+  author?: string | null;
+  category?: ('Founder' | 'Leadership' | 'Growth' | 'Strategy' | 'Insight' | 'Interview' | 'News') | null;
+  draft?: boolean | null;
+  summary: string;
+  image?: (number | null) | Media;
+  body?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
   updatedAt: string;
   createdAt: string;
 }
@@ -1142,6 +1452,38 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'authors';
         value: number | Author;
+      } | null)
+    | ({
+        relationTo: 'awards-categories';
+        value: number | AwardsCategory;
+      } | null)
+    | ({
+        relationTo: 'awards-judges';
+        value: number | AwardsJudge;
+      } | null)
+    | ({
+        relationTo: 'awards-packages';
+        value: number | AwardsPackage;
+      } | null)
+    | ({
+        relationTo: 'awards-team';
+        value: number | AwardsTeam;
+      } | null)
+    | ({
+        relationTo: 'awards-faqs';
+        value: number | AwardsFaq;
+      } | null)
+    | ({
+        relationTo: 'awards-legal-pages';
+        value: number | AwardsLegalPage;
+      } | null)
+    | ({
+        relationTo: 'foundation-pages';
+        value: number | FoundationPage;
+      } | null)
+    | ({
+        relationTo: 'foundation-stories';
+        value: number | FoundationStory;
       } | null)
     | ({
         relationTo: 'users';
@@ -1558,6 +1900,7 @@ export interface DirectoryPagesSelect<T extends boolean = true> {
  * via the `definition` "submissions_select".
  */
 export interface SubmissionsSelect<T extends boolean = true> {
+  site?: T;
   type?: T;
   email?: T;
   name?: T;
@@ -1657,6 +2000,194 @@ export interface AuthorsSelect<T extends boolean = true> {
         instagram?: T;
       };
   wpId?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-categories_select".
+ */
+export interface AwardsCategoriesSelect<T extends boolean = true> {
+  name?: T;
+  anchor?: T;
+  tagline?: T;
+  description?: T;
+  image?: T;
+  order?: T;
+  home?:
+    | T
+    | {
+        show?: T;
+        featured?: T;
+        order?: T;
+        eyebrow?: T;
+        title?: T;
+        text?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-judges_select".
+ */
+export interface AwardsJudgesSelect<T extends boolean = true> {
+  name?: T;
+  role?: T;
+  bio?: T;
+  photo?: T;
+  year?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-packages_select".
+ */
+export interface AwardsPackagesSelect<T extends boolean = true> {
+  name?: T;
+  heading?: T;
+  tagline?: T;
+  price?: T;
+  features?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  placement?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-team_select".
+ */
+export interface AwardsTeamSelect<T extends boolean = true> {
+  name?: T;
+  role?: T;
+  bio?: T;
+  photo?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-faqs_select".
+ */
+export interface AwardsFaqsSelect<T extends boolean = true> {
+  question?: T;
+  answer?: T;
+  linkLabel?: T;
+  linkHref?: T;
+  pages?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-legal-pages_select".
+ */
+export interface AwardsLegalPagesSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  lead?: T;
+  body?:
+    | T
+    | {
+        kind?: T;
+        text?: T;
+        id?: T;
+      };
+  faq?:
+    | T
+    | {
+        show?: T;
+        heading?: T;
+        text?: T;
+        moreHeading?: T;
+        moreText?: T;
+      };
+  cta?:
+    | T
+    | {
+        show?: T;
+        line1?: T;
+        line2?: T;
+        text?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "foundation-pages_select".
+ */
+export interface FoundationPagesSelect<T extends boolean = true> {
+  title?: T;
+  path?: T;
+  fillout?: T;
+  sections?:
+    | T
+    | {
+        label?: T;
+        template?: T;
+        slots?:
+          | T
+          | {
+              key?: T;
+              kind?: T;
+              label?: T;
+              text?: T;
+              href?: T;
+              image?: T;
+              alt?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "foundation-stories_select".
+ */
+export interface FoundationStoriesSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  date?: T;
+  author?: T;
+  category?: T;
+  draft?: T;
+  summary?: T;
+  image?: T;
+  body?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }
@@ -1971,6 +2502,821 @@ export interface SiteSetting {
   createdAt?: string | null;
 }
 /**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-homepage".
+ */
+export interface AwardsHomepage {
+  id: number;
+  /**
+   * Second button beside the automatic Nominate button.
+   */
+  hero?: {
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  moment?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    image?: (number | null) | Media;
+    stats?:
+      | {
+          value?: string | null;
+          label?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  powered?: {
+    heading?: string | null;
+    issues?:
+      | {
+          image?: (number | null) | Media;
+          label?: string | null;
+          href?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  origin?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  process?:
+    | {
+        tab?: string | null;
+        tagline?: string | null;
+        heading?: string | null;
+        text?: string | null;
+        buttonKind?: ('nominate' | 'link' | 'none') | null;
+        button?: {
+          label?: string | null;
+          href?: string | null;
+          newTab?: boolean | null;
+        };
+        image?: (number | null) | Media;
+        id?: string | null;
+      }[]
+    | null;
+  impact?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  pillars?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    items?:
+      | {
+          image?: (number | null) | Media;
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  timeline?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  categories?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+  };
+  steps?: {
+    image?: (number | null) | Media;
+    items?:
+      | {
+          icon?: ('person' | 'arrow' | 'document' | 'star') | null;
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  cta?: {
+    heading?: string | null;
+    textOpen?: string | null;
+    textClosed?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * The questions themselves are in Awards website › FAQs (Awards).
+   */
+  faq?: {
+    heading?: string | null;
+    text?: string | null;
+    moreHeading?: string | null;
+    moreText?: string | null;
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-about".
+ */
+export interface AwardsAbout {
+  id: number;
+  hero?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  team?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+  };
+  story?:
+    | {
+        tab?: string | null;
+        tagline?: string | null;
+        heading?: string | null;
+        text?: string | null;
+        image?: (number | null) | Media;
+        id?: string | null;
+      }[]
+    | null;
+  magazine?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  whyNow?: {
+    heading?: string | null;
+    text?: string | null;
+    image?: (number | null) | Media;
+  };
+  principles?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    items?:
+      | {
+          image?: (number | null) | Media;
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  numbers?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    stats?:
+      | {
+          value?: string | null;
+          label?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  benefits?: {
+    items?:
+      | {
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+    image?: (number | null) | Media;
+  };
+  /**
+   * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+   */
+  cta?: {
+    line1?: string | null;
+    line2?: string | null;
+    text?: string | null;
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-categories-page".
+ */
+export interface AwardsCategoriesPage {
+  id: number;
+  hero?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  intro?: {
+    heading?: string | null;
+    text?: string | null;
+  };
+  /**
+   * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+   */
+  cta?: {
+    line1?: string | null;
+    line2?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * The questions themselves are in Awards website › FAQs (Awards).
+   */
+  faq?: {
+    heading?: string | null;
+    text?: string | null;
+    moreHeading?: string | null;
+    moreText?: string | null;
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-sponsorship".
+ */
+export interface AwardsSponsorship {
+  id: number;
+  hero?: {
+    heading?: string | null;
+    text?: string | null;
+  };
+  reasons?: {
+    items?:
+      | {
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  why?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    items?:
+      | {
+          image?: (number | null) | Media;
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  packages?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    championHeading?: string | null;
+  };
+  inquiry?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    /**
+     * Links: [text](tel:+16473957552)
+     */
+    phoneLine?: string | null;
+  };
+  cta?: {
+    line1?: string | null;
+    line2?: string | null;
+    text?: string | null;
+    deckLabel?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-judging".
+ */
+export interface AwardsJudging {
+  id: number;
+  hero?: {
+    heading?: string | null;
+    text?: string | null;
+  };
+  intro?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  standards?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    items?:
+      | {
+          image?: (number | null) | Media;
+          title?: string | null;
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  panel?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    /**
+     * e.g. 2026
+     */
+    year?: string | null;
+    joinHeading?: string | null;
+    joinText?: string | null;
+    joinButton?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+   */
+  cta?: {
+    heading?: string | null;
+    text?: string | null;
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-faq".
+ */
+export interface AwardsFaq1 {
+  id: number;
+  hero?: {
+    heading?: string | null;
+    text?: string | null;
+  };
+  /**
+   * The questions themselves are in Awards website › FAQs (Awards).
+   */
+  faq?: {
+    heading?: string | null;
+    text?: string | null;
+    moreHeading?: string | null;
+    moreText?: string | null;
+  };
+  /**
+   * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+   */
+  cta?: {
+    line1?: string | null;
+    line2?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-contact".
+ */
+export interface AwardsContact {
+  id: number;
+  hero?: {
+    heading?: string | null;
+    text?: string | null;
+  };
+  groups?:
+    | {
+        icon?: ('mail' | 'phone') | null;
+        title?: string | null;
+        text?: string | null;
+        lines?:
+          | {
+              label: string;
+              /**
+               * mailto:… or tel:…
+               */
+              href: string;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  form?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    email?: string | null;
+    /**
+     * Links: [+1 647 395 7552](tel:+16473957552) / [+1 437 778 4446](tel:+14377784446)
+     */
+    phones?: string | null;
+    address?: string | null;
+    topics?:
+      | {
+          text: string;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  /**
+   * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+   */
+  cta?: {
+    line1?: string | null;
+    line2?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-nominate".
+ */
+export interface AwardsNominate {
+  id: number;
+  /**
+   * The status box and the button follow Awards website › Awards settings › Nominations.
+   */
+  hero?: {
+    heading?: string | null;
+    text?: string | null;
+    image?: (number | null) | Media;
+  };
+  who?: {
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+    image?: (number | null) | Media;
+  };
+  how?: {
+    items?:
+      | {
+          title?: string | null;
+          text?: string | null;
+          link?: {
+            label?: string | null;
+            href?: string | null;
+            newTab?: boolean | null;
+          };
+          id?: string | null;
+        }[]
+      | null;
+    image?: (number | null) | Media;
+  };
+  timeline?: {
+    tagline?: string | null;
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * The questions themselves are in Awards website › FAQs (Awards).
+   */
+  faq?: {
+    heading?: string | null;
+    text?: string | null;
+    moreHeading?: string | null;
+    moreText?: string | null;
+  };
+  /**
+   * The gold "Nominate" button is automatic: its words follow the nomination status in Settings.
+   */
+  cta?: {
+    heading?: string | null;
+    text?: string | null;
+    button?: {
+      label?: string | null;
+      href?: string | null;
+      newTab?: boolean | null;
+    };
+  };
+  /**
+   * What Google and social media show for this page.
+   */
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    image?: (number | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-settings".
+ */
+export interface AwardsSetting {
+  id: number;
+  /**
+   * Changes every nomination button, the header button, and the Nominate page.
+   */
+  nominationStatus: 'open' | 'upcoming' | 'closed';
+  nominationYear?: number | null;
+  /**
+   * The external form that opens when nominations are open.
+   */
+  nominationFormUrl?: string | null;
+  statusMessages?: {
+    open?: {
+      title?: string | null;
+      text?: string | null;
+    };
+    upcoming?: {
+      title?: string | null;
+      text?: string | null;
+    };
+    closed?: {
+      title?: string | null;
+      text?: string | null;
+    };
+  };
+  timeline?:
+    | {
+        month?: string | null;
+        title?: string | null;
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  logo?: (number | null) | Media;
+  logoAlt?: string | null;
+  contactEmail?: string | null;
+  /**
+   * Used by every "Download deck" link.
+   */
+  sponsorshipDeck?: (number | null) | Media;
+  mediaKitUrl?: string | null;
+  newsletterText?: string | null;
+  consentText?: string | null;
+  socials?:
+    | {
+        network: 'facebook' | 'instagram' | 'x' | 'linkedin' | 'youtube' | 'tiktok';
+        label: string;
+        href: string;
+        id?: string | null;
+      }[]
+    | null;
+  copyright?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-menus".
+ */
+export interface AwardsMenu {
+  id: number;
+  /**
+   * The gold status button after the menu is automatic.
+   */
+  main?:
+    | {
+        label: string;
+        /**
+         * A site path like /about, or a full https:// link.
+         */
+        href: string;
+        newTab?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * The "Follow us" column is built from Site settings › Footer › Social media.
+   */
+  footer?:
+    | {
+        title: string;
+        links?:
+          | {
+              label: string;
+              /**
+               * A site path like /about, or a full https:// link.
+               */
+              href: string;
+              newTab?: boolean | null;
+              /**
+               * Overrides the link above.
+               */
+              special?: ('deck' | 'mediaKit') | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * The menu at the top and the footer at the bottom of every Foundation page.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "foundation-chrome".
+ */
+export interface FoundationChrome {
+  id: number;
+  /**
+   * Open a section to change its texts, links and pictures. The layout of each section stays as designed.
+   */
+  sections?:
+    | {
+        label?: string | null;
+        template?: string | null;
+        slots?:
+          | {
+              key?: string | null;
+              kind?: ('text' | 'link' | 'image') | null;
+              label?: string | null;
+              text?: string | null;
+              /**
+               * A page like /about, or a full https:// link.
+               */
+              href?: string | null;
+              image?: (number | null) | Media;
+              alt?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "homepage_select".
  */
@@ -2075,6 +3421,863 @@ export interface SiteSettingsSelect<T extends boolean = true> {
   emails?: T;
   phones?: T;
   contactFormUrl?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-homepage_select".
+ */
+export interface AwardsHomepageSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  moment?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        image?: T;
+        stats?:
+          | T
+          | {
+              value?: T;
+              label?: T;
+              id?: T;
+            };
+      };
+  powered?:
+    | T
+    | {
+        heading?: T;
+        issues?:
+          | T
+          | {
+              image?: T;
+              label?: T;
+              href?: T;
+              id?: T;
+            };
+      };
+  origin?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  process?:
+    | T
+    | {
+        tab?: T;
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        buttonKind?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+        id?: T;
+      };
+  impact?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  pillars?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        items?:
+          | T
+          | {
+              image?: T;
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+      };
+  timeline?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  categories?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+      };
+  steps?:
+    | T
+    | {
+        image?: T;
+        items?:
+          | T
+          | {
+              icon?: T;
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+      };
+  cta?:
+    | T
+    | {
+        heading?: T;
+        textOpen?: T;
+        textClosed?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  faq?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        moreHeading?: T;
+        moreText?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-about_select".
+ */
+export interface AwardsAboutSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  team?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+      };
+  story?:
+    | T
+    | {
+        tab?: T;
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        image?: T;
+        id?: T;
+      };
+  magazine?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  whyNow?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        image?: T;
+      };
+  principles?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        items?:
+          | T
+          | {
+              image?: T;
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+      };
+  numbers?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        stats?:
+          | T
+          | {
+              value?: T;
+              label?: T;
+              id?: T;
+            };
+      };
+  benefits?:
+    | T
+    | {
+        items?:
+          | T
+          | {
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+        image?: T;
+      };
+  cta?:
+    | T
+    | {
+        line1?: T;
+        line2?: T;
+        text?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-categories-page_select".
+ */
+export interface AwardsCategoriesPageSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  intro?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+      };
+  cta?:
+    | T
+    | {
+        line1?: T;
+        line2?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  faq?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        moreHeading?: T;
+        moreText?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-sponsorship_select".
+ */
+export interface AwardsSponsorshipSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+      };
+  reasons?:
+    | T
+    | {
+        items?:
+          | T
+          | {
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  why?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        items?:
+          | T
+          | {
+              image?: T;
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+      };
+  packages?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        championHeading?: T;
+      };
+  inquiry?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        phoneLine?: T;
+      };
+  cta?:
+    | T
+    | {
+        line1?: T;
+        line2?: T;
+        text?: T;
+        deckLabel?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-judging_select".
+ */
+export interface AwardsJudgingSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+      };
+  intro?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  standards?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        items?:
+          | T
+          | {
+              image?: T;
+              title?: T;
+              text?: T;
+              id?: T;
+            };
+      };
+  panel?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        year?: T;
+        joinHeading?: T;
+        joinText?: T;
+        joinButton?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  cta?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-faq_select".
+ */
+export interface AwardsFaqSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+      };
+  faq?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        moreHeading?: T;
+        moreText?: T;
+      };
+  cta?:
+    | T
+    | {
+        line1?: T;
+        line2?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-contact_select".
+ */
+export interface AwardsContactSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+      };
+  groups?:
+    | T
+    | {
+        icon?: T;
+        title?: T;
+        text?: T;
+        lines?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  form?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        email?: T;
+        phones?: T;
+        address?: T;
+        topics?:
+          | T
+          | {
+              text?: T;
+              id?: T;
+            };
+      };
+  cta?:
+    | T
+    | {
+        line1?: T;
+        line2?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-nominate_select".
+ */
+export interface AwardsNominateSelect<T extends boolean = true> {
+  hero?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        image?: T;
+      };
+  who?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+        image?: T;
+      };
+  how?:
+    | T
+    | {
+        items?:
+          | T
+          | {
+              title?: T;
+              text?: T;
+              link?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                    newTab?: T;
+                  };
+              id?: T;
+            };
+        image?: T;
+      };
+  timeline?:
+    | T
+    | {
+        tagline?: T;
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  faq?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        moreHeading?: T;
+        moreText?: T;
+      };
+  cta?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+            };
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-settings_select".
+ */
+export interface AwardsSettingsSelect<T extends boolean = true> {
+  nominationStatus?: T;
+  nominationYear?: T;
+  nominationFormUrl?: T;
+  statusMessages?:
+    | T
+    | {
+        open?:
+          | T
+          | {
+              title?: T;
+              text?: T;
+            };
+        upcoming?:
+          | T
+          | {
+              title?: T;
+              text?: T;
+            };
+        closed?:
+          | T
+          | {
+              title?: T;
+              text?: T;
+            };
+      };
+  timeline?:
+    | T
+    | {
+        month?: T;
+        title?: T;
+        text?: T;
+        id?: T;
+      };
+  logo?: T;
+  logoAlt?: T;
+  contactEmail?: T;
+  sponsorshipDeck?: T;
+  mediaKitUrl?: T;
+  newsletterText?: T;
+  consentText?: T;
+  socials?:
+    | T
+    | {
+        network?: T;
+        label?: T;
+        href?: T;
+        id?: T;
+      };
+  copyright?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "awards-menus_select".
+ */
+export interface AwardsMenusSelect<T extends boolean = true> {
+  main?:
+    | T
+    | {
+        label?: T;
+        href?: T;
+        newTab?: T;
+        id?: T;
+      };
+  footer?:
+    | T
+    | {
+        title?: T;
+        links?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              newTab?: T;
+              special?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "foundation-chrome_select".
+ */
+export interface FoundationChromeSelect<T extends boolean = true> {
+  sections?:
+    | T
+    | {
+        label?: T;
+        template?: T;
+        slots?:
+          | T
+          | {
+              key?: T;
+              kind?: T;
+              label?: T;
+              text?: T;
+              href?: T;
+              image?: T;
+              alt?: T;
+              id?: T;
+            };
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

@@ -1,0 +1,14 @@
+/* Extra layout used by pages added after the move (Advertise, stories). Uses the site's own colours and spacing. */
+.adv_grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.adv_grid .layout367_card-small-content { justify-content: flex-start; }
+.adv_card-cta { background-color: var(--color-scheme-1--accent, #ebd4e2); }
+html { scroll-behavior: smooth; }
+@media screen and (max-width: 991px) { .adv_grid { grid-template-columns: repeat(2, 1fr); } }
+@media screen and (max-width: 767px) { .adv_grid { grid-template-columns: 1fr; gap: 1.5rem; } .adv_grid .layout367_card-small-content { padding: 1.5rem; } }
+/* Story pages */
+.story_meta { display: flex; flex-direction: column; gap: .5rem; }
+.story_body { font-size: 1.125rem; line-height: 1.7; }
+.story_body img { border-radius: var(--_ui-styles---radius--large, 1rem); max-width: 100%; height: auto; }
+.story_share { display: flex; flex-direction: column; gap: 1rem; border-top: 1px solid var(--color-scheme-1--border, #ddd); padding-top: 2rem; }
+.story_share-links { display: flex; gap: 1rem; flex-wrap: wrap; }
+@media screen and (max-width: 991px) { .blog-post-header3_content { grid-template-columns: 1fr; gap: 2.5rem; } }

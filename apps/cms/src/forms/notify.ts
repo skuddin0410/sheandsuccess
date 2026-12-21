@@ -9,11 +9,22 @@ import type { Payload } from 'payload'
 import { getServerURL } from '../utilities/revalidate'
 import { smtpConfigured } from './email'
 
-type FormKind = 'contact'
+type FormKind = 'contact' | 'awards-contact' | 'awards-sponsorship'
 
 const CONTACT_LABELS: [string, string][] = [
   ['name', 'Name'],
   ['email', 'Email'],
+  ['message', 'Message'],
+  ['source', 'Sent from'],
+]
+
+const AWARDS_LABELS: [string, string][] = [
+  ['name', 'Name'],
+  ['email', 'Email'],
+  ['phone', 'Phone'],
+  ['company', 'Organization'],
+  ['topic', 'Interested in'],
+  ['package', 'Package of interest'],
   ['message', 'Message'],
   ['source', 'Sent from'],
 ]
@@ -25,6 +36,20 @@ const KINDS: Record<FormKind, { title: string; env: string; fallback: string; la
     fallback: 'info@sheandsuccess.ca',
     labels: () => CONTACT_LABELS,
     headline: (v) => oneLine(v.name || 'Someone'),
+  },
+  'awards-contact': {
+    title: 'Awards website — contact message',
+    env: 'FORMS_NOTIFY_AWARDS_TO',
+    fallback: 'info@sheandsuccess.ca',
+    labels: () => AWARDS_LABELS,
+    headline: (v) => oneLine(`${v.topic ? v.topic + ' — ' : ''}${v.name || 'Someone'}`),
+  },
+  'awards-sponsorship': {
+    title: 'Awards website — sponsorship inquiry',
+    env: 'FORMS_NOTIFY_AWARDS_TO',
+    fallback: 'info@sheandsuccess.ca',
+    labels: () => AWARDS_LABELS,
+    headline: (v) => oneLine(`${v.company || v.name || 'Someone'}${v.package ? ' (' + v.package + ')' : ''}`),
   },
 }
 
