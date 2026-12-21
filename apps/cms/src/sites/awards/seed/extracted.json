@@ -1,0 +1,529 @@
+{
+  "faqs": {
+    "home": [
+      {
+        "q": "Who can be nominated?",
+        "a": "Any woman entrepreneur, founder, executive, creator, or community leader working in Canada is eligible. Nominations are open nationwide and self-nominations are welcome."
+      },
+      {
+        "q": "How are winners selected?",
+        "a": "Expert judges from across Canada evaluate nominees against clear criteria including impact, innovation, leadership, and community contribution. The process is transparent and rigorous."
+      },
+      {
+        "q": "Can I attend the gala?",
+        "a": "As this is a virtual gala, you can attend the awards ceremony from anywhere. We are currently building a waitlist for early access and event updates."
+      },
+      {
+        "q": "Is this awards program only for Canada?",
+        "a": "The inaugural year focuses on Canadian women leaders. Global nominations may be considered in future years."
+      },
+      {
+        "q": "How much does it cost to nominate?",
+        "a": "The nomination process is free and open to all, ensuring merit-based recognition."
+      },
+      {
+        "q": "Who qualifies to nominate?",
+        "a": "Anyone can nominate a woman leader they admire. You don't need to be affiliated with an organization or know the nominee personally. Self-nominations are equally welcome and encouraged."
+      },
+      {
+        "q": "What's the nomination deadline?",
+        "a": "The nomination deadline has passed. All submissions are now locked, and the verification process has begun."
+      },
+      {
+        "q": "How does judging actually work?",
+        "a": "Expert judges from across Canada evaluate each nominee using transparent criteria including impact, innovation, leadership, and community contribution. Every submission receives rigorous review."
+      }
+    ],
+    "categories": [
+      {
+        "q": "Can I nominate myself?",
+        "a": "Yes. Self-nominations are welcome and equally valued. We want to hear directly from leaders who are making waves. Self-nominations carry the same weight as external ones in our review process."
+      },
+      {
+        "q": "Do I need to be Canadian?",
+        "a": "Our awards celebrate women leaders across Canada. Global nominations are considered on a case-by-case basis if the nominee has significant Canadian impact."
+      },
+      {
+        "q": "What if I'm not sure which category fits?",
+        "a": "Each category has clear descriptions and examples. You can nominate in the category that best reflects the nominee's primary impact, or contact us for guidance."
+      },
+      {
+        "q": "Which category fits best?",
+        "a": "Each award has its own focus and criteria. Start with the category that best matches the nominee's primary work, and our team can help clarify if needed."
+      },
+      {
+        "q": "Is there a deadline for nominations?",
+        "a": "Yes. Check our homepage for the current nomination deadline. Early submissions help us review thoroughly and notify finalists in time for the gala."
+      },
+      {
+        "q": "When is the deadline?",
+        "a": "Nomination windows close on set dates each year. Check the homepage for exact deadlines and plan ahead to ensure your submission is complete and thoughtful."
+      },
+      {
+        "q": "How are winners selected?",
+        "a": "Our judging panel reviews all nominations against clear criteria. Learn more about our transparent process on the Judging Panel page."
+      },
+      {
+        "q": "How does judging work?",
+        "a": "Our panel reviews every nomination against clear criteria focused on impact, innovation, and leadership. Head to the Judging Panel page for the full transparent process."
+      },
+      {
+        "q": "Can organizations nominate multiple people?",
+        "a": "Absolutely. There's no limit on nominations per organization. Each nomination is reviewed independently on its merits."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who can be nominated?",
+        "a": "Any woman entrepreneur, founder, executive, creator, or community leader working in Canada is eligible. Nominations are open nationwide, with optional global consideration for relevant leaders."
+      },
+      {
+        "q": "What is the nomination deadline?",
+        "a": "Deadlines are posted on the Nominate page. Mark your calendar early—we announce key dates well in advance to give you time to prepare.",
+        "href": "nominate-now.dc.html",
+        "link": "Go to the Nominate page →"
+      },
+      {
+        "q": "Can I nominate myself?",
+        "a": "Yes. Self-nominations are welcome and encouraged. Visit the Nominate page to submit your own story and accomplishments directly.",
+        "href": "nominate-now.dc.html",
+        "link": "Go to the Nominate page →"
+      },
+      {
+        "q": "How is the judging done?",
+        "a": "Our judging process is transparent and rigorous. Learn more on the Judging Panel page, where we detail our criteria, panel composition, and selection methodology.",
+        "href": "judging-panel.dc.html",
+        "link": "See the judging panel →"
+      },
+      {
+        "q": "How do I become a sponsor?",
+        "a": "We welcome Founding Partners who share our vision. Download our Sponsorship Deck or contact us directly to explore partnership opportunities and benefits.",
+        "href": "sponsors-partners.dc.html",
+        "link": "Sponsorship opportunities →"
+      },
+      {
+        "q": "How do I get gala tickets?",
+        "a": "The gala is a virtual event, so you can attend the awards ceremony from anywhere. Contact us for event access and updates.",
+        "href": "contact.dc.html",
+        "link": "Contact us →"
+      },
+      {
+        "q": "When does nomination close?",
+        "a": "Closing dates are listed on the Nominate page. We announce all dates early so you have ample time to gather materials and craft a strong submission.",
+        "href": "nominate-now.dc.html",
+        "link": "Go to the Nominate page →"
+      },
+      {
+        "q": "Can I submit my own name?",
+        "a": "Absolutely. Self-nominations are not only allowed but encouraged. Head to the Nominate page to share your achievements and vision in your own words."
+      },
+      {
+        "q": "How does judging work?",
+        "a": "Our process is built on transparency and expertise. The Judging Panel page walks you through our criteria, who sits on the panel, and exactly how winners are selected."
+      },
+      {
+        "q": "What about sponsoring?",
+        "a": "Founding Partners are at the heart of what we do. Download our Sponsorship Deck to see the full range of benefits, or reach out directly to discuss how your organization can be part of this inaugural year.",
+        "href": "assets/docs/she-and-success-sponsorship-deck-2026.pdf",
+        "link": "Download the sponsorship deck (PDF) →"
+      }
+    ],
+    "nominate": [
+      {
+        "q": "Who can nominate?",
+        "a": "Anyone can nominate. Colleagues, friends, family, business partners, or community members can put forward a woman entrepreneur they believe deserves recognition. Self-nominations are welcome too."
+      },
+      {
+        "q": "Is self-nomination allowed?",
+        "a": "Yes. We encourage women entrepreneurs to nominate themselves. Your story matters, and you know your impact best."
+      },
+      {
+        "q": "Is there a nomination fee?",
+        "a": "No. Nominations are completely free. We believe recognition should be accessible to all."
+      },
+      {
+        "q": "How are winners selected?",
+        "a": "Our judging panel reviews all nominations against clear criteria including innovation, leadership, community impact, and business growth. Finalists are announced before the awards gala."
+      },
+      {
+        "q": "What are the award categories?",
+        "a": "We recognize excellence across ten categories. See the Categories page for the full list and descriptions."
+      },
+      {
+        "q": "When is the nomination deadline?",
+        "a": "The nomination deadline has passed. All submissions are now locked, and the verification process has begun."
+      },
+      {
+        "q": "Can I nominate someone outside Canada?",
+        "a": "Our primary focus is celebrating Canadian women entrepreneurs. Global nominations may be considered if the nominee has significant Canadian business operations."
+      },
+      {
+        "q": "What information do I need to nominate?",
+        "a": "You'll provide the nominee's name, business details, location, and a description of their achievements and impact. You'll also confirm your own contact information."
+      },
+      {
+        "q": "How will I know if my nomination was received?",
+        "a": "You'll receive a confirmation email after submitting your nomination. Keep this for your records."
+      },
+      {
+        "q": "Can I nominate multiple people?",
+        "a": "Yes. Submit a separate nomination for each person you'd like to recognize."
+      }
+    ],
+    "privacy": [
+      {
+        "q": "How is my data protected?",
+        "a": "We use industry-standard encryption and secure servers to protect all personal information. Your nomination details, contact information, and any data shared through our forms are safeguarded with care and never shared without your consent."
+      },
+      {
+        "q": "Can I unsubscribe from emails?",
+        "a": "Yes. Every email we send includes an unsubscribe link at the bottom. You can manage your preferences anytime, and we'll respect your choice immediately."
+      },
+      {
+        "q": "What happens to nomination information?",
+        "a": "Nomination data is used solely for program administration and judging. We keep your information confidential throughout the process and do not sell or share it with third parties."
+      },
+      {
+        "q": "Do you use cookies?",
+        "a": "We use cookies to improve your browsing experience and understand how visitors use our site. You can control cookie settings through your browser at any time."
+      },
+      {
+        "q": "How long do you keep my data?",
+        "a": "We retain nomination and contact information for the duration of the awards program and one year after. You can request deletion of your data at any time by contacting us."
+      },
+      {
+        "q": "Is my information shared with sponsors?",
+        "a": "No. Sponsor information is kept separate from nominee and nominator data. We never share personal details without explicit permission."
+      },
+      {
+        "q": "What third-party services do you use?",
+        "a": "We use email platforms, ticketing systems, and analytics tools to run the program smoothly. All partners are bound by strict confidentiality agreements."
+      },
+      {
+        "q": "Can I access my personal information?",
+        "a": "Absolutely. You have the right to request, review, and correct any personal data we hold about you. Contact us and we'll provide it within ten business days."
+      },
+      {
+        "q": "How do I report a privacy concern?",
+        "a": "If you have concerns about how we handle your data, reach out to us directly through our contact page. We take all privacy matters seriously and respond promptly."
+      },
+      {
+        "q": "Do you collect sensitive information?",
+        "a": "We collect only what's necessary for nominations and program communication. We never ask for financial information, health data, or other sensitive details unless required by law."
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "business-woman-of-the-year",
+      "name": "Business Woman of the Year",
+      "tag": "The Pinnacle Award for Excellence in Leadership",
+      "desc": "This is our most prestigious honour, celebrating an extraordinary woman whose vision, innovation, and leadership have set new benchmarks for success in the Canadian business landscape. This award recognizes a leader who has not only achieved significant financial growth but has also built a sustainable company culture and inspired others along the way.",
+      "img": "assets/img/cat-business-woman.jpeg",
+      "n": 1
+    },
+    {
+      "id": "women-in-finance",
+      "name": "Women in Finance Award",
+      "tag": "Transforming Wealth & Economic Empowerment",
+      "desc": "Honouring founders, executives, or financial experts who are transforming the finance and fintech sectors. This award goes beyond the balance sheet; it recognizes women who are advancing financial literacy, democratizing access to capital, and creating more inclusive financial systems for women.",
+      "img": "assets/img/cat-finance.jpeg",
+      "n": 2
+    },
+    {
+      "id": "women-in-tech",
+      "name": "Women in Tech Award",
+      "tag": "Driving the Digital Future",
+      "desc": "Recognizing a woman entrepreneur or leader who is driving innovation, breaking barriers, and shaping the future through technology. Whether leading a software startup, driving digital transformation in a legacy firm, or pioneering AI, this winner is rewriting the code of Canadian business.",
+      "img": "assets/img/cat-tech.jpeg",
+      "n": 3
+    },
+    {
+      "id": "community-impact",
+      "name": "Community Impact Award",
+      "tag": "Heart of the Community",
+      "desc": "Highlighting women-led initiatives that drive meaningful change and social development in local communities. This award celebrates the “local heroes” whose businesses or non-profits are deeply embedded in the fabric of their neighbourhoods, creating safety, opportunity, and connection.",
+      "img": "assets/img/cat-community.jpeg",
+      "n": 4
+    },
+    {
+      "id": "black-business-woman-of-the-year",
+      "name": "Black Business Woman of the Year",
+      "tag": "Excellence, Resilience, and Legacy",
+      "desc": "Honouring an inspiring Black entrepreneur who exemplifies excellence and leadership. This award celebrates a woman who is not only driving business success but is also a pillar of strength, paving the way for economic empowerment within the Black community.",
+      "img": "assets/img/cat-black-business-woman.jpeg",
+      "n": 5
+    },
+    {
+      "id": "women-in-real-estate-construction",
+      "name": "Women in Real Estate & Construction Award",
+      "tag": "Building Foundations, Breaking Barriers",
+      "desc": "Acknowledging women who are reshaping traditionally male-dominated sectors. From residential and commercial real estate to construction management and architecture, this award honours the women literally building our future.",
+      "img": "assets/img/cat-real-estate.jpeg",
+      "n": 6
+    },
+    {
+      "id": "sustainability-social-enterprise",
+      "name": "Sustainability & Social Enterprise Award",
+      "tag": "Profit with Purpose",
+      "desc": "Honouring women entrepreneurs building environmentally conscious and socially responsible ventures. This category is for the changemakers proving that you can protect the planet and people while running a profitable business.",
+      "img": "assets/img/cat-sustainability.jpeg",
+      "n": 7
+    },
+    {
+      "id": "women-in-stem",
+      "name": "Women in STEM Excellence Award",
+      "tag": "Pioneering Science & Engineering",
+      "desc": "Celebrating innovation and leadership in Science, Technology, Engineering, or Mathematics. This award recognizes women translating complex scientific concepts into real-world solutions that advance health, infrastructure, or knowledge.",
+      "img": "assets/img/cat-stem.jpeg",
+      "n": 8
+    },
+    {
+      "id": "indigenous-woman-entrepreneur",
+      "name": "Indigenous Woman Entrepreneur of the Year",
+      "tag": "Honouring Heritage & Economic Sovereignty",
+      "desc": "Celebrating an Indigenous business leader (First Nations, Métis, or Inuit) whose innovation and entrepreneurship are making a lasting impact. This award recognizes the balance of cultural stewardship with economic growth.",
+      "img": "assets/img/cat-indigenous.jpeg",
+      "n": 9
+    },
+    {
+      "id": "lgbtq-woman-entrepreneur",
+      "name": "LGBTQ+ Woman Entrepreneur of the Year",
+      "tag": "The Power of Authenticity",
+      "desc": "Recognizing a trailblazing entrepreneur from the LGBTQ+ community. This award honors a leader who brings her full, authentic self to the business world, proving that diversity is a competitive advantage.",
+      "img": "assets/img/cat-lgbtq.jpeg",
+      "n": 10
+    }
+  ],
+  "tiers": [
+    {
+      "badge": "Exclusive",
+      "name": "Presenting Partner",
+      "tag": "For brands that champion women who lead and inspire",
+      "price": "$18,000",
+      "features": [
+        "Exclusive title recognition as Presenting Partner of the She & Success Business Awards 2026",
+        "Top-tier logo placement on the awards website, virtual event screens, and all key digital creatives",
+        "3–5 minute welcome or keynote address during the virtual awards ceremony",
+        "Opportunity to present a premier award category (live or pre-recorded)",
+        "60–90 second brand video played during the virtual ceremony",
+        "Premium social media spotlight campaign (pre-event + post-event)",
+        "Logo and backlink included in all official email campaigns and registrations",
+        "Mention in press release and post-event recap content"
+      ]
+    },
+    {
+      "badge": "Partner",
+      "name": "Empowerment Partner",
+      "tag": "Driving impact, visibility, and change",
+      "price": "$15,000",
+      "features": [
+        "Recognition as Empowerment Partner across awards website and event materials",
+        "60–90 second brand video played during the virtual ceremony",
+        "Opportunity to present a premier award category (live or pre-recorded)",
+        "Logo inclusion in official email marketing campaigns",
+        "Sponsored social media posts (pre-event + post-event)",
+        "Prominent logo placement on the awards website, virtual event screens, and digital certificates",
+        "Mention in press release and post-event recap content"
+      ]
+    },
+    {
+      "badge": "Partner",
+      "name": "Catalyst Partner",
+      "tag": "Supporting growth, confidence, and momentum",
+      "price": "$10,000",
+      "features": [
+        "Recognition as Catalyst Partner on the awards website",
+        "Opportunity to present a premier award category (live or pre-recorded)",
+        "Logo placement on the awards website, virtual event screens",
+        "Brand mention in selected email communications",
+        "Group sponsor recognition during the virtual ceremony",
+        "Opportunity to submit a congratulatory message displayed during the event",
+        "Social media thank-you mention post-event",
+        "Premium social media spotlight campaign (pre-event + post-event)",
+        "Mention in press release and post-event recap content",
+        "Inclusion in the official sponsors’ list across awards platforms"
+      ]
+    },
+    {
+      "badge": "Partner",
+      "name": "Community Partner",
+      "tag": "Rooted in collaboration and support",
+      "price": "$8,000",
+      "features": [
+        "Recognition as Community Partner of the She & Success Business Awards",
+        "Social media thank-you mention highlighting community impact",
+        "Logo placement on the awards website under Community Partners",
+        "Opportunity to share a short community message or quote",
+        "Brand mention during the virtual ceremony’s community acknowledgment",
+        "Logo inclusion in post-event recap and community highlights",
+        "Inclusion in community-focused email communications",
+        "Mention in press release and post-event recap content",
+        "Opportunity to present a premier award category (live or pre-recorded)"
+      ]
+    },
+    {
+      "badge": "Category",
+      "name": "Category Champion Partner",
+      "tag": "For brands that proudly champion excellence in a specific category",
+      "price": "$5,000",
+      "features": [
+        "Exclusive naming rights to one award category (e.g., “Women in Tech Award – Presented by [Brand]”)",
+        "Logo featured on the category’s digital certificate/trophy",
+        "Logo placement alongside the sponsored category on the awards website",
+        "Social media shout-out tagging the brand with the category winner",
+        "Brand mention during the virtual award announcement",
+        "Brand inclusion in email communications related to the category",
+        "Opportunity to present the category winner (live or pre-recorded)",
+        "Mention in press release and post-event recap content"
+      ]
+    }
+  ],
+  "judges": [
+    {
+      "img": "assets/judges/emily-lyons.jpg",
+      "name": "Emily Lyons",
+      "role": "Founder and CEO of Lyons Elite and Femme Fatale Media",
+      "bio": "Emily Lyons is a multi-venture entrepreneur, speaker, and CEO of several award-winning companies including Femme Fatale Media, Lyons Elite Matchmaking, True Glue Beauty, and Tangerine. Known for blending fierce creativity with relentless execution, Emily built her empire from a basement apartment and a broken heart- turning pain into purpose and setbacks into startups."
+    },
+    {
+      "img": "assets/judges/jennifer-menard-shand.jpg",
+      "name": "Jennifer Ménard-Shand",
+      "role": "Founder & CEO, Staff Shop & FireFlames",
+      "bio": "Jennifer Ménard-Shand is a humble First Nations Ojibwe and French-Canadian wife, mother, entrepreneur, and speaker. She is Founder & CEO of Staff Shop, an award-winning, certified diverse people strategy firm serving North America, and the creator of FireFlames, a premium hot-sauce brand rooted in reconciliation through entrepreneurship."
+    },
+    {
+      "img": "assets/judges/naila-qazi.jpg",
+      "name": "Naila Qazi",
+      "role": "CEO & Founder of CCL Canada",
+      "bio": "Naila Qazi is a Global Excellence Award winner recognized by the Association of Change Management for her leadership in driving transformation worldwide. She has lived and worked across several continents, bringing a deep understanding of diverse cultures and the complexities of scaling organizations globally."
+    },
+    {
+      "img": "assets/judges/tehmina-chaudhry.jpg",
+      "name": "Tehmina A Chaudhry",
+      "role": "Founder & President of Canada Startup Association",
+      "bio": "Tehmina A Chaudhry is the Founder & President of Canada Startup Association, a selfsustaining platform supporting immigrant and underrepresented entrepreneurs in Canada. A startup enabler, impact-driven leader, and community builder, Tehmina has bootstrapped CSA into a thriving network that provides mentorship, funding opportunities, and global expansion support."
+    },
+    {
+      "img": "assets/judges/marlina-ramchandran.jpg",
+      "name": "Marlina Ramchandran",
+      "role": "Strategic Innovation, Policy & Ecosystem Leader",
+      "bio": "Marlina Ramchandran is a strategic innovation and ecosystem leader with over a decade of experience designing, funding, and scaling entrepreneurship and workforce development initiatives across Canada and India. She operates at the intersection of government, academia, startups, and funders, translating national policy priorities into high-impact, founder-centered programs that strengthen inclusive economic growth."
+    },
+    {
+      "img": "assets/judges/raj-girn.jpg",
+      "name": "Raj Girn",
+      "role": "Founder, Chairwoman, Chief Executive Officer, Chief Marketing & Revenue Officer at RG Media Enterprises Inc. o/a THE OPEN CHEST CONFIDENCE ACADEMY & Anokhi Life",
+      "bio": "Raj Girn is a distinguished, multi-award-winning serial entrepreneur and multimedia personality with over two decades of experience collaborating with Fortune 500 companies and high-profile celebrities in both Hollywood and Bollywood. She established her multimedia and events brand, ANOKHI, in 2002 as a single mother and woman of color, notably without formal degrees in business, media, or journalism, nor pre-existing celebrity or corporate connections."
+    },
+    {
+      "img": "assets/judges/sheena-yap-chan.jpg",
+      "name": "Sheena Yap Chan",
+      "role": "Founder of The Tao of Self-Confidence",
+      "bio": "Sheena Yap Chan is a Wall Street Journal and Publishers Weekly bestselling author, TEDx speaker, keynote speaker, strategist, and award-winning podcaster recognized for her work in elevating women’s leadership and self-confidence through the power of media and visibility. She is the founder of the Confidence Through Visibility™ movement and host of The Tao of Self-Confidence podcast, ranked in the top 0.5% globally with over 1.3 million downloads and 800+ interviews featuring celebrities, CEOs, and cultural icons."
+    },
+    {
+      "img": "assets/judges/grace-kusta-nasralla.jpg",
+      "name": "Grace Kusta Nasralla",
+      "role": "Director of Operations at e-presence Consultants Inc",
+      "bio": "I grew up in a home that was managed by entrepreneurs. My parents owned and operated a Sewing Supplies store in Beirut, Lebanon. As a teenager, I was hired by my Dad every summer to help run the business. So, I grew familiar with entrepreneurship at an early age. After I graduated from University, I worked in the corporate world for many years. In 2005, I started taking on web design projects in addition to my corporate job and built a small client base. Watching that grow prompted me to register a business."
+    },
+    {
+      "img": "assets/judges/morgan-lorimer.jpg",
+      "name": "Morgan Lorimer",
+      "role": "Senior Manager, Cohort Programs, Innovation Ecosystems at MaRS Discovery District",
+      "bio": "Morgan is the senior manager of cohort programs at MaRS Discovery District, where she leads a portfolio of five accelerator programs supporting the commercialization of early-stage technologies. She works closely with founders, governments and industry to help ventures scale and succeed in global markets, with a focus on inclusive innovation and systems-level impact."
+    },
+    {
+      "img": "assets/judges/andrea-sesum.jpg",
+      "name": "Andrea Šešum",
+      "role": "Entrepreneur | Education Strategist | Harvard Business Review Advisory Council Member",
+      "bio": "Andrea Šešum is a Canadian education entrepreneur and Founder & CEO of SMART Owl™, a nationally recognized education consulting and curriculum development firm serving postsecondary institutions across Canada. With more than 15 years of experience in regulatory strategy, workforce-aligned program design, and institutional growth, she is known for transforming complex compliance environments into scalable, future-ready education models."
+    },
+    {
+      "img": "assets/judges/komal-jafri.jpg",
+      "name": "Komal Jafri",
+      "role": "Regional Manager, Women in Enterprise, Central Canada Small Business Banking at TD Business Banking",
+      "bio": "With over 10 years of experience in the banking industry, Komal has built a strong foundation in personal banking, mortgages, and small business banking before stepping into her current role as Regional Manager, Small Business Banking – Central Canada, TD Women in Enterprise. Passionate about empowering women-owned and women-led businesses, Komal is a firm believer in the power of women supporting women."
+    },
+    {
+      "img": "assets/judges/jody-steinhauer.jpg",
+      "name": "Jody Steinhauer",
+      "role": "Founder and CBO (Chief Bargains Officer) of Bargains Group (BG)",
+      "bio": "Jody Steinhauer has mobilized her award-winning discount wholesale and promotional products company to revolutionize the social impact landscape. Jody uses her network of resources and leveraged buying power to aid every company and non-profit (NFP) agency/charity that she touches to maximize their buying dollar. Since 1988, Jody has grown BG from her Toronto apartment living room to a multi-million dollar-a-year business."
+    },
+    {
+      "img": "assets/judges/samantha-lloyd.jpeg",
+      "name": "Samantha Lloyd",
+      "role": "Senior Director of Growth Marketing at Powerpay",
+      "bio": "Samantha Lloyd is the Senior Director of Growth Marketing at Powerpay, a division of Dayforce, serving the Canadian SMB market with a modern payroll solution. Samantha has been embedded in the startup and technology ecosystem for well over a decade, focusing her career on the fintech sector. Featured in online media as a Top Marketing Leader, Samantha supports businesses through her marketing expertise, and is an LP with North Exit Ventures, mentor for American Marketing Association, as well as an industry speaker."
+    },
+    {
+      "img": "assets/judges/parveen-kandeerally.jpg",
+      "name": "Parveen Kandeerally",
+      "role": "Senior Manager, Strategic Initiatives, Purolator Inc.",
+      "bio": "Parveen brings over a decade of experience working in B2B and B2C. With a background in product management, strategy, and marketing, she brings a unique blend of creativity and business savvy to her work, paired with a passion for small businesses. Growing up in a family of small business owners, Parveen understands on a personal level the heart, hard work, and creativity that comes with running a small business. That lived experience has shaped her deep commitment to championing entrepreneurs and helping turn bold ideas into sustainable growth."
+    },
+    {
+      "img": "assets/judges/hazel-lord.jpg",
+      "name": "Hazel Lord",
+      "role": "Founder | President at Pearl Operational Design Inc.",
+      "bio": "Hazel Lord is an executive management professional with a passion for everything system, process, design, data, and improvement. Her speciality is analyzing, designing, and planning for change that transforms cross-functional processes and operation ecosystems to align with the organizational culture, and strategic goals. In 2014, she started her own consulting practice in which she brings more than 30 years of success in helping organizations achieve operational excellence."
+    },
+    {
+      "img": "assets/judges/ashalee-mohamed.jpg",
+      "name": "Ashalee Mohamed",
+      "role": "Head of Canada, Sales & Go-To-Market (GTM) at Xero",
+      "bio": "Ashalee Mohamed is a senior business leader with over 20 years of experience driving growth and leading high-performance teams across a variety of industries. As the Head of Canada, Sales & Go-To-Market (GTM) at Xero, Ashalee leads the Canadian GTM team, focusing on accelerating revenue growth and delivering operational excellence. Throughout her career, Ashalee has demonstrated a unique ability to build high-performance cultures, deliver results, and navigate diverse sectors."
+    },
+    {
+      "img": "assets/judges/asma-aziz.jpg",
+      "name": "Asma Aziz",
+      "role": "Canada General Manager, Intel Corporation",
+      "bio": "Asma Aziz is a seasoned technology executive with over 20 years of global experience, having lived and worked in six countries across North America, Europe, and Asia. She currently serves as the General Manager of Intel Canada, where she leads the company’s strategic initiatives, business growth, and engagement with key stakeholders across the country. Asma has spent 19 years at Intel Corporation, shaping the end-to-end IT ecosystem across semiconductors, software, and hardware."
+    },
+    {
+      "img": "assets/judges/christine-crandell.jpg",
+      "name": "Christine Crandell",
+      "role": "Vice Chair, Board of Directors at Innovation Cluster",
+      "bio": "Christine Crandell advises CEOs, Board of Directors, and sales and marketing leaders on how to align their teams to dramatically improve revenue performance and influence their market's buying cycles. Over the years, she has served 110 clients on three continents, including Good Technology/Blackberry, CSIRO, Oracle, Digital Realty, Rogue Valley Doors, Cloudera, Playvox, Introhive, and Pantheon.io. She leverages her personal experience of having been \"in the trenches\" and \"moved the needle\" in her writing and speaking."
+    },
+    {
+      "img": "assets/judges/dione-almeida.jpg",
+      "name": "Dione Almeida",
+      "role": "Head of Marketing & Partnerships at Toronto Metropolitan University",
+      "bio": "Dione Almeida is a Global Brand Strategist and Startup Growth Advisor with nearly 2 decades across consumer goods, HealthTech, and startup ecosystems. She has led major brands at Colgate-Palmolive and now helps startups scale through her work with the Brampton Venture Zone by Toronto Metropolitan University, and as a Fractional CMO across North America and MENA. She holds an MBA and a Master’s in Digital Media, blending business strategy, branding, and innovation to drive meaningful growth."
+    },
+    {
+      "img": "assets/judges/alison-simpson.jpeg",
+      "name": "Alison Simpson",
+      "role": "CMA Connect Podcast Host at Canadian Marketing Association",
+      "bio": "Alison is an accomplished CEO President, Board Director and Marketing Executive with a proven track record of defining and executing business and marketing strategies that deliver strong value creation and competitive advantage. Alison's broad expertise gives her a unique ability to quickly assess business potential, marketplace, and consumer needs to drive powerful results. She has delivered significant growth to businesses across diverse industries."
+    },
+    {
+      "img": "assets/judges/jennifer-hochstein.jpg",
+      "name": "Jennifer Hochstein",
+      "role": "Regional Wealth Management Leader at Wellington-Altus",
+      "bio": "Jennifer Hochstein is a values-driven financial services leader with over a decade of experience, known for balancing strategic thinking with a people-first approach. She holds a Master of Arts in Leadership from Royal Roads University and has earned multiple Wealth Professional recognitions, including Top 40 Under 40 and Leading Women in Wealth. Since 2021, she has chaired the Women of Wellington program, championing leadership, community, and positive change. Above all, Jennifer is most proud of her four children."
+    },
+    {
+      "img": "assets/judges/layla-darwish.jpg",
+      "name": "Layla Darwish",
+      "role": "Vice President, BMO Commercial Banking, Canada",
+      "bio": "Layla Darwish is Vice President, BMO Commercial Banking, Canada. Layla leads a team of Senior Relationship Managers in the Greater Ottawa markets. Layla joined BMO Financial Group while obtaining her degree from Carleton University. With over 20 years of experience, Layla has held leadership positions in Investment, Retail, Business and Commercial banking. Layla works with her team to provide trusted advice to Entrepreneurs, Corporate and Public Sector clients."
+    },
+    {
+      "img": "assets/judges/tasha-caruso.jpg",
+      "name": "Tasha Caruso",
+      "role": "Senior Marketing Manager, Brand Programs, TELUS Business",
+      "bio": "Tasha Caruso is a results-driven marketing executive with over 20 years of expertise in strategic communications, brand development, and cross-functional leadership. As the Senior Marketing Manager of Brand Programs at TELUS Business, Tasha is the program lead for #StandWithOwners, Canada’s largest small business contest. In this role, she manages a million dollar budget, manages key corporate and community partners and leads broad cross-functional teams to champion Canadian small businesses and deliver meaningful, community-focused brand initiatives."
+    },
+    {
+      "img": "assets/judges/veronica-diaz-zapata.jpg",
+      "name": "Veronica Diaz-Zapata",
+      "role": "Associate Vice-President, Business Banking at CIBC",
+      "bio": "Veronica Diaz-Zapata, CFA is a senior banking executive with more than 15 years of experience across business banking, commercial banking, and capital markets. She currently serves as Associate Vice-President, Business Banking at CIBC, where she leads strategic initiatives focused on client experience, business transformation, process optimization, and growth for the small business segment. Throughout her career, Veronica has built a strong reputation for combining strategic thinking with operational execution, having led major enterprise initiatives, launched new client advisory capabilities, and managed high-performing teams across complex banking environments."
+    }
+  ],
+  "statusMessages": {}
+}

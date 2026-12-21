@@ -1,0 +1,29 @@
+{
+  "name": "@sheandsuccess/awards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "sheandsuccessawards.ca public website (Next.js). Reads published content from the shared CMS in apps/cms (/api/awards/*).",
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start -p 3002",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "@sheandsuccess/shared": "workspace:*",
+    "next": "^15.5.28",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.9",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.7.3"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

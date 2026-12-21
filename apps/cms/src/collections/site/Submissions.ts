@@ -1,7 +1,7 @@
 import type { CollectionConfig } from 'payload'
 
 import { hasRole } from '../../access'
-import { FORM_TYPES } from '@sheandsuccess/shared'
+import { FORM_TYPES, SITES } from '@sheandsuccess/shared'
 import { GROUP } from './helpers'
 
 const staff = ({ req }: { req: any }) => hasRole(req.user, 'admin', 'editor')
@@ -16,8 +16,8 @@ export const Submissions: CollectionConfig = {
   admin: {
     group: GROUP.forms,
     useAsTitle: 'email',
-    defaultColumns: ['createdAt', 'type', 'email', 'name', 'status'],
-    description: 'Entries from the website forms. Consent wording and time are kept for CASL.',
+    defaultColumns: ['createdAt', 'site', 'type', 'email', 'name', 'status'],
+    description: 'Entries from the forms of all three websites (magazine, Awards, Foundation). Consent wording and time are kept for CASL.',
   },
   access: {
     read: staff,
@@ -26,6 +26,19 @@ export const Submissions: CollectionConfig = {
     delete: ({ req }) => hasRole(req.user as never, 'admin'),
   },
   fields: [
+    {
+      name: 'site',
+      type: 'select',
+      index: true,
+      defaultValue: 'magazine',
+      options: [
+        { label: 'Magazine (sheandsuccess.ca)', value: SITES[0] },
+        { label: 'Awards (sheandsuccessawards.ca)', value: SITES[1] },
+        { label: 'Foundation (sheandsuccessfoundation.ca)', value: SITES[2] },
+      ],
+      access: { update: () => false },
+      admin: { position: 'sidebar', description: 'Which website the form was sent from.' },
+    },
     { name: 'type', type: 'select', required: true, index: true, options: [...FORM_TYPES], access: { update: () => false } },
     { name: 'email', type: 'email', index: true, access: { update: () => false } },
     { name: 'name', type: 'text', access: { update: () => false } },

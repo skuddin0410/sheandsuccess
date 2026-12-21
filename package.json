@@ -1,7 +1,7 @@
 {
   "name": "sheandsuccess",
   "private": true,
-  "description": "She & Success: public website (Next.js) and CMS (Payload) in one repo, backed by Supabase",
+  "description": "She & Success: three public websites (magazine, Awards, Foundation; Next.js) and the one CMS they share (Payload), backed by one Supabase project",
   "license": "UNLICENSED",
   "packageManager": "pnpm@10.20.0",
   "engines": {
@@ -18,14 +18,23 @@
     "test": "turbo run test",
     "migrate": "pnpm --filter @sheandsuccess/cms migrate",
     "import:wp": "pnpm --filter @sheandsuccess/cms import:wp",
-    "generate": "pnpm --filter @sheandsuccess/cms generate:types && pnpm --filter @sheandsuccess/cms generate:importmap"
+    "generate": "pnpm --filter @sheandsuccess/cms generate:types && pnpm --filter @sheandsuccess/cms generate:importmap",
+    "dev:awards": "pnpm --filter @sheandsuccess/awards dev",
+    "dev:foundation": "pnpm --filter @sheandsuccess/foundation dev",
+    "build:awards": "pnpm --filter @sheandsuccess/awards build",
+    "build:foundation": "pnpm --filter @sheandsuccess/foundation build",
+    "seed:sites": "pnpm --filter @sheandsuccess/cms seed:sites"
   },
   "devDependencies": {
     "turbo": "2.5.8",
     "typescript": "5.7.3"
   },
   "pnpm": {
-    "onlyBuiltDependencies": ["sharp", "esbuild", "unrs-resolver"],
+    "onlyBuiltDependencies": [
+      "sharp",
+      "esbuild",
+      "unrs-resolver"
+    ],
     "overrides": {
       "dompurify": "3.4.17",
       "sharp": "0.35.5",

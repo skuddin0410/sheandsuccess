@@ -130,6 +130,10 @@ export const Dashboard = async (props: Props) => {
     { label: 'Magazine issues', href: `${admin}/collections/magazine-issues` },
     { label: 'Newsletter subscribers', href: `${admin}/collections/newsletter-subscribers` },
     { label: 'Site settings', href: `${admin}/globals/site-settings` },
+    { label: 'Awards website', href: `${admin}/globals/awards-homepage` },
+    { label: 'Awards nominations & dates', href: `${admin}/globals/awards-settings` },
+    { label: 'Foundation pages', href: `${admin}/collections/foundation-pages` },
+    { label: 'Foundation stories', href: `${admin}/collections/foundation-stories` },
     { label: 'Upload images', href: `${admin}/collections/media/create` },
     { label: 'Something else…', href: `${admin}/new` },
   ]

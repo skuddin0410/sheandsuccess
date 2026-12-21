@@ -22,6 +22,7 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 const WEBSITE = /^(https?:\/\/)?[^\s./]+(\.[^\s./]+)+(\/\S*)?$/i
 
 export const CONSENT = {
+  awardsNewsletter: 'I agree to receive email updates from She & Success Business Awards. We respect your inbox. Unsubscribe anytime.',
   newsletter:
     'I agree to receive the She & Success Business Magazine and related communications from Cmarketing Inc., Mississauga, Ontario. I can unsubscribe at any time.',
 }
@@ -69,6 +70,42 @@ export function validate(type: FormType, body: Record<string, any>): Result {
       if (!EMAIL.test(email)) return { ok: false, error: 'Please enter a valid email address.', fields: { email: 'invalid' } }
       if (message.length < 10) return { ok: false, error: 'Please add a little more detail to your message.', fields: { message: 'short' } }
       return ok(email, name, { name, message, source }, false, '', false, ['contact'])
+    }
+    /* ---- Awards website (sheandsuccessawards.ca): field messages are shown to the visitor as they are. ---- */
+    case 'awards-newsletter': {
+      if (!EMAIL.test(email)) return { ok: false, error: 'Enter a valid email address, like name@example.com.', fields: { email: 'Enter a valid email address, like name@example.com.' } }
+      if (!yes(body.consent)) return { ok: false, error: 'Please check the consent box so we can email you.', fields: { consent: 'Please check the consent box so we can email you.' } }
+      const consentText = s(body.consentText, 400) || CONSENT.awardsNewsletter
+      return ok(email, '', { source }, true, consentText, true, ['newsletter', 'she-and-success-awards'])
+    }
+    case 'awards-contact':
+    case 'awards-sponsorship': {
+      const f: Record<string, string> = {}
+      const firstName = s(body.firstName, 100)
+      const lastName = s(body.lastName, 100)
+      const phone = s(body.phone, 30)
+      const message = s(body.message, 5000)
+      const company = s(body.company, 200)
+      const topic = s(body.topic, 100)
+      const tier = s(body.tier, 100)
+      if (!firstName) f.firstName = 'Enter your first name.'
+      if (!lastName) f.lastName = 'Enter your last name.'
+      if (!EMAIL.test(email)) f.email = 'Enter a valid email address, like name@example.com.'
+      if (phone && !/^[+()\d\s.-]{7,20}$/.test(phone)) f.phone = 'Enter a valid phone number or leave it blank.'
+      if (message.length < 10) f.message = 'Tell us a little more (at least 10 characters).'
+      if (!yes(body.privacyConsent)) f.agree = 'Please agree to the privacy policy.'
+      if (type === 'awards-sponsorship' && !company) f.company = 'Enter your organization.'
+      if (type === 'awards-contact' && !topic) f.topic = 'Choose what you are interested in.'
+      if (Object.keys(f).length) return { ok: false, error: 'Please fix the highlighted fields.', fields: f }
+      const name = `${firstName} ${lastName}`
+      const data = type === 'awards-sponsorship' ? { firstName, lastName, phone, company, package: tier, message, source } : { firstName, lastName, phone, topic, message, source }
+      return ok(email, name, data, false, '', false, [type])
+    }
+    /* ---- Foundation website (sheandsuccessfoundation.ca): the e-mail sign-up boxes. ---- */
+    case 'foundation-signup': {
+      if (!EMAIL.test(email)) return { ok: false, error: 'Please enter a valid email address.', fields: { email: 'invalid' } }
+      const form = s(body.form, 80)
+      return ok(email, '', { form, source }, false, '', false, ['foundation'])
     }
     default:
       return { ok: false, error: 'Unknown form' }

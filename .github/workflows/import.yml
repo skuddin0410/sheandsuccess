@@ -50,6 +50,9 @@ jobs:
           if [ -z "$S3_ACCESS_KEY_ID" ]; then echo "::error::Add the Supabase S3 repository secrets"; exit 1; fi
       - run: if [ -f pnpm-lock.yaml ]; then pnpm install --frozen-lockfile; else pnpm install --no-frozen-lockfile; fi
       - run: pnpm migrate
+      # Awards and Foundation websites (sheandsuccessawards.ca, sheandsuccessfoundation.ca): their pages and
+      # pictures, from apps/cms/seed-files. Only fills what is empty, so later runs change nothing.
+      - run: pnpm seed:sites
       - name: Import (read-only from WordPress)
         run: |
           mkdir -p out

@@ -145,5 +145,21 @@ export type Resolved =
   | { type: 'redirect'; to: string; permanent: boolean }
   | { type: 'none' }
 
-export const FORM_TYPES = ['newsletter', 'contact'] as const
+/**
+ * Every form on the three She & Success websites. They all land in the one Inbox of the shared CMS;
+ * the prefix says which website sent it (no prefix = the magazine, sheandsuccess.ca).
+ */
+export const FORM_TYPES = [
+  'newsletter',
+  'contact',
+  'awards-contact',
+  'awards-sponsorship',
+  'awards-newsletter',
+  'foundation-signup',
+] as const
 export type FormType = (typeof FORM_TYPES)[number]
+
+export const SITES = ['magazine', 'awards', 'foundation'] as const
+export type SiteKey = (typeof SITES)[number]
+/** Which website a form belongs to. */
+export const siteOfForm = (type: string): SiteKey => (type.startsWith('awards-') ? 'awards' : type.startsWith('foundation-') ? 'foundation' : 'magazine')

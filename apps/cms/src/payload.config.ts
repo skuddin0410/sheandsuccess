@@ -33,6 +33,11 @@ import { DirectoryPages, MagazineIssues, NewsletterSubscribers, Submissions } fr
 import { emailAdapter } from './forms/email'
 import { formsEndpoint } from './forms/endpoint'
 import { siteEndpoints } from './site/endpoints'
+import { awardsCollections } from './sites/awards/collections'
+import { awardsEndpoints } from './sites/awards/endpoints'
+import { awardsGlobals } from './sites/awards/globals'
+import { foundationCollections, foundationGlobals } from './sites/foundation/collections'
+import { foundationEndpoints } from './sites/foundation/endpoints'
 import { safeUploadNamesPlugin } from './uploads/safeUploadNames'
 import { getDeploymentURL, getServerURL, getSiteURL, notifyFrontend } from './utilities/revalidate'
 
@@ -78,7 +83,7 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
-    meta: { titleSuffix: ' - She & Success CMS' },
+    meta: { titleSuffix: ' - She & Success CMS' }, // one CMS for the magazine, Awards and Foundation websites
     theme: 'light', // matches the website; no dark mode
     components: {
       graphics: {
@@ -125,11 +130,14 @@ export default buildConfig({
     Categories,
     Tags,
     Authors,
+    // The two sister websites that share this CMS: sheandsuccessawards.ca and sheandsuccessfoundation.ca
+    ...awardsCollections,
+    ...foundationCollections,
     // Admin settings (+ Redirects, Site settings)
     Users,
     AuditLogs,
   ],
-  globals: [Homepage, Navigation, SiteSettings],
+  globals: [Homepage, Navigation, SiteSettings, ...awardsGlobals, ...foundationGlobals],
   editor: lexicalEditor(),
   secret,
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
@@ -168,7 +176,7 @@ export default buildConfig({
     // keep extensions of up to 4 letters (jpg, jpeg, webp, avif, pdf, mp3, mp4).
     preserveExtension: 4,
   },
-  endpoints: [resolveEndpoint, healthEndpoint, wpImportEndpoint, issuuFillEndpoint, securityScanEndpoint, formsEndpoint, ...quickReadEndpoints, ...aiAssistEndpoints, ...importDocEndpoints, ...siteEndpoints],
+  endpoints: [resolveEndpoint, healthEndpoint, wpImportEndpoint, issuuFillEndpoint, securityScanEndpoint, formsEndpoint, ...quickReadEndpoints, ...aiAssistEndpoints, ...importDocEndpoints, ...siteEndpoints, ...awardsEndpoints, ...foundationEndpoints],
   plugins: [
     seoPlugin({
       collections: ['posts', 'pages', 'categories'],
