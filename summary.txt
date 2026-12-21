@@ -1,0 +1,41 @@
+finished: Mon Dec 21 20:17:48 UTC 2026 status: success
+[20:17:39] [33mWARN[39m: [36mlong cache not set on 6-7.jpg: Object not found[39m
+[20:17:39] [33mWARN[39m: [36mlong cache not set on 6-7-1200x630.jpg: Object not found[39m
+[20:17:39] [33mWARN[39m: [36mlong cache not set on 6-7-300x200.webp: Object not found[39m
+[20:17:39] [33mWARN[39m: [36mlong cache not set on 6-7-640x640.webp: Object not found[39m
+[20:17:40] [33mWARN[39m: [36mlong cache not set on 7-8.jpg: Object not found[39m
+[20:17:40] [33mWARN[39m: [36mlong cache not set on 7-8-640x640.webp: Object not found[39m
+[20:17:40] [33mWARN[39m: [36mlong cache not set on 7-8-1200x630.jpg: Object not found[39m
+[20:17:40] [33mWARN[39m: [36mlong cache not set on 7-8-300x200.webp: Object not found[39m
+[20:17:41] [33mWARN[39m: [36mlong cache not set on IWB-logo-2026-Photoroom-1-1-300x200.webp: Object not found[39m
+[20:17:41] [33mWARN[39m: [36mlong cache not set on IWB-logo-2026-Photoroom-1-1-1200x630.png: Object not found[39m
+[20:17:41] [33mWARN[39m: [36mlong cache not set on IWB-logo-2026-Photoroom-1-1.png: Object not found[39m
+[20:17:41] [33mWARN[39m: [36mlong cache not set on IWB-logo-2026-Photoroom-1-1-1280x511.webp: Object not found[39m
+[20:17:41] [33mWARN[39m: [36mlong cache not set on IWB-logo-2026-Photoroom-1-1-640x256.webp: Object not found[39m
+  /media-partners/: 6 cards
+[20:17:43] [33mWARN[39m: [36mlong cache not set on Wekh-PCFE-Logo-300x200.webp: Object not found[39m
+[20:17:43] [33mWARN[39m: [36mlong cache not set on Wekh-PCFE-Logo.png: Object not found[39m
+[20:17:43] [33mWARN[39m: [36mlong cache not set on Wekh-PCFE-Logo-640x348.webp: Object not found[39m
+[20:17:44] [33mWARN[39m: [36mlong cache not set on whitby_1080_white_padded-300x200.webp: Object not found[39m
+[20:17:44] [33mWARN[39m: [36mlong cache not set on whitby_1080_white_padded.png: Object not found[39m
+[20:17:44] [33mWARN[39m: [36mlong cache not set on whitby_1080_white_padded-640x640.webp: Object not found[39m
+[20:17:44] [33mWARN[39m: [36mlong cache not set on whitby_1080_white_padded-1200x630.png: Object not found[39m
+[20:17:45] [33mWARN[39m: [36mlong cache not set on Winner-300x200.webp: Object not found[39m
+[20:17:45] [33mWARN[39m: [36mlong cache not set on Winner.jpg: Object not found[39m
+[20:17:45] [33mWARN[39m: [36mlong cache not set on Winner-1200x630.jpg: Object not found[39m
+[20:17:46] [33mWARN[39m: [36mlong cache not set on Winner-640x640.webp: Object not found[39m
+[20:17:47] [33mWARN[39m: [36mlong cache not set on width_768-640x183.webp: Object not found[39m
+[20:17:47] [33mWARN[39m: [36mlong cache not set on width_768-300x200.webp: Object not found[39m
+[20:17:47] [33mWARN[39m: [36mlong cache not set on width_768.png: Object not found[39m
+[20:17:48] [33mWARN[39m: [36mlong cache not set on 1690553410420.jpg: Object not found[39m
+[20:17:48] [33mWARN[39m: [36mlong cache not set on 1690553410420-300x200.webp: Object not found[39m
+  /strategic-partners/: 7 cards
+
+Done in 728s {
+  categories: 111,
+  media: 1104,
+  authors: 10,
+  bodyImages: 515,
+  posts: 517,
+  pages: 25
+}
