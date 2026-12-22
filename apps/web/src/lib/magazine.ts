@@ -53,7 +53,7 @@ function homePosts(all: IndexPost[]): BootPost[] {
 }
 
 type Base = Pick<Boot, 'today' | 'issue' | 'issues'>
-const base = (d: IndexData): Base => ({ today: today(), issue: d.issue, issues: d.issues || [] })
+const base = (d: IndexData, allIssues = false): Base => ({ today: today(), issue: d.issue, issues: (d.issues || []).slice(0, allIssues ? 100 : 3) })
 
 export async function homeBoot(query = ''): Promise<Boot> {
   const d = await getIndex()
@@ -110,4 +110,12 @@ export async function pageBoot(view: string, path: string, extra: Partial<Boot> 
   // The podcast page lists every episode.
   const posts = view === 'podcast' ? d.posts.filter((p) => p.c === 'Podcast' || p.cats.includes('Podcast')).map((p) => light(p, false)) : []
   return { ...base(d), view, path, posts, ...extra }
+}
+
+/** /magazine/ and /magazine/<issue>/: every issue, and the chosen one open in the reader. */
+export async function magazineBoot(slug = ''): Promise<Boot> {
+  const d = await getIndex()
+  const b = base(d, true)
+  const open = slug ? (b.issues || []).find((i) => i.slug === slug) : null
+  return { ...b, view: 'magazine', path: slug ? `/magazine/${slug}/` : '/magazine/', posts: [], magSlug: open?.slug || '' }
 }

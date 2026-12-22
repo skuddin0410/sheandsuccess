@@ -90,8 +90,6 @@ export function CoverStack({ issues }: { issues: StackIssue[] }) {
             <a
               key={iss.cover}
               href={iss.url}
-              target="_blank"
-              rel="noopener"
               aria-label={`Read the ${iss.month} issue`}
               tabIndex={front ? 0 : -1}
               onClick={(e) => {

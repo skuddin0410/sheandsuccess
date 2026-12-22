@@ -26,6 +26,7 @@ export const VIEW_PATH: Record<string, string> = {
   partners: '/strategic-partners/',
   advertise: '/advertise-with-us/',
   founders: '/meet-the-founders/',
+  magazine: '/magazine/',
   about: '/about-us/',
   contact: '/contact-us/',
 }
