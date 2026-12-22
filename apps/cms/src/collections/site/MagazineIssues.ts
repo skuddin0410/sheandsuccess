@@ -4,7 +4,7 @@ import { canPublishShows, isStaff, publishedOrAuthenticated } from '../../access
 import { slug } from '../../fields/slug'
 import { GROUP, nextNumber, siteHooks, urlField } from './helpers'
 
-/** Magazine issues. Website: the newest published issue’s Issuu flipbook shows at the top of the homepage. */
+/** Magazine issues, read on read.canadiansme.ca. The homepage flipbook shows the newest She & Success issue there by itself. */
 export const MagazineIssues: CollectionConfig = {
   slug: 'magazine-issues',
   labels: { singular: 'Magazine issue', plural: 'Magazine issues' },
@@ -12,7 +12,7 @@ export const MagazineIssues: CollectionConfig = {
     group: GROUP.magazine,
     useAsTitle: 'title',
     defaultColumns: ['number', 'month', 'title', '_status'],
-    description: 'The newest published issue is the "current issue" (homepage flipbook).',
+    description: 'Issues are read on read.canadiansme.ca. The homepage shows the newest She & Success issue published there automatically.',
   },
   access: {
     read: publishedOrAuthenticated,
@@ -23,8 +23,8 @@ export const MagazineIssues: CollectionConfig = {
   },
   defaultSort: '-number',
   fields: [
-    // "Start with the Issuu link": fills month, description, cover and number (components/IssuuFill.tsx).
-    { name: 'issuuFill', type: 'ui', admin: { components: { Field: '/components/IssuuFill#IssuuFill' } } },
+    // "Start with the issue on read.canadiansme.ca": fills month, date, description, cover and number (components/ReaderFill.tsx).
+    { name: 'readerFill', type: 'ui', admin: { components: { Field: '/components/ReaderFill#ReaderFill' } } },
     { name: 'title', type: 'text', required: true, admin: { description: 'Cover story headline.' } },
     {
       name: 'number',
@@ -41,7 +41,7 @@ export const MagazineIssues: CollectionConfig = {
     { name: 'desc', type: 'textarea', label: 'Description' },
     { name: 'cover', type: 'upload', relationTo: 'media' },
     { name: 'coverAlt', type: 'text' },
-    urlField('readUrl', 'Issuu or PDF link for "Read this issue".', true),
+    urlField('readUrl', 'read.canadiansme.ca link of the issue (https://read.canadiansme.ca/read?issue=…), used for "Read this issue".', true),
     {
       name: 'inside',
       type: 'array',

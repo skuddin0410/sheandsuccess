@@ -71,8 +71,8 @@ const Heading: Block = { slug: 'heading', labels: { singular: 'Centred heading',
 
 const Embed: Block = {
   slug: 'embed',
-  labels: { singular: 'Embed (Issuu, video…)', plural: 'Embeds' },
-  fields: [urlField('url', 'Embed link, e.g. https://e.issuu.com/embed.html?d=… or https://www.youtube.com/embed/…', true), { name: 'label', type: 'text' }, background],
+  labels: { singular: 'Embed (magazine, video…)', plural: 'Embeds' },
+  fields: [urlField('url', 'Embed link, e.g. a read.canadiansme.ca issue link (https://read.canadiansme.ca/read?issue=…) or https://www.youtube.com/embed/…', true), { name: 'label', type: 'text' }, background],
 }
 
 const Team: Block = {

@@ -62,7 +62,7 @@ export default async function Home() {
           <div className="head-left"><h2 id="powered-title">{h.powered.heading}</h2></div>
           <div className="grid-3">
             {(h.powered.issues || []).map((m, i) => (
-              <A key={i} href={m.href} newTab aria-label={`${m.label} (opens Issuu)`}>
+              <A key={i} href={m.href} newTab aria-label={`${m.label} (opens the magazine on read.canadiansme.ca)`}>
                 <Pic img={m.image} w={400} h={480} className="r-10-12" />
               </A>
             ))}

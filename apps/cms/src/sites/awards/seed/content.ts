@@ -102,9 +102,9 @@ export const homepage = {
   powered: {
     heading: 'Powered by',
     issues: [
-      { image: I('magazine-cover-oct-2025.jpg', 'She & Success Business Magazine — October issue cover'), label: 'She & Success Business Magazine, October issue', href: 'https://issuu.com/canadiansme/docs/she_success_business_magazine_octob_95a3f4bc7d3219' },
+      { image: I('magazine-cover-oct-2025.jpg', 'She & Success Business Magazine — October issue cover'), label: 'She & Success Business Magazine, October issue', href: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-october-2025-edition-a9dc' },
       { image: I('magazine-cover-jan-2026.jpg', 'She & Success Business Magazine — January 2026 issue cover'), label: 'She & Success Business Magazine, January 2026 issue', href: 'https://issuu.com/canadiansme/docs/she_success_business_magazine_january_2026' },
-      { image: I('magazine-cover-dec-2025.jpg', 'She & Success Business Magazine — December issue cover'), label: 'She & Success Business Magazine, December issue', href: 'https://issuu.com/canadiansme/docs/she_success_business_magazine_decem_d4571969306e24' },
+      { image: I('magazine-cover-dec-2025.jpg', 'She & Success Business Magazine — December issue cover'), label: 'She & Success Business Magazine, December issue', href: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-december-2025-editio-bdd3' },
     ],
   },
   origin: {

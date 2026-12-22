@@ -588,7 +588,7 @@ export interface Tag {
   createdAt: string;
 }
 /**
- * The newest published issue is the "current issue" (homepage flipbook).
+ * Issues are read on read.canadiansme.ca. The homepage shows the newest She & Success issue published there automatically.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "magazine-issues".
@@ -617,7 +617,7 @@ export interface MagazineIssue {
   cover?: (number | null) | Media;
   coverAlt?: string | null;
   /**
-   * Issuu or PDF link for "Read this issue".
+   * read.canadiansme.ca link of the issue (https://read.canadiansme.ca/read?issue=…), used for "Read this issue".
    */
   readUrl: string;
   inside?:
@@ -719,7 +719,7 @@ export interface Page {
           }
         | {
             /**
-             * Embed link, e.g. https://e.issuu.com/embed.html?d=… or https://www.youtube.com/embed/…
+             * Embed link, e.g. a read.canadiansme.ca issue link (https://read.canadiansme.ca/read?issue=…) or https://www.youtube.com/embed/…
              */
             url: string;
             label?: string | null;
@@ -2334,7 +2334,7 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
 export interface Homepage {
   id: number;
   /**
-   * Issuu embed link of the current issue (e.g. https://e.issuu.com/embed.html?d=...). Empty: the newest published magazine issue is used.
+   * Leave empty to always show the newest She & Success issue on read.canadiansme.ca. To pin a different issue, paste its read.canadiansme.ca link (add &page=5 to open on page 5).
    */
   flipbookUrl?: string | null;
   editorPicksTitle?: string | null;

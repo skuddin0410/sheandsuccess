@@ -1645,7 +1645,7 @@ button:has(> .csme-hist) { width: auto !important; min-width: 36px; padding: 0 8
 .field-type.rich-text-lexical#field-summary .editor-container,
 #field-summary .ContentEditable__root { min-height: 96px; }
 
-/* ---------- Magazine issue: "Start with the Issuu link" (components/IssuuFill.tsx) ---------- */
+/* ---------- Magazine issue: "Start with the issue on read.canadiansme.ca" (components/ReaderFill.tsx) ---------- */
 .csme-fill { margin: 0 0 24px; padding: 18px 20px; border: 1px solid #b9d3f5; background: #f5f9ff; border-radius: 12px; }
 .csme-fill__title { margin: 0 0 10px; font: 700 15px/1.3 'Sora', var(--font-body); }
 .csme-fill__row { display: flex; flex-wrap: wrap; gap: 8px; }

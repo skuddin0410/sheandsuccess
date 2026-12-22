@@ -22,7 +22,7 @@ import { Tags } from './collections/Tags'
 import { Users } from './collections/Users'
 import { healthEndpoint, resolveEndpoint } from './endpoints/resolve'
 import { securityScanEndpoint } from './endpoints/securityScan'
-import { issuuFillEndpoint } from './endpoints/issuuFill'
+import { readerFillEndpoint, readerListEndpoint } from './endpoints/readerFill'
 import { quickReadEndpoints } from './endpoints/quickRead'
 import { aiAssistEndpoints } from './endpoints/aiAssist'
 import { importDocEndpoints } from './endpoints/importDoc'
@@ -176,7 +176,7 @@ export default buildConfig({
     // keep extensions of up to 4 letters (jpg, jpeg, webp, avif, pdf, mp3, mp4).
     preserveExtension: 4,
   },
-  endpoints: [resolveEndpoint, healthEndpoint, wpImportEndpoint, issuuFillEndpoint, securityScanEndpoint, formsEndpoint, ...quickReadEndpoints, ...aiAssistEndpoints, ...importDocEndpoints, ...siteEndpoints, ...awardsEndpoints, ...foundationEndpoints],
+  endpoints: [resolveEndpoint, healthEndpoint, wpImportEndpoint, readerFillEndpoint, readerListEndpoint, securityScanEndpoint, formsEndpoint, ...quickReadEndpoints, ...aiAssistEndpoints, ...importDocEndpoints, ...siteEndpoints, ...awardsEndpoints, ...foundationEndpoints],
   plugins: [
     seoPlugin({
       collections: ['posts', 'pages', 'categories'],

@@ -92,7 +92,8 @@ export async function importSite(payload: Payload) {
   await payload.updateGlobal({
     slug: 'homepage',
     data: {
-      flipbookUrl: h.flipbookUrl,
+      // Issuu is replaced by read.canadiansme.ca: an Issuu link is not copied (empty = newest issue there).
+      flipbookUrl: /issuu\.com/i.test(String(h.flipbookUrl || '')) ? null : h.flipbookUrl,
       editorPicksTitle: h.editorPicksTitle,
       editorPicks: await idsByField(payload, 'posts', 'wpId', h.editorPicks),
       brandLogos: (await Promise.all((h.brandLogos as Doc[]).map(async (l) => ({ logo: await media(payload, l.logo, l.alt), alt: l.alt, href: l.href })))).filter((l) => l.logo),

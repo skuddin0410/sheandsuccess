@@ -14,7 +14,7 @@ const mediaHosts = [
 
 /**
  * Content-Security-Policy. Scripts: this site, Google tag (GA4), Meta Pixel and the Fillout form embed.
- * Frames: Issuu flipbooks, YouTube/Vimeo/Spotify in old articles, the Fillout contact form.
+ * Frames: the magazine reader (read.canadiansme.ca), YouTube/Vimeo/Spotify in old articles, the Fillout contact form.
  */
 const csp = [
   "default-src 'self'",
@@ -24,7 +24,7 @@ const csp = [
   "font-src 'self' data:",
   "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://server.fillout.com",
   "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://server.fillout.com https://forms.canadiansme.ca",
-  'frame-src https://e.issuu.com https://issuu.com https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://open.spotify.com https://forms.canadiansme.ca https://forms.fillout.com https://*.fillout.com https://www.facebook.com',
+  'frame-src https://read.canadiansme.ca https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://open.spotify.com https://forms.canadiansme.ca https://forms.fillout.com https://*.fillout.com https://www.facebook.com',
   "frame-ancestors 'self'",
   "form-action 'self'",
   "base-uri 'self'",

@@ -15,6 +15,7 @@ import { getServerURL, getSiteURL } from '../utilities/revalidate'
 import { sanitizeHtml } from '../utilities/sanitizeHtml'
 import { optimizeArticleImages } from './postImages'
 import { card, catLink, categoryOf, clip, fmtLong, img, obj, rows, seoFor, str, type Doc } from './common'
+import { latestReaderIssue, readerEmbed, readerLink } from '../utilities/reader'
 
 const PUBLIC = { overrideAccess: false as const, draft: false as const }
 const PER_PAGE = 12
@@ -159,7 +160,7 @@ async function pageBlocks(payload: Payload, list: unknown, base: string): Promis
         out.push({ type: 'heading', ...common, background: bg(b.background) })
         break
       case 'embed':
-        out.push({ type: 'embed', url: str(b.url), label: str(b.label), background: bg(b.background) })
+        out.push({ type: 'embed', url: readerEmbed(str(b.url)), label: str(b.label), background: bg(b.background) })
         break
       case 'team':
         out.push({ type: 'team', ...common, people: rows<Doc>(b.people).map((x) => ({ img: img(x.photo, base, 'card'), name: str(x.name), role: str(x.role) })) })
@@ -209,10 +210,17 @@ export const siteEndpoints: Endpoint[] = [
     const p = req.payload
     const { base, site } = ctx()
     const [h, s] = await Promise.all([global(p, 'homepage', 1), global(p, 'site-settings', 0)])
-    let flipbook = str(h.flipbookUrl)
+    // Flipbook: a pinned issue if the homepage names one, else the newest She & Success issue on
+    // read.canadiansme.ca (so a new issue shows as soon as it is published there), else the newest
+    // issue in the CMS. Reader links become their embed address.
+    let flipbook = readerEmbed(str(h.flipbookUrl))
+    if (!flipbook) {
+      const latest = await latestReaderIssue()
+      if (latest) flipbook = readerEmbed(readerLink(latest.slug))
+    }
     if (!flipbook) {
       const issue = await findOne(p, 'magazine-issues', published, 0).catch(() => null)
-      flipbook = str(issue?.embedUrl || issue?.readUrl)
+      flipbook = readerEmbed(str(issue?.embedUrl || issue?.readUrl))
     }
     let picks = idsOf(h.editorPicks).length
       ? await blockPosts(p, { source: 'picked', posts: h.editorPicks, count: 4 })

@@ -39,7 +39,7 @@ import { ViewOnSite as ViewOnSite_a361072cea92eb97dc228807b860532b } from '../..
 import { FeaturedImageDetails as FeaturedImageDetails_ae8e3153c12766ca31f5abc0d4b96e7a } from '../../../components/FeaturedImageDetails'
 import { SlugField as SlugField_2b8867833a34864a02ddf429b0728a40 } from '@payloadcms/next/client'
 import { ArticleFilters as ArticleFilters_b991cba3d5ecf6ae71fb09ae32ccac30 } from '../../../components/ArticleFilters'
-import { IssuuFill as IssuuFill_02008ee589de264c5abe376baed69220 } from '../../../components/IssuuFill'
+import { ReaderFill as ReaderFill_7f567b172cee9dc7ac60256812ee5b61 } from '../../../components/ReaderFill'
 import { RowLabelName as RowLabelName_1b055b765bee337e1d7842a50c1f013c } from '../../../components/RowLabelName'
 import { PasswordTools as PasswordTools_cd6a82358f76f131a86dcd28878f5aec } from '../../../components/PasswordTools'
 import { Icon as Icon_a02a4abfb5c9da17149cbadc8057c129 } from '../../../components/Icon'
@@ -97,7 +97,7 @@ export const importMap = {
   "/components/FeaturedImageDetails#FeaturedImageDetails": FeaturedImageDetails_ae8e3153c12766ca31f5abc0d4b96e7a,
   "@payloadcms/next/client#SlugField": SlugField_2b8867833a34864a02ddf429b0728a40,
   "/components/ArticleFilters#ArticleFilters": ArticleFilters_b991cba3d5ecf6ae71fb09ae32ccac30,
-  "/components/IssuuFill#IssuuFill": IssuuFill_02008ee589de264c5abe376baed69220,
+  "/components/ReaderFill#ReaderFill": ReaderFill_7f567b172cee9dc7ac60256812ee5b61,
   "/components/RowLabelName#RowLabelName": RowLabelName_1b055b765bee337e1d7842a50c1f013c,
   "/components/PasswordTools#PasswordTools": PasswordTools_cd6a82358f76f131a86dcd28878f5aec,
   "/components/Icon#Icon": Icon_a02a4abfb5c9da17149cbadc8057c129,

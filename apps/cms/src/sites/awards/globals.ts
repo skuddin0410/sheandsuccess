@@ -254,7 +254,7 @@ export const Homepage = page('awards-homepage', 'Homepage', [
       name: 'issues',
       type: 'array',
       label: 'Magazine issues',
-      fields: [image('image', 'Cover'), text('label', 'Issue name (for screen readers)'), urlField('href', 'Link (Issuu)')],
+      fields: [image('image', 'Cover'), text('label', 'Issue name (for screen readers)'), urlField('href', 'Link (read.canadiansme.ca issue)')],
     },
   ]),
   sec('origin', '"Origin"', ['tagline', 'heading', 'text', 'button', 'image']),

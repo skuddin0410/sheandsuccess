@@ -33,7 +33,7 @@ All apps use one Supabase project (**She & Success**, ref `hnspmjkodhlefntvsvrw`
 
 - **Articles** (517 from WordPress), **Media**, **Magazine issues**
 - **Pages** — About Us, Podcast, Subscription, Contact Us are built from *page sections* (text + image, icon
-  list, team, YouTube videos, article grid, Issuu embed, subscribe form, contact cards); Privacy Policy and
+  list, team, YouTube videos, article grid, magazine embed (read.canadiansme.ca), subscribe form, contact cards); Privacy Policy and
   Terms keep their WordPress text
 - **Resources & partners** — the 13 province pages and Media / Strategic Partners, one card per organisation
 - **Homepage** — the flipbook, Editor Picks, brand logos, Awards band and every article section, each set
