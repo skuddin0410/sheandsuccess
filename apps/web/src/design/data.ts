@@ -54,7 +54,6 @@ const MEDIA = [
  ['Build a Dream','A national organization supporting careers in skilled trades, STEAM, emergency response, entrepreneurship and leadership.','http://webuildadream.com/','2026/07/5.jpg'],
  ['CCL Canada','A Mississauga-based consultancy that helps leaders and organizations navigate change through expert consulting and tailored solutions.','https://cclcanada.com/','2026/07/6.jpg'],
  ['DMZ','Toronto Metropolitan University’s innovation hub, tackling real-world challenges through research, collaboration and entrepreneurship.','https://www.torontomu.ca/','2026/07/7.jpg'],
- ['IWB – Immigrant Women in Business','A non-profit social enterprise association connecting organizations with Canada’s diverse ethno-cultural communities.','https://immigrantwomeninbusiness.com/','2026/05/IWB-logo-2026-Photoroom-1-1.png'],
 ];
 const AD_METRICS = [['60,000','Monthly magazine impressions'],['140,000','Monthly website visitors'],['10,000+','Monthly magazine readership'],['Up to 4M','Media reach, yearly'],['36,000+','Social media followers'],['45%','Average e-blast open rate'],['7,000+','LinkedIn newsletter audience'],['600–800','Podcast downloads per episode']];
 const AD_RATES = {
@@ -80,7 +79,7 @@ const AUD = [
 ];
 const TEAM = [
  { name: 'SK Uddin', role: 'Publisher', img: wp('2026/01/Untitled-design-56-3.jpg') },
- { name: 'Kripa Anand', role: 'Editor', img: wp('2026/01/WhatsApp-Image-2025-10-08-at-124632-PM-1-2.jpeg') },
+ { name: 'Kripa Anand', role: 'Founder & Editor', img: wp('2026/01/WhatsApp-Image-2025-10-08-at-124632-PM-1-2.jpeg') },
  { name: 'Maheen Bari', role: 'Sr. Media Manager', img: wp('2026/01/WhatsApp-Image-2025-10-08-at-124632-PM.jpeg') },
 ];
 const TAX = {
@@ -145,9 +144,9 @@ const TOOLS = [
 const ON_RES = [
  ['PARO Centre for Women’s Enterprise','Support','PARO can support any and every woman to start a new business so what are you waiting for? Helping women to start their own businesses is what PARO does best. At PARO, we help women turn their business ideas into reality through business development programs, advisory services and technical resources.','https://paro.ca/','PARO-Centre-for-Womens-Enterprise'],
  ['FedDev Ontario','Government','FedDev Ontario helps businesses and organizations in Canada’s most populous region to grow and compete.','https://feddev-ontario.canada.ca/en','FedDev-Ontario'],
- ['YWCA Hamilton','Support','YWCA Hamilton is situated upon the traditional territories of the Erie, Attawandaron, Huron-Wendat, Haudenosaunee and Anishnaabeg. This territory was shared between the Haudenosaunee Confederacy and the Anishinaabeg nations, which was acknowledged in the Dish with One Spoon wampum belt and is directly adjacent to Haldimand Treaty territory. This wampum uses the symbolism of a dish to represent the territory, and one spoon to represent that the people are to share the resources of the land and only take what they need.','https://the51.com/','YWCA-Hamilton'],
+ ['YWCA Hamilton','Support','Employment, skills and small-business programs for women in Hamilton and the surrounding region.','https://www.ywcahamilton.org/','YWCA-Hamilton'],
  ['Women’s Enterprise Organizations of Canada (WEOC)','Network','Connects regional partners to provide loans, training, and skill development programs for women entrepreneurs','https://weoc.ca/','WEOC-1'],
- ['Business Development Bank of Canada (BDC)','Funding','A pan-Canadian network that promotes inclusive support for women entrepreneurs and shares research on gender equity in entrepreneurship.','https://www.crunchbase.com/organization/bdc-capital-s-women-in-technology-venture-fund','BDC'],
+ ['Business Development Bank of Canada (BDC)','Funding','Canada’s bank for entrepreneurs: loans, advisory services and dedicated support for women entrepreneurs.','https://www.bdc.ca/en/about/what-we-do/women-entrepreneurs','BDC'],
  ['Futurpreneur Canada','Funding','Offers financing, mentorship, and training for young women entrepreneurs.','http://www.futurpreneur.ca/','Futurpreneur-Canada-1'],
  ['Startup Canada','Network','Runs the Startup Women program featuring webinars and regional empowerment events.','https://www.startupcan.ca/','Startup-Canada-1'],
  ['The Forum','Network','The Forum supports all women nationally, and offers a welcoming space to self-identifying women, trans-femme and non-binary entrepreneurs.','http://theforum.ca/','The-Forum-1'],
@@ -161,10 +160,8 @@ const ON_RES = [
  ['Women’s Presidents Organization (WPO)','Network','The WPO is a dynamic and diverse collective of women business leaders around the world who share insight in groups facilitated to drive game-changing experiences. Where you can validate everything that’s gotten you this far and cultivate new strategies that’ll take you even farther.','https://www.women-presidents.com/','Womens-Presidents-Organization-WPO'],
  ['Women’s Entrepreneurship Day Organization (WEDO)','Network','We’re building a world where women have the freedom, funding, and support to create, lead, and own their futures. As the force behind Women’s Entrepreneurship Day on November 19th, we take action all year long — amplifying voices, unlocking opportunity, and turning ideas into impact!','https://www.joinwedo.org/','Womens-Entrepreneurship-Day-Organization-WEDO'],
  ['FACE (Federation of African Canadian Economics)','Network','Founded in 2021, FACE is dedicated to empowering and advancing economic growth within the African Canadian Community by creating generational wealth, addressing challenges, creating opportunities, and promoting inclusivity. We aim to create a thriving ecosystem that paves the way for a brighter future for Black Canadians.','https://facecoalition.com/en','FACE-Federation-of-African-Canadian-Economics'],
- ['ATB Financial (Women by ATB Program)','Funding','Every W by ATB client is unique and has unique experiences because of her gender. We have developed gender-intelligent practices, solutions, and services that truly power growth, innovation and success in a way that aligns with how women show up in the world. Our team members are trained in recognizing and challenging gender bias with our W by ATB everywoman Accreditation Program.','https://www.atb.com/business/industry-expertise/w-by-atb/','ATB-Financial-Women-by-ATB-Program'],
  ['TD Bank (Women in Banking Program)','Funding','TD’s Women in Enterprise team supports women-owned and women-led business clients. Through internal employee education, we operate with a strategy that builds awareness of the unique challenges faced by women in enterprise.','https://www.td.com/ca/en/business-banking/small-business/women-in-business','TD-Bank-Women-in-Banking-Program'],
  ['Indigenous Women Entrepreneurship Fund (IWEF)','Grant','Provides $2,500 non-repayable grants to 8 Indigenous women entrepreneurs annually through a lottery-based system.','https://nacca.ca/resources/iwe/','Indigenous-Women-Entrepreneurship-Fund-IWEF'],
- ['Community Futures Treaty 7','Support','CFT7 has a dual mandate of Entrepreneurship and Training and Employment. The two programs operate independently under separate funding arrangements with staff dedicated to each, however they work collaboratively on projects and planning.','https://t7edc.com/','Community-Futures-Treaty-7'],
 ].map(r => ({ name: r[0], type: r[1], desc: r[2], url: r[3], img: wp('2026/04/' + r[4] + '.jpg') }));
 const CF = [
  { k: 'name', label: 'Full name', type: 'text' },

@@ -38,6 +38,19 @@ const GROUP = {
 /** Not "features": they have their own homepage blocks. */
 const OWN_BLOCK = ['Latest News', 'Business Woman of the Month', 'Podcast', 'Email Interview', 'IWD Special Messages', 'Uncategorized', 'Awards 2026', 'Winners']
 
+/** Newest She & Success issue cover (December 2026), used if the CMS cannot reach read.canadiansme.ca. */
+const LATEST_COVER = 'https://sjxxehyzetahrlocnwet.supabase.co/storage/v1/object/public/covers/0f4156f2-83ef-4690-9772-b054e346470f.jpg'
+const CF_TOPICS = ['General', 'Editorial', 'Submit a story', 'Pitch the podcast', 'Partnerships & advertising', 'Awards', 'Foundation']
+const TOPIC_PARAM = { story: 'Submit a story', podcast: 'Pitch the podcast', advertise: 'Partnerships & advertising', awards: 'Awards', foundation: 'Foundation', editorial: 'Editorial' }
+/** Meet the Founders (Round 2 feedback, draft copy as supplied). */
+const FOUNDERS = [
+  { name: 'Kripa Anand', bg: '#FCF8EF', img: MEDIA_BASE + 'WhatsApp-Image-2025-10-08-at-124632-PM-1-2.jpeg',
+    roles: ['Founder & Editor — She & Success Business Magazine', 'Media Relations, Partnerships & Sponsorships — CanadianSME Media Network', 'Founder — She & Success Foundation'],
+    bio: 'As a former journalist, broadcaster and host, Kripa has spent her career asking questions, finding the person behind the title and turning overlooked stories into conversations that matter. She founded She & Success to create a platform that feels intelligent, warm and genuinely useful — one that celebrates ambition without losing the human story. Her vision is for every woman featured to leave with more than publicity: greater confidence, connection and opportunity.' },
+  { name: 'SK Uddin', bg: '#F2EADA', img: MEDIA_BASE + 'Untitled-design-56-3.jpg',
+    roles: ['Publisher — She & Success Business Magazine', 'Founder — CanadianSME Media Network', 'Editor & Publisher — CanadianSME Small Business Magazine'],
+    bio: 'SK has built business media platforms around one belief: when entrepreneurs have a credible place to share ideas, relationships and opportunities follow. Through CanadianSME, he has helped create a national media and event ecosystem for Canada’s business community. His role in She & Success brings platform-building experience, reach and long-term infrastructure to a shared mission — ensuring women’s stories do not receive one moment of attention, but become part of a lasting national conversation.' },
+]
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const CONSENT_TEXT = 'I agree to receive news and updates from She & Success Business Magazine and can unsubscribe at any time.'
 
@@ -64,7 +77,7 @@ class Magazine extends React.Component {
       query: b.query || '', tab: 'featured', email: '', emailError: '', subscribed: false, copied: false, cf: {}, cfErr: {}, contactSent: false, contactError: '', slide: 0, menu: '', feat: 'All',
       nlFirst: '', nlLast: '', nlProv: '', nlStage: '', consent: false, consentError: '', wide: true, searchOpen: !!b.query, drawer: false,
       provIn: false, provDone: false, playing: '', pvWide: true, adTab: 'magazine', ad: {}, adErr: {}, adSent: false, adInterest: 'Magazine advertising', adMsg: '',
-      index: null, sending: '',
+      index: null, sending: '', cfTopic: 'General', listN: 24,
     }
   }
   newsRef = React.createRef()
@@ -120,7 +133,7 @@ class Magazine extends React.Component {
     if (v.email && !EMAIL_RE.test(v.email)) err.email = 'Enter a valid email address.'
     if (Object.keys(err).length) return this.setState({ cfErr: err })
     this.setState({ cfErr: {}, sending: 'contact' })
-    const r = await sendForm('contact', { name: v.name, email: v.email, subject: v.subject, message: v.message })
+    const r = await sendForm('contact', { name: v.name, email: v.email, subject: v.subject, message: v.message, topic: this.state.cfTopic })
     if (r.ok) return this.setState({ contactSent: true, sending: '' })
     const f = r.fields || {}
     this.setState({ sending: '', cfErr: { name: f.name ? r.error : '', email: f.email ? r.error : '', subject: '', message: f.message || !Object.keys(f).length ? r.error : '' } })
@@ -175,7 +188,8 @@ class Magazine extends React.Component {
   componentDidUpdate(prev) {
     if (prev.boot !== this.props.boot) {
       this.takeGst()
-      this.setState({ query: this.props.boot.query || '', searchOpen: !!this.props.boot.query, menu: '', drawer: false, copied: false, epN: 6, playing: '' })
+      this.setState({ query: this.props.boot.query || '', searchOpen: !!this.props.boot.query, menu: '', drawer: false, copied: false, epN: 6, playing: '', listN: 24 })
+      try { const t = TOPIC_PARAM[new URLSearchParams(window.location.search).get('topic') || '']; if (t) this.setState({ cfTopic: t, contactSent: false }) } catch {}
       this.arrive()
     }
     if (!this.provSeen && this.view === 'home') this.provObs()
@@ -194,6 +208,7 @@ class Magazine extends React.Component {
     }
     document.addEventListener('click', this.onLink)
     this.takeGst()
+    try { const t = TOPIC_PARAM[new URLSearchParams(window.location.search).get('topic') || '']; if (t) this.setState({ cfTopic: t }) } catch {}
     this.provObs()
     this.arrive()
     if (this.state.query.trim()) this.loadIndex()
@@ -215,19 +230,21 @@ class Magazine extends React.Component {
     const pre = (fn) => (e) => { e && e.preventDefault && e.preventDefault(); fn() }
     const item = (label, fn, sub) => ({ label, sub: sub || '', onClick: () => { this.setState({ menu: '', drawer: false }); fn() } })
     const ISSUE = this.boot.issue?.url || READER_LIBRARY
+    const COVER = this.boot.issue?.cover || LATEST_COVER
+    const COVER_ALT = 'She & Success, ' + (this.boot.issue?.month || 'December 2026') + ' issue'
     const TOP = [
-      { label: 'Latest', fn: () => this.go('latest'), keys: ['latest', 'home'] },
-      { label: 'News', m: 'news', keys: ['news', 'interviews', 'leadership', 'bwotm', 'ai', 'workplace', 'growth', 'empower', 'industry', 'entre', 'tech', 'finance', 'realestate', 'healthcare', 'trade'], wide: true, items: [
-        item('Latest News', () => this.go('news')), item('Interviews', () => this.go('interviews')), item('Leadership', () => this.go('leadership')), item('Business Woman of the Month', () => this.go('bwotm')),
-        item('Artificial Intelligence', () => this.go('ai')), item('Workplace', () => this.go('workplace')), item('Business Growth', () => this.go('growth')), item('Women Empowerment', () => this.go('empower')),
-        item('All industries', () => this.go('industry')), item('Women in Entrepreneurship', () => this.go('entre')), item('Women in Tech', () => this.go('tech')), item('Women in Finance & Wealth', () => this.go('finance')),
-        item('Women in Real Estate', () => this.go('realestate')), item('Women in Healthcare & Wellness', () => this.go('healthcare')), item('Women in Logistics & Trades', () => this.go('trade'))] },
-      { label: 'Podcasts', fn: () => this.go('podcast'), keys: ['podcast'] },
-      { label: 'Resources', m: 'resources', keys: ['province'], items: [
-        item('Business Tools', () => this.scrollId('tools'), 'GST/HST, loan and break-even calculators'), item('Provinces & Territories', () => this.scrollId('provinces'), 'Sales tax and programs by province'),
-        item('Ontario guide', () => this.openProv('on'), 'Start, register and fund in Ontario'), item('Magazine', () => window.open(READER_LIBRARY, '_blank'), 'Read the latest issue'), item('Awards', () => window.open('https://sheandsuccessawards.ca/', '_blank'))] },
-      { label: 'About Us', m: 'about', keys: ['about', 'contact', 'partners'], items: [
-        item('About She & Success', () => this.go('about')), item('Our Team', () => this.go('about')), item('Strategic Partners', () => this.go('partners')), item('Media Partners', () => this.nav('/media-partners/')), item('Advertise With Us', () => this.go('advertise')), item('Contact', () => this.go('contact'))] },
+      { label: 'Latest', m: 'latest', keys: ['latest', 'home', 'news', 'leadership', 'bwotm', 'ai', 'workplace', 'growth', 'empower', 'industry', 'entre', 'tech', 'finance', 'realestate', 'healthcare', 'trade'], items: [
+        item('Latest stories', () => this.go('latest')), item('Latest News', () => this.go('news')), item('Leadership', () => this.go('leadership')), item('Money & Growth', () => this.go('finance')),
+        item('Technology & AI', () => this.go('tech')), item('Industries', () => this.go('industry')), item('Business Woman of the Month', () => this.go('bwotm'))] },
+      { label: 'Magazine', fn: () => window.open(ISSUE, '_blank'), keys: [] },
+      { label: 'Interviews', fn: () => this.go('interviews'), keys: ['interviews'] },
+      { label: 'Podcast', fn: () => this.go('podcast'), keys: ['podcast'] },
+      { label: 'Tools & Funding', m: 'tools', keys: ['province'], items: [
+        item('Business calculators', () => this.scrollId('tools'), 'GST/HST, loan and break-even'), item('Province guides', () => this.scrollId('provinces'), 'Register, fund and grow in your province'),
+        item('Funding in Ontario', () => this.nav('/ontario/#pv-funding'), 'Grants, loans and programs for women')] },
+      { label: 'About', m: 'about', keys: ['about', 'contact', 'partners', 'founders', 'advertise'], items: [
+        item('About She & Success', () => this.go('about')), item('Meet the Founders', () => this.nav('/meet-the-founders/')), item('Partners', () => this.go('partners')), item('Advertise With Us', () => this.go('advertise')),
+        item('Submit a story', () => this.nav('/contact-us/?topic=story')), item('Awards', () => window.open('https://sheandsuccessawards.ca/', '_blank')), item('Foundation', () => window.open('https://sheandsuccessfoundation.ca/', '_blank')), item('Contact', () => this.go('contact'))] },
     ]
     const navTop = TOP.map((n) => { const on = !q && n.keys.includes(view), open = !!n.m && s.menu === n.m
       return { label: n.label, hasMenu: !!n.m, popup: n.m ? 'true' : undefined, open, expanded: n.m ? String(open) : undefined, fg: on || open ? '#B31E24' : '#17150F', bg: open ? '#F2EADA' : 'transparent', bd: on ? '#ED3237' : 'transparent', items: n.items || [], cols: n.wide ? 'repeat(3,minmax(0,1fr))' : '1fr', w: n.wide ? 'min(780px,calc(100vw - 40px))' : '300px',
@@ -241,8 +258,8 @@ class Magazine extends React.Component {
     const [topLead, ...topSide] = take(features, 4)
     const lead = topLead
     const SL = [
-      { e: ['Insights', 'Stories', 'Opportunities'], t1: 'Empowering', em: 'Canadian', t2: 'women entrepreneurs', x: 'Inspiring stories, expert insights and practical resources to help Canadian women start, grow and lead.', c1: 'Read the latest issue', h1: ISSUE, c2: 'Subscribe free', h2: '/#newsletter', img: this.boot.issue?.cover || '/design/cover-dec-2025.webp', cover: true, alt: this.boot.issue?.month ? 'She & Success, ' + this.boot.issue.month + ' issue' : 'She & Success, Issue 3, December 2025, featuring Fatima Abdillahi, Founder of Agentflow' },
-      { e: ['Issue 1', 'October 2025', 'Cover story'], t1: 'Minister Valdez on', em: 'connecting', t2: 'gender equality with entrepreneurship', x: 'The Minister of Women and Gender Equality and Secretary of State for Small Business and Tourism on what it takes to grow women-led business in Canada.', c1: 'Read the issue', h1: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-october-2025-edition-a9dc', c2: 'Subscribe free', h2: '/#newsletter', img: '/design/cover-oct-2025.webp', cover: true, alt: 'She & Success, Issue 1, October 2025, featuring Minister Rechie Valdez' },
+      { e: ['Insights', 'Stories', 'Opportunities'], t1: 'Empowering', em: 'Canadian', t2: 'women entrepreneurs', x: 'Inspiring stories, expert insights and practical resources to help Canadian women start, grow and lead.', c1: 'Read the latest issue', h1: ISSUE, c2: 'Subscribe free', h2: '/#newsletter', img: COVER, cover: true, alt: COVER_ALT },
+      { e: ['From the archive', 'Issue 1 · October 2025', 'Cover story'], t1: 'Minister Valdez on', em: 'connecting', t2: 'gender equality with entrepreneurship', x: 'The Minister of Women and Gender Equality and Secretary of State for Small Business and Tourism on what it takes to grow women-led business in Canada.', c1: 'Read the issue', h1: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-october-2025-edition-a9dc', c2: 'Subscribe free', h2: '/#newsletter', img: '/design/cover-oct-2025.webp', cover: true, alt: 'She & Success, Issue 1, October 2025, featuring Minister Rechie Valdez' },
       { e: [lead.c, 'Growth', 'Expertise'], t1: lead.t, em: '', t2: '', x: lead.x, c1: 'Read the story', h1: lead.href, c2: 'More industry stories', h2: VIEW_PATH.industry, img: lead.big },
       { e: ['People', 'Leadership', 'Recognition'], t1: 'Celebrating women', em: 'driving', t2: 'progress', x: 'The She & Success Business Awards recognize women entrepreneurs, founders, executives, creators and community leaders across Canada.', c1: 'Visit the awards', h1: 'https://sheandsuccessawards.ca/', c2: 'Meet the Foundation', h2: 'https://sheandsuccessfoundation.ca/', img: MEDIA_BASE + 'Azhar-1080jpg.jpeg' },
     ]
@@ -307,6 +324,13 @@ class Magazine extends React.Component {
       nlFirst: s.nlFirst, nlLast: s.nlLast, nlProv: s.nlProv, nlStage: s.nlStage, onNlFirst: setv('nlFirst'), onNlLast: setv('nlLast'), onNlProv: setv('nlProv'), onNlStage: setv('nlStage'),
       stages: ['Idea or pre-launch', 'Newly launched', 'Growing', 'Established', 'Scaling nationally or exporting'],
       consent: s.consent, onConsent: (e) => this.setState({ consent: e.target.checked, consentError: '' }), consentError: s.consentError,
+      issueCover: COVER, issueAlt: COVER_ALT,
+      editorMonth: this.boot.issue?.month || new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' }),
+      journeys: [['Starting', 'Ideas, registration and first customers.', 'entre', 'Start here'], ['Growing', 'Cash flow, marketing and your first hires.', 'growth', 'Grow'], ['Leading', 'Teams, decisions and leading through change.', 'leadership', 'Lead'], ['Scaling', 'New markets, funding and national reach.', 'finance', 'Scale']]
+        .map((j) => ({ t: j[0], x: j[1], href: VIEW_PATH[j[2]], cta: j[3] })),
+      showFounders: !q && view === 'founders', founders: FOUNDERS,
+      toPitchBtn: () => this.nav('/contact-us/?topic=podcast'),
+      cfTopic: s.cfTopic, cfTopics: CF_TOPICS, onCfTopic: (e) => this.setState({ cfTopic: e.target.value }),
       fNews: this.link(VIEW_PATH.news), fInterviews: this.link(VIEW_PATH.interviews), fTools: this.link('/#tools'), fProv: this.link('/#provinces'),
     }
   }
@@ -315,7 +339,7 @@ class Magazine extends React.Component {
     const { query, tab } = this.state
     const view = this.view, b = this.boot
     const q = query.trim().toLowerCase()
-    const PAGES = ['article', 'about', 'contact', 'province', 'podcast', 'partners', 'advertise', 'doc']
+    const PAGES = ['article', 'about', 'contact', 'province', 'podcast', 'partners', 'advertise', 'doc', 'founders']
     const s = this.state, set = (k) => (e) => this.setState({ [k]: e.target.value })
     const num = (v) => parseFloat(v) || 0
     let resLabel, resMain, resRows, resNote
@@ -364,13 +388,15 @@ class Magazine extends React.Component {
     }
     const isPage = !q && PAGES.includes(view)
     const showList = !!q || (view !== 'home' && !isPage)
-    let listItems = [], listTitle = ''
+    let listItems = [], listTitle = '', listAll = 0
     if (q) {
       const all = s.index || this.ART
       listItems = all.filter((a) => (a.t + ' ' + a.c + ' ' + a.x).toLowerCase().includes(q))
       listTitle = 'Results for “' + query.trim() + '”'
     } else if (showList) {
       listItems = (b.list?.items || []).map(card)
+      listAll = listItems.length
+      listItems = listItems.slice(0, s.listN || 24)
       listTitle = b.list?.title || ''
     }
     calc.showProvince = isPage && view === 'province'
@@ -378,7 +404,7 @@ class Magazine extends React.Component {
     const SHARE = art ? encodeURIComponent(SITE + '/' + art.s + '/') : ''
     return {
       ...calc, ...this.homeVals(),
-      query, onQuery: (e) => this.setState({ query: e.target.value }),
+      query, onQuery: (e) => { const v = e.target.value; this.setState({ query: v }); try { history.replaceState(null, '', v.trim() ? '/?s=' + encodeURIComponent(v.trim()) : (this.boot.path || '/')) } catch {} },
       goHome: this.link('/'),
       today: b.today,
       showList, showHome: !showList && !isPage, listItems, listTitle,
@@ -399,7 +425,8 @@ class Magazine extends React.Component {
       contactFields: CF.map((f) => ({ id: 'cf-' + f.k, label: f.label, type: f.type, area: !!f.area, input: !f.area,
         value: this.state.cf[f.k] || '', error: this.state.cfErr[f.k] || '', invalid: this.state.cfErr[f.k] ? 'true' : 'false',
         onInput: (e) => this.setState({ cf: { ...this.state.cf, [f.k]: e.target.value }, cfErr: { ...this.state.cfErr, [f.k]: '' } }) })),
-      listCount: listItems.length + (listItems.length === 1 ? ' article' : ' articles'),
+      listCount: (listAll || listItems.length) + ((listAll || listItems.length) === 1 ? ' article' : ' articles'),
+      listMore: !q && listAll > listItems.length, showMoreList: () => this.setState((x) => ({ listN: (x.listN || 24) + 24 })),
       listEmpty: showList && listItems.length === 0 && (!q || !!s.index),
       news: this.by('Latest News').slice(0, 8).map((a, i) => ({ ...a, n: i + 1 })),
       email: this.state.email, onEmail: (e) => this.setState({ email: e.target.value, emailError: '' }),
