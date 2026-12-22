@@ -20,7 +20,8 @@ const mediaHosts = [
  */
 const csp = [
   "default-src 'self'",
-  `img-src 'self' data: blob: ${mediaHosts.join(' ')} https://*.supabase.co https://www.googletagmanager.com https://www.google-analytics.com https://www.facebook.com`,
+  // Images: any https host. Old articles embed pictures from PR Newswire, canadiansme.ca, wp.com and others.
+  "img-src 'self' data: blob: https:",
   `media-src 'self' ${mediaHosts.join(' ')} https://*.supabase.co`,
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self' data:",
