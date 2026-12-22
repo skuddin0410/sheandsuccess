@@ -30,7 +30,7 @@ export const NewEntryView = ({ initPageResult, params, searchParams }: Props) =>
   const choices: Choice[] = [
     { mark: 'Ar', name: 'Article', what: 'Features, how-tos, interviews, opinion.', needs: 'Headline, summary, image, text, section', href: `${admin}/collections/posts/create` },
     { mark: 'Nw', name: 'News', what: 'Press releases and announcements. Goes to Latest News.', needs: 'Headline, summary, image, text', href: `${admin}/collections/posts/create?type=news` },
-    { mark: 'Mg', name: 'Magazine issue', what: 'A new issue: its Issuu flipbook shows at the top of the homepage.', needs: 'Cover, issue number, issue date', href: `${admin}/collections/magazine-issues/create`, staffOnly: true },
+    { mark: 'Mg', name: 'Magazine issue', what: 'Add an issue from read.canadiansme.ca to the issue list. The homepage flipbook updates by itself.', needs: 'Cover, issue number, issue date', href: `${admin}/collections/magazine-issues/create`, staffOnly: true },
     { mark: 'Im', name: 'Images & files', what: 'Add photos, logos or PDFs to the media library.', needs: 'A description (alt text) for each image', href: `${admin}/collections/media/create` },
     { mark: 'Pg', name: 'Site page', what: 'A standalone page, such as a landing page.', needs: 'Title, text', href: `${admin}/collections/pages/create`, adminOnly: true },
   ]

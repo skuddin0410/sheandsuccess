@@ -70,7 +70,7 @@ export const Homepage: GlobalConfig = {
           label: 'Top',
           description: 'Magazine flipbook and Editor Picks beside it.',
           fields: [
-            urlField('flipbookUrl', 'Issuu embed link of the current issue (e.g. https://e.issuu.com/embed.html?d=...). Empty: the newest published magazine issue is used.'),
+            urlField('flipbookUrl', 'Leave empty to always show the newest She & Success issue on read.canadiansme.ca. To pin a different issue, paste its read.canadiansme.ca link (add &page=5 to open on page 5).'),
             { name: 'editorPicksTitle', type: 'text', defaultValue: 'Editor Picks' },
             {
               name: 'editorPicks',

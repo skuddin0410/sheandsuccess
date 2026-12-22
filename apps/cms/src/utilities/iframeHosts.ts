@@ -26,4 +26,5 @@ export const ALLOWED_IFRAME_HOSTS: string[] = [
   'podcasters.spotify.com',
   'canadiansme.ca',
   'www.canadiansme.ca',
+  'read.canadiansme.ca',
 ]

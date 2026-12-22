@@ -120,7 +120,7 @@ export const Dashboard = async (props: Props) => {
   const actions = [
     { label: 'Write an article', sub: 'Features, how-tos, interviews', href: `${admin}/collections/posts/create`, primary: true, d: 'M4 20h4l10.5-10.5a2.1 2.1 0 00-3-3L5 17v3zM13.5 7.5l3 3' },
     { label: 'Post news', sub: 'Announcement → Latest News', href: `${admin}/collections/posts/create?type=news`, d: 'M5 5h11v14H6a1 1 0 01-1-1V5zM16 9h3v9a1 1 0 01-1 1h-2M8 9h5M8 12h5M8 15h3' },
-    { label: 'Magazine issue', sub: 'Paste the Issuu link, add the cover', href: `${admin}/collections/magazine-issues/create`, d: 'M4 5a2 2 0 012-2h12v18H6a2 2 0 01-2-2zM8 7h6M8 11h6' },
+    { label: 'Magazine issue', sub: 'Pick it from read.canadiansme.ca', href: `${admin}/collections/magazine-issues/create`, d: 'M4 5a2 2 0 012-2h12v18H6a2 2 0 01-2-2zM8 7h6M8 11h6' },
   ]
 
   const websiteLinks = [
