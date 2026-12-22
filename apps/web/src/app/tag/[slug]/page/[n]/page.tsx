@@ -1,3 +1,6 @@
-export { default, generateMetadata } from '../../page'
+import { permanentRedirect } from 'next/navigation'
 
-export const dynamic = 'force-dynamic'
+/** Old WordPress page 2, 3… addresses: everything is on the first page now. */
+export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
+  permanentRedirect(`/tag/${(await params).slug}/`)
+}

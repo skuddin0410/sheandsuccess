@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
 import { notFound, permanentRedirect } from 'next/navigation'
 
+import { MagazineApp } from '@/design/Magazine'
+import { CATEGORY_VIEW } from '@/design/routes'
 import { getList } from '@/lib/cms'
+import { listBoot } from '@/lib/magazine'
 import { meta } from '@/lib/seo'
-import { ListView } from '@/ui/Article'
 
 export const dynamic = 'force-dynamic'
 
@@ -21,17 +23,19 @@ const parse = (path: string[]) => {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug, page } = parse((await params).path)
-  const d = await getList('category', slug, page)
+  const { slug } = parse((await params).path)
+  const d = await getList('category', slug, 1)
   return d ? meta(d.seo, d.basePath) : {}
 }
 
+/** A topic page lists all its articles on one page (the design has no page 2): old /page/<n>/ addresses go to it. */
 export default async function CategoryPage({ params }: Props) {
   const { slug, page, parts } = parse((await params).path)
-  const d = await getList('category', slug, page)
+  const d = await getList('category', slug, 1)
   if (!d) notFound()
   // /category/women-in-tech/ → /category/industry/women-in-tech/ (the address WordPress uses).
   const here = `/category/${parts.join('/')}/`
-  if (here !== d.basePath) permanentRedirect(page > 1 ? `${d.basePath}page/${page}/` : d.basePath)
-  return <ListView d={d} />
+  if (here !== d.basePath || page > 1) permanentRedirect(d.basePath)
+  const catPath = d.basePath.slice('/category/'.length, -1)
+  return <MagazineApp boot={await listBoot({ view: CATEGORY_VIEW[catPath] || '', title: d.title, categoryPath: catPath, path: d.basePath })} />
 }

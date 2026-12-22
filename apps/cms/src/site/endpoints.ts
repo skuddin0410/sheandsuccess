@@ -9,13 +9,13 @@
 import { sql } from '@payloadcms/db-postgres'
 import type { Endpoint, Payload, PayloadRequest, Where } from 'payload'
 
-import type { AuthorInfo, Card, ChromeData, ContactData, DirectoryData, HomeData, HomeSection, Link, ListData, PageBlock, PageData, PostData, Resolved, SitemapEntry } from '@sheandsuccess/shared'
+import type { AuthorInfo, Card, ChromeData, ContactData, DirectoryData, HomeData, HomeSection, IndexPost, Link, ListData, PageBlock, PageData, PostData, Resolved, SitemapEntry } from '@sheandsuccess/shared'
 import { lexicalToHtml } from '@sheandsuccess/shared'
 import { getServerURL, getSiteURL } from '../utilities/revalidate'
 import { sanitizeHtml } from '../utilities/sanitizeHtml'
 import { optimizeArticleImages } from './postImages'
-import { card, catLink, categoryOf, clip, fmtLong, img, obj, rows, seoFor, str, type Doc } from './common'
-import { latestReaderIssue, readerEmbed, readerLink } from '../utilities/reader'
+import { authorName, card, catLink, categoryOf, clip, fmtLong, img, mediaAlt, mediaUrl, obj, rows, seoFor, str, type Doc } from './common'
+import { latestReaderIssue, readerEmbed, readerLibrary, readerLink, readerMonth } from '../utilities/reader'
 
 const PUBLIC = { overrideAccess: false as const, draft: false as const }
 const PER_PAGE = 12
@@ -306,6 +306,48 @@ export const siteEndpoints: Endpoint[] = [
       next: pn(nextR),
     }
     return json(data, 200, POST_CACHE)
+  }),
+
+  /** Every published article in a light form, newest first (the website's homepage, topic pages and search). */
+  ep('index', async (req) => {
+    const { base } = ctx()
+    const r = await req.payload.find({
+      collection: 'posts',
+      where: published,
+      sort: '-publishedAt',
+      limit: 5000,
+      depth: 1,
+      pagination: false,
+      select: { ...CARD_SELECT, authors: true },
+      ...PUBLIC,
+    })
+    const posts: IndexPost[] = (r.docs as Doc[]).map((d) => {
+      const primary = categoryOf(d)
+      const all = [primary, ...rows(d.categories).map(obj)].filter((c): c is Doc => Boolean(c))
+      const seen = new Set<string>()
+      const cats = all.filter((c) => (seen.has(String(c.id)) ? false : (seen.add(String(c.id)), true)))
+      const media = obj(d.featuredImage)
+      return {
+        s: str(d.slug),
+        t: str(d.title),
+        d: fmtLong(d.publishedAt),
+        iso: str(d.publishedAt),
+        c: str(primary?.title),
+        cats: cats.map((c) => str(c.title)),
+        paths: cats.map((c) => str(c.path) || str(c.slug)),
+        x: clip(str(d.excerpt).replace(/\s*\[?(\.\.\.|…|&hellip;)\]?$/, ''), 220),
+        img: mediaUrl(media, base, 'card'),
+        big: mediaUrl(media, base, 'xlarge'),
+        alt: mediaAlt(media) || str(d.title),
+        a: rows(d.authors).length ? authorName(d) : '',
+      }
+    })
+    // Newest She & Success issue on read.canadiansme.ca (the homepage's "Read the latest issue" links).
+    const latest = await latestReaderIssue().catch(() => null)
+    const issue = latest
+      ? { url: readerLink(latest.slug), month: readerMonth(latest), cover: str(latest.cover_url), title: str(latest.cover_story_title || latest.title) }
+      : { url: readerLibrary(), month: '', cover: '', title: '' }
+    return json({ posts, issue })
   }),
 
   /** ?kind=category|tag|author|latest|search &slug= &q= &page= */

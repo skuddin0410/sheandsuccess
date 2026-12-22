@@ -57,19 +57,41 @@ export function validate(type: FormType, body: Record<string, any>): Result {
   switch (type) {
     case 'newsletter': {
       // Subscription page: email, first name, last name (same fields as the WordPress form).
+      // The homepage Briefing form also asks for province and business stage (both optional) and has
+      // its own consent box; the Subscription page has neither (signing up there is the consent).
       const first = s(body.first, 80)
       const last = s(body.last, 80)
+      const province = s(body.province, 60)
+      const stage = s(body.stage, 80)
       if (!EMAIL.test(email)) return { ok: false, error: 'Please enter a valid email address.', fields: { email: 'invalid' } }
-      if (first.length < 1) return { ok: false, error: 'Please enter your first name.', fields: { first: 'required' } }
-      return ok(email, [first, last].filter(Boolean).join(' '), { first, last, source }, true, CONSENT.newsletter, true, ['newsletter', 'she-and-success'])
+      if ('consent' in body && !yes(body.consent)) return { ok: false, error: 'Please confirm you agree to receive the Briefing.', fields: { consent: 'required' } }
+      if (first.length < 1 && !('consent' in body)) return { ok: false, error: 'Please enter your first name.', fields: { first: 'required' } }
+      const data: Record<string, unknown> = { first, last, source }
+      if (province) data.province = province
+      if (stage) data.stage = stage
+      return ok(email, [first, last].filter(Boolean).join(' '), data, true, s(body.consentText, 400) || CONSENT.newsletter, true, ['newsletter', 'she-and-success'])
     }
     case 'contact': {
       const name = s(body.name, 120)
+      const subject = s(body.subject, 200)
       const message = s(body.message, 5000)
       if (name.length < 2) return { ok: false, error: 'Please enter your name.', fields: { name: 'required' } }
       if (!EMAIL.test(email)) return { ok: false, error: 'Please enter a valid email address.', fields: { email: 'invalid' } }
       if (message.length < 10) return { ok: false, error: 'Please add a little more detail to your message.', fields: { message: 'short' } }
-      return ok(email, name, { name, message, source }, false, '', false, ['contact'])
+      return ok(email, name, subject ? { name, subject, message, source } : { name, message, source }, false, '', false, ['contact'])
+    }
+    case 'advertise': {
+      // "Advertise With Us" page: media kit / partnership request.
+      const name = s(body.name, 120)
+      const company = s(body.company, 200)
+      const interest = s(body.interest, 120)
+      const message = s(body.message, 5000)
+      const f: Record<string, string> = {}
+      if (name.length < 2) f.name = 'Full name is required.'
+      if (!company) f.company = 'Company is required.'
+      if (!EMAIL.test(email)) f.email = 'Enter a valid email address.'
+      if (Object.keys(f).length) return { ok: false, error: 'Please fix the highlighted fields.', fields: f }
+      return ok(email, name, { name, company, interest, message, source }, false, '', false, ['advertise'])
     }
     /* ---- Awards website (sheandsuccessawards.ca): field messages are shown to the visitor as they are. ---- */
     case 'awards-newsletter': {

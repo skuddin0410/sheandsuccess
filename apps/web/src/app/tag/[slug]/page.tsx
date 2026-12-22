@@ -1,24 +1,26 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 
+import { MagazineApp } from '@/design/Magazine'
 import { getList } from '@/lib/cms'
+import { cardsBoot } from '@/lib/magazine'
 import { meta } from '@/lib/seo'
-import { ListView } from '@/ui/Article'
 
 export const dynamic = 'force-dynamic'
 
-type Props = { params: Promise<{ slug: string; n?: string }> }
+type Props = { params: Promise<{ slug: string }> }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug, n } = await params
-  const d = await getList('tag', decodeURIComponent(slug).toLowerCase(), Number(n) || 1)
+  const d = await getList('tag', decodeURIComponent((await params).slug).toLowerCase(), 1)
   return d ? meta(d.seo, d.basePath) : {}
 }
 
-export default async function TagPage({ params }: Props) {
-  const { slug, n } = await params
-  if (n !== undefined && !/^\d+$/.test(n)) notFound()
-  const d = await getList('tag', decodeURIComponent(slug).toLowerCase(), Number(n) || 1)
-  if (!d) notFound()
-  return <ListView d={d} />
+/** All of the tag's articles on one page, in the design's list. */
+export default async function Page({ params }: Props) {
+  const slug = decodeURIComponent((await params).slug).toLowerCase()
+  const first = await getList('tag', slug, 1)
+  if (!first) notFound()
+  const rest = await Promise.all(Array.from({ length: Math.min(30, first.totalPages) - 1 }, (_, i) => getList('tag', slug, i + 2)))
+  const slugs = [first, ...rest].flatMap((d) => (d ? d.posts.map((p) => p.href.replace(/^\/|\/$/g, '')) : []))
+  return <MagazineApp boot={await cardsBoot(first.title, slugs, first.basePath)} />
 }

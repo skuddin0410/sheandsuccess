@@ -137,6 +137,32 @@ export type ContactData = {
 
 export type SitemapEntry = { loc: string; lastmod?: string }
 
+/**
+ * One article in the light list of every published article (/api/site/index), newest first. The website
+ * builds its homepage sections, topic pages and search from it. Short keys keep the list small.
+ */
+export type IndexPost = {
+  /** slug */ s: string
+  /** title */ t: string
+  /** date, "November 10, 2026" */ d: string
+  /** ISO date */ iso: string
+  /** primary category name */ c: string
+  /** every category name (primary first) */ cats: string[]
+  /** every category path, e.g. "industry/women-in-tech" */ paths: string[]
+  /** summary */ x: string
+  /** card image (16:9) */ img: string
+  /** large image */ big: string
+  /** image alt text */ alt: string
+  /** author's name */ a: string
+}
+
+/** Answer of /api/site/index. */
+export type IndexData = {
+  posts: IndexPost[]
+  /** Newest She & Success issue on read.canadiansme.ca. */
+  issue: { url: string; month: string; cover: string; title: string }
+}
+
 /** Answer of /api/site/resolve: what a top-level /<slug>/ address is. */
 export type Resolved =
   | { type: 'post'; slug: string }
@@ -152,6 +178,7 @@ export type Resolved =
 export const FORM_TYPES = [
   'newsletter',
   'contact',
+  'advertise',
   'awards-contact',
   'awards-sponsorship',
   'awards-newsletter',
