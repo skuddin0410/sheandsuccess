@@ -920,7 +920,7 @@ export interface Submission {
    * Which website the form was sent from.
    */
   site?: ('magazine' | 'awards' | 'foundation') | null;
-  type: 'newsletter' | 'contact' | 'awards-contact' | 'awards-sponsorship' | 'awards-newsletter' | 'foundation-signup';
+  type: 'newsletter' | 'contact' | 'advertise' | 'awards-contact' | 'awards-sponsorship' | 'awards-newsletter' | 'foundation-signup';
   email?: string | null;
   name?: string | null;
   data?:

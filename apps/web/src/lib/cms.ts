@@ -1,6 +1,6 @@
 import 'server-only'
 
-import type { ChromeData, ContactData, DirectoryData, HomeData, ListData, PageData, PostData, Resolved, SitemapEntry } from '@sheandsuccess/shared'
+import type { ChromeData, ContactData, DirectoryData, HomeData, IndexData, ListData, PageData, PostData, Resolved, SitemapEntry } from '@sheandsuccess/shared'
 import { cache } from 'react'
 
 /**
@@ -43,3 +43,18 @@ export const getList = cache((kind: ListData['kind'], slug: string, page: number
 export const getContact = cache(() => site<ContactData>('contact'))
 export const resolve = cache((slug: string) => site<Resolved>('resolve', { slug, path: `/${slug}/` }))
 export const getSitemap = cache(() => site<{ entries: SitemapEntry[] }>('sitemap'))
+
+/**
+ * Every published article in a light form (/api/site/index), for the homepage sections, topic pages and
+ * search. Kept in memory for 60 s so a burst of page views makes one CMS request.
+ */
+let indexCache: { at: number; p: Promise<IndexData> } | null = null
+export const getIndex = (): Promise<IndexData> => {
+  if (indexCache && Date.now() - indexCache.at < 60_000) return indexCache.p
+  const p = site<IndexData>('index')
+  indexCache = { at: Date.now(), p }
+  p.catch(() => {
+    if (indexCache?.p === p) indexCache = null
+  })
+  return p
+}

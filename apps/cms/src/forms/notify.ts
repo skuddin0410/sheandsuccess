@@ -9,11 +9,21 @@ import type { Payload } from 'payload'
 import { getServerURL } from '../utilities/revalidate'
 import { smtpConfigured } from './email'
 
-type FormKind = 'contact' | 'awards-contact' | 'awards-sponsorship'
+type FormKind = 'contact' | 'advertise' | 'awards-contact' | 'awards-sponsorship'
 
 const CONTACT_LABELS: [string, string][] = [
   ['name', 'Name'],
   ['email', 'Email'],
+  ['subject', 'Subject'],
+  ['message', 'Message'],
+  ['source', 'Sent from'],
+]
+
+const ADVERTISE_LABELS: [string, string][] = [
+  ['name', 'Name'],
+  ['company', 'Company'],
+  ['email', 'Email'],
+  ['interest', 'Interested in'],
   ['message', 'Message'],
   ['source', 'Sent from'],
 ]
@@ -36,6 +46,13 @@ const KINDS: Record<FormKind, { title: string; env: string; fallback: string; la
     fallback: 'info@sheandsuccess.ca',
     labels: () => CONTACT_LABELS,
     headline: (v) => oneLine(v.name || 'Someone'),
+  },
+  advertise: {
+    title: 'Advertising request',
+    env: 'FORMS_NOTIFY_ADVERTISE_TO',
+    fallback: 'info@canadiansme.ca',
+    labels: () => ADVERTISE_LABELS,
+    headline: (v) => oneLine(`${v.company || v.name || 'Someone'}${v.interest ? ' — ' + v.interest : ''}`),
   },
   'awards-contact': {
     title: 'Awards website — contact message',

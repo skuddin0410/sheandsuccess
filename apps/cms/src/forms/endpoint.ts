@@ -115,8 +115,8 @@ export const formsEndpoint: Endpoint = {
       context: { disableRevalidate: true },
     })
 
-    if (type === 'contact' || type === 'awards-contact' || type === 'awards-sponsorship') {
-      const notified = await notifyFormEntry(type as 'contact' | 'awards-contact' | 'awards-sponsorship', payload, doc.id, v.email || '', { ...v.data, name: v.name }).catch((e) => `FAILED: ${String(e).slice(0, 200)}`)
+    if (type === 'contact' || type === 'advertise' || type === 'awards-contact' || type === 'awards-sponsorship') {
+      const notified = await notifyFormEntry(type as 'contact' | 'advertise' | 'awards-contact' | 'awards-sponsorship', payload, doc.id, v.email || '', { ...v.data, name: v.name }).catch((e) => `FAILED: ${String(e).slice(0, 200)}`)
       await payload
         .update({ collection: 'submissions', id: doc.id, data: { notified } as any, overrideAccess: true, context: { disableRevalidate: true } })
         .catch(() => undefined)

@@ -2,23 +2,22 @@ import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 import Script from 'next/script'
 
-import { getChrome } from '@/lib/cms'
 import { NOINDEX, SITE_NAME, SITE_URL } from '@/lib/seo'
-import { Footer, Header } from '@/ui/Site'
 
 import '@fontsource/lora/400.css'
 import '@fontsource/lora/400-italic.css'
-import '@fontsource/lora/500.css'
-import '@fontsource/lora/600.css'
 import '@fontsource/lora/700.css'
 import '@fontsource/cormorant-garamond/400.css'
 import '@fontsource/cormorant-garamond/500.css'
 import '@fontsource/cormorant-garamond/600.css'
-import '@fontsource/cormorant-garamond/700.css'
+import '@fontsource/cormorant-garamond/500-italic.css'
+import '@fontsource/cormorant-garamond/600-italic.css'
+import '@fontsource/jost/300.css'
 import '@fontsource/jost/400.css'
 import '@fontsource/jost/500.css'
 import '@fontsource/jost/600.css'
-import './site.css'
+import '@/design/design.css'
+import '@/design/hover.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: '/assets/favicon-32.png', sizes: '32x32' }, { url: '/assets/favicon-192.png', sizes: '192x192' }], apple: '/assets/favicon-192.png' },
 }
 
-export const viewport: Viewport = { themeColor: '#000000', width: 'device-width', initialScale: 1 }
+export const viewport: Viewport = { themeColor: '#17150F', width: 'device-width', initialScale: 1 }
 
 /** Google tag (same one the WordPress site used, via Site Kit) and the Meta Pixel. Only on the live, indexable site. */
 const GA_ID = (process.env.GA_ID || 'GT-PZX3LJH9').trim()
@@ -43,18 +42,13 @@ const ORG = {
   ],
 }
 
-export default async function RootLayout({ children }: { children: ReactNode }) {
-  const chrome = await getChrome()
+/** The page itself (header, menus, footer and every view) is the design's component: src/design/Magazine.tsx. */
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-US">
       <body>
-        <a className="skip-link" href="#content">
-          Skip to content
-        </a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG) }} />
-        <Header c={chrome} />
-        <main id="content">{children}</main>
-        <Footer c={chrome} />
+        {children}
         {!NOINDEX && GA_ID ? (
           <>
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />

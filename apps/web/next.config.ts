@@ -10,6 +10,8 @@ const mediaHosts = [
   process.env.CMS_URL ? new URL(process.env.CMS_URL).origin : '',
   'https://sheandsuccess.ca',
   'https://i.ytimg.com',
+  // Province guide photos (the design takes them from canadiansme.ca).
+  'https://canadiansme.ca',
 ].filter(Boolean)
 
 /**
@@ -22,7 +24,7 @@ const csp = [
   `media-src 'self' ${mediaHosts.join(' ')} https://*.supabase.co`,
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self' data:",
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://server.fillout.com",
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : ''} https://www.googletagmanager.com https://connect.facebook.net https://server.fillout.com`,
   "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://server.fillout.com https://forms.canadiansme.ca",
   'frame-src https://read.canadiansme.ca https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://open.spotify.com https://forms.canadiansme.ca https://forms.fillout.com https://*.fillout.com https://www.facebook.com',
   "frame-ancestors 'self'",
