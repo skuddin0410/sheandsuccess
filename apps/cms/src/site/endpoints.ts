@@ -15,7 +15,7 @@ import { getServerURL, getSiteURL } from '../utilities/revalidate'
 import { sanitizeHtml } from '../utilities/sanitizeHtml'
 import { optimizeArticleImages } from './postImages'
 import { authorName, card, catLink, categoryOf, clip, fmtLong, img, mediaAlt, mediaUrl, obj, rows, seoFor, str, type Doc } from './common'
-import { latestReaderIssue, readerEmbed, readerLibrary, readerLink, readerMonth } from '../utilities/reader'
+import { latestReaderIssue, readerEmbed, readerIssues, readerLibrary, readerLink, readerMonth } from '../utilities/reader'
 
 const PUBLIC = { overrideAccess: false as const, draft: false as const }
 const PER_PAGE = 12
@@ -347,7 +347,10 @@ export const siteEndpoints: Endpoint[] = [
     const issue = latest
       ? { url: readerLink(latest.slug), month: readerMonth(latest), cover: str(latest.cover_url), title: str(latest.cover_story_title || latest.title) }
       : { url: readerLibrary(), month: '', cover: '', title: '' }
-    return json({ posts, issue })
+    // The newest three issues, for the homepage's stack of covers.
+    const recent = await readerIssues(3).catch(() => [])
+    const issues = recent.filter((i) => i.cover_url).map((i) => ({ url: readerLink(i.slug), month: readerMonth(i), cover: str(i.cover_url), title: str(i.cover_story_title || i.title) }))
+    return json({ posts, issue, issues })
   }),
 
   /** ?kind=category|tag|author|latest|search &slug= &q= &page= */

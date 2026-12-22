@@ -24,6 +24,10 @@ export type BootArticle = {
   author: string
   authorBio: string
   authorImg: string
+  /** Summary, shown as the standfirst. */
+  x: string
+  /** Reading time in minutes (0 = unknown). */
+  mins: number
 }
 
 /** Everything one page of the redesigned site needs, made on the server (src/lib/magazine.ts). */
@@ -33,6 +37,7 @@ export type Boot = {
   path: string
   today: string
   issue: IndexData['issue']
+  issues?: IndexData['issues']
   posts: BootPost[]
   query?: string
   provKey?: string

@@ -10,6 +10,7 @@ import {
 } from './data'
 import { provinceSlug, READER_LIBRARY, VIEW_PATH } from './routes'
 import type { Boot } from './types'
+import { CoverStack } from './CoverStack'
 import { View } from './View'
 
 /**
@@ -40,6 +41,12 @@ const OWN_BLOCK = ['Latest News', 'Business Woman of the Month', 'Podcast', 'Ema
 
 /** Newest She & Success issue cover (December 2026), used if the CMS cannot reach read.canadiansme.ca. */
 const LATEST_COVER = 'https://sjxxehyzetahrlocnwet.supabase.co/storage/v1/object/public/covers/0f4156f2-83ef-4690-9772-b054e346470f.jpg'
+/** The three newest issues, used if the CMS cannot reach read.canadiansme.ca. */
+const LATEST_ISSUES = [
+  { month: 'December 2026', url: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-december-2026-0f41', cover: LATEST_COVER },
+  { month: 'November 2026', url: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-november-2026-0706', cover: 'https://sjxxehyzetahrlocnwet.supabase.co/storage/v1/object/public/covers/0706ba4c-3e77-4fea-adb1-a3c7ef937279.jpg' },
+  { month: 'October 2026', url: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-inspiring-women-to-lead-grow-and-shine-2fe7', cover: 'https://sjxxehyzetahrlocnwet.supabase.co/storage/v1/object/public/covers/2fe76799-6b9b-442f-835e-ee52069b104f.jpg' },
+]
 const CF_TOPICS = ['General', 'Editorial', 'Submit a story', 'Pitch the podcast', 'Partnerships & advertising', 'Awards', 'Foundation']
 const TOPIC_PARAM = { story: 'Submit a story', podcast: 'Pitch the podcast', advertise: 'Partnerships & advertising', awards: 'Awards', foundation: 'Foundation', editorial: 'Editorial' }
 /** Meet the Founders (Round 2 feedback, draft copy as supplied). */
@@ -217,7 +224,7 @@ class Magazine extends React.Component {
     document.addEventListener('mousedown', this.onDoc)
     this.onKey = (e) => { if (e.key === 'Escape' && (this.state.menu || this.state.drawer)) this.setState({ menu: '', drawer: false }) }
     document.addEventListener('keydown', this.onKey)
-    this.onResize = () => { const pw = window.innerWidth >= 860; if (pw !== this.state.pvWide) this.setState({ pvWide: pw }); const w = window.innerWidth >= 1180; if (w !== this.state.wide) this.setState({ wide: w, menu: '', drawer: false }) }
+    this.onResize = () => { const pw = window.innerWidth >= 860; if (pw !== this.state.pvWide) this.setState({ pvWide: pw }); const w = window.innerWidth >= 1280; if (w !== this.state.wide) this.setState({ wide: w, menu: '', drawer: false }) }
     window.addEventListener('resize', this.onResize); this.onResize()
   }
   componentWillUnmount() {
@@ -231,6 +238,7 @@ class Magazine extends React.Component {
     const item = (label, fn, sub) => ({ label, sub: sub || '', onClick: () => { this.setState({ menu: '', drawer: false }); fn() } })
     const ISSUE = this.boot.issue?.url || READER_LIBRARY
     const COVER = this.boot.issue?.cover || LATEST_COVER
+    const STACK = <CoverStack issues={this.boot.issues && this.boot.issues.length > 1 ? this.boot.issues : LATEST_ISSUES} />
     const COVER_ALT = 'She & Success, ' + (this.boot.issue?.month || 'December 2026') + ' issue'
     const TOP = [
       { label: 'Latest', m: 'latest', keys: ['latest', 'home', 'news', 'leadership', 'bwotm', 'ai', 'workplace', 'growth', 'empower', 'industry', 'entre', 'tech', 'finance', 'realestate', 'healthcare', 'trade'], items: [
@@ -258,7 +266,7 @@ class Magazine extends React.Component {
     const [topLead, ...topSide] = take(features, 4)
     const lead = topLead
     const SL = [
-      { e: ['Insights', 'Stories', 'Opportunities'], t1: 'Empowering', em: 'Canadian', t2: 'women entrepreneurs', x: 'Inspiring stories, expert insights and practical resources to help Canadian women start, grow and lead.', c1: 'Read the latest issue', h1: ISSUE, c2: 'Subscribe free', h2: '/#newsletter', img: COVER, cover: true, alt: COVER_ALT },
+      { e: ['Insights', 'Stories', 'Opportunities'], t1: 'Empowering', em: 'Canadian', t2: 'women entrepreneurs', x: 'Inspiring stories, expert insights and practical resources to help Canadian women start, grow and lead.', c1: 'Read the latest issue', h1: ISSUE, c2: 'Subscribe free', h2: '/#newsletter', img: COVER, cover: true, alt: COVER_ALT, stack: STACK },
       { e: ['From the archive', 'Issue 1 · October 2025', 'Cover story'], t1: 'Minister Valdez on', em: 'connecting', t2: 'gender equality with entrepreneurship', x: 'The Minister of Women and Gender Equality and Secretary of State for Small Business and Tourism on what it takes to grow women-led business in Canada.', c1: 'Read the issue', h1: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-october-2025-edition-a9dc', c2: 'Subscribe free', h2: '/#newsletter', img: '/design/cover-oct-2025.webp', cover: true, alt: 'She & Success, Issue 1, October 2025, featuring Minister Rechie Valdez' },
       { e: [lead.c, 'Growth', 'Expertise'], t1: lead.t, em: '', t2: '', x: lead.x, c1: 'Read the story', h1: lead.href, c2: 'More industry stories', h2: VIEW_PATH.industry, img: lead.big },
       { e: ['People', 'Leadership', 'Recognition'], t1: 'Celebrating women', em: 'driving', t2: 'progress', x: 'The She & Success Business Awards recognize women entrepreneurs, founders, executives, creators and community leaders across Canada.', c1: 'Visit the awards', h1: 'https://sheandsuccessawards.ca/', c2: 'Meet the Foundation', h2: 'https://sheandsuccessfoundation.ca/', img: MEDIA_BASE + 'Azhar-1080jpg.jpeg' },
@@ -305,7 +313,7 @@ class Magazine extends React.Component {
       navTop, drawerItems, wide: s.wide, narrow: !s.wide, searchOpen: s.searchOpen, searchExpanded: String(s.searchOpen),
       toggleSearch: () => this.setState((st) => ({ searchOpen: !st.searchOpen, drawer: false, query: st.searchOpen ? '' : st.query })), drawerOpen: s.drawer, openDrawer: () => this.setState({ drawer: true, searchOpen: false }), closeDrawer: () => this.setState({ drawer: false }),
       toContactBtn: () => this.go('contact'), toNewsletter: this.link('/#newsletter'), toContact: this.link(VIEW_PATH.contact),
-      slides: SL.map((x, i) => ({ ...x, disp: i === s.slide ? 'grid' : 'none', isCover: !!x.cover, isPhoto: !x.cover, e1: x.e[0], e2: x.e[1], e3: x.e[2], h1: x.h1 || '#', h2: x.h2 || '#' })),
+      slides: SL.map((x, i) => ({ ...x, disp: i === s.slide ? 'grid' : 'none', isStack: !!x.stack, isCover: !!x.cover && !x.stack, isPhoto: !x.cover, e1: x.e[0], e2: x.e[1], e3: x.e[2], h1: x.h1 || '#', h2: x.h2 || '#' })),
       dots: SL.map((x, i) => ({ label: 'Show slide ' + (i + 1), bg: i === s.slide ? '#fff' : 'rgba(255,255,255,.35)', w: i === s.slide ? '28px' : '10px', onClick: () => slideTo(i) })),
       prevSlide: () => slideTo(s.slide - 1), nextSlide: () => slideTo(s.slide + 1),
       topLead, topSide,
@@ -413,7 +421,7 @@ class Magazine extends React.Component {
       docHtml: b.doc ? React.createElement('div', { 'data-art-body': '', dangerouslySetInnerHTML: { __html: b.doc.html } }) : null,
       artHtml: art ? React.createElement('div', { 'data-art-body': '', dangerouslySetInnerHTML: { __html: art.html } }) : null,
       art: art
-        ? { ...art, href: '/' + art.s + '/', url: SITE + '/' + art.s + '/', hasHtml: true, useLocal: false, loading: false, missing: false, hasBody: !!art.authorBio, hasX: false, authorImg: art.authorImg || MEDIA_BASE + 'WhatsApp-Image-2025-10-08-at-12.46.32-PM-1.jpeg',
+        ? { ...art, href: '/' + art.s + '/', url: SITE + '/' + art.s + '/', hasHtml: true, useLocal: false, loading: false, missing: false, hasBody: !!art.authorBio, hasX: !!art.x, mins: art.mins || 0, authorImg: art.authorImg || MEDIA_BASE + 'WhatsApp-Image-2025-10-08-at-12.46.32-PM-1.jpeg',
             shareIn: 'https://www.linkedin.com/shareArticle?mini=true&url=' + SHARE, shareFb: 'https://www.facebook.com/sharer.php?u=' + SHARE }
         : BLANK,
       footAbout: this.link(VIEW_PATH.about),
