@@ -27,7 +27,7 @@ const csp = [
   "font-src 'self' data:",
   `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : ''} https://www.googletagmanager.com https://connect.facebook.net https://server.fillout.com`,
   "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://server.fillout.com https://forms.canadiansme.ca",
-  'frame-src https://read.canadiansme.ca https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://open.spotify.com https://forms.canadiansme.ca https://forms.fillout.com https://*.fillout.com https://www.facebook.com',
+  'frame-src https://read.canadiansme.ca https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://open.spotify.com https://forms.canadiansme.ca https://forms.fillout.com https://*.fillout.com https://www.facebook.com https://www.podbean.com https://podbean.com https://w.soundcloud.com https://embed.podcasts.apple.com https://player.simplecast.com https://www.buzzsprout.com https://anchor.fm https://podcasters.spotify.com https://www.google.com https://maps.google.com https://docs.google.com https://www.linkedin.com https://platform.twitter.com https://www.instagram.com https://canadiansme.ca https://www.canadiansme.ca',
   "frame-ancestors 'self'",
   "form-action 'self'",
   "base-uri 'self'",

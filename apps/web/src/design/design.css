@@ -30,6 +30,7 @@ a:hover{color:#B31E24}
 
 /* Old articles: keep wide embeds and images inside the column. */
 [data-art-body] iframe[src*="podbean.com"]{aspect-ratio:auto;height:150px}
+[data-art-body] iframe:not([src]),[data-art-body] iframe[src=""]{display:none}
 [data-art-body] > div{max-width:100%}
 
 .ss-skip{position:absolute;left:-9999px;top:0;z-index:100;background:#17150F;color:#FCF8EF;padding:10px 16px}
