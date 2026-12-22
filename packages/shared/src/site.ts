@@ -161,8 +161,8 @@ export type IndexData = {
   posts: IndexPost[]
   /** Newest She & Success issue on read.canadiansme.ca. */
   issue: { url: string; month: string; cover: string; title: string }
-  /** The newest issues (up to three), newest first. */
-  issues?: { url: string; month: string; cover: string; title: string }[]
+  /** Every published issue on read.canadiansme.ca, newest first. */
+  issues?: { slug?: string; url: string; embed?: string; month: string; cover: string; title: string; pages?: number }[]
 }
 
 /** Answer of /api/site/resolve: what a top-level /<slug>/ address is. */

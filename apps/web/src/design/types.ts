@@ -47,4 +47,6 @@ export type Boot = {
   article?: BootArticle
   related?: BootPost[]
   doc?: { title: string; html: string }
+  /** The magazine issue open on /magazine/<slug>/. */
+  magSlug?: string
 }

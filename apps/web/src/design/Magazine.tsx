@@ -58,6 +58,20 @@ const FOUNDERS = [
     roles: ['Publisher — She & Success Business Magazine', 'Founder — CanadianSME Media Network', 'Editor & Publisher — CanadianSME Small Business Magazine'],
     bio: 'SK has built business media platforms around one belief: when entrepreneurs have a credible place to share ideas, relationships and opportunities follow. Through CanadianSME, he has helped create a national media and event ecosystem for Canada’s business community. His role in She & Success brings platform-building experience, reach and long-term infrastructure to a shared mission — ensuring women’s stories do not receive one moment of attention, but become part of a lasting national conversation.' },
 ]
+/** Hero: a short headline (the part before ":" or "—"), the rest becomes the line under it. */
+const shortTitle = (t) => {
+  const m = t.match(/^(.{8,60}?)\s*[:—–|]\s+(.+)$/)
+  const words = (m ? m[1] : t).split(/\s+/)
+  const head = words.length > 6 ? words.slice(0, 5).join(' ') + '…' : words.join(' ')
+  const w = head.split(' ')
+  // The last word in gold italics, like the other slides.
+  return w.length > 2 ? { t1: w.slice(0, -1).join(' '), em: w[w.length - 1], t2: '' } : { t1: head, em: '', t2: '' }
+}
+const shortText = (t, x) => {
+  const m = t.match(/^.{8,60}?\s*[:—–|]\s+(.+)$/)
+  const s = m ? m[1] : x || ''
+  return s.length > 115 ? s.slice(0, 112).replace(/\s+\S*$/, '') + '…' : s
+}
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const CONSENT_TEXT = 'I agree to receive news and updates from She & Success Business Magazine and can unsubscribe at any time.'
 
@@ -236,15 +250,15 @@ class Magazine extends React.Component {
     const s = this.state, q = s.query.trim(), view = this.view, ART = this.ART, by = this.by
     const pre = (fn) => (e) => { e && e.preventDefault && e.preventDefault(); fn() }
     const item = (label, fn, sub) => ({ label, sub: sub || '', onClick: () => { this.setState({ menu: '', drawer: false }); fn() } })
-    const ISSUE = this.boot.issue?.url || READER_LIBRARY
+    const ISSUE = '/magazine/'
     const COVER = this.boot.issue?.cover || LATEST_COVER
-    const STACK = <CoverStack issues={this.boot.issues && this.boot.issues.length > 1 ? this.boot.issues : LATEST_ISSUES} />
+    const STACK = <CoverStack issues={(this.boot.issues && this.boot.issues.length > 1 ? this.boot.issues : LATEST_ISSUES).slice(0, 3).map((i) => ({ ...i, url: i.slug ? '/magazine/' + i.slug + '/' : '/magazine/' }))} />
     const COVER_ALT = 'She & Success, ' + (this.boot.issue?.month || 'December 2026') + ' issue'
     const TOP = [
       { label: 'Latest', m: 'latest', keys: ['latest', 'home', 'news', 'leadership', 'bwotm', 'ai', 'workplace', 'growth', 'empower', 'industry', 'entre', 'tech', 'finance', 'realestate', 'healthcare', 'trade'], items: [
         item('Latest stories', () => this.go('latest')), item('Latest News', () => this.go('news')), item('Leadership', () => this.go('leadership')), item('Money & Growth', () => this.go('finance')),
         item('Technology & AI', () => this.go('tech')), item('Industries', () => this.go('industry')), item('Business Woman of the Month', () => this.go('bwotm'))] },
-      { label: 'Magazine', fn: () => window.open(ISSUE, '_blank'), keys: [] },
+      { label: 'Magazine', fn: () => this.nav('/magazine/'), keys: ['magazine'] },
       { label: 'Interviews', fn: () => this.go('interviews'), keys: ['interviews'] },
       { label: 'Podcast', fn: () => this.go('podcast'), keys: ['podcast'] },
       { label: 'Tools & Funding', m: 'tools', keys: ['province'], items: [
@@ -267,8 +281,8 @@ class Magazine extends React.Component {
     const lead = topLead
     const SL = [
       { e: ['Insights', 'Stories', 'Opportunities'], t1: 'Empowering', em: 'Canadian', t2: 'women entrepreneurs', x: 'Inspiring stories, expert insights and practical resources to help Canadian women start, grow and lead.', c1: 'Read the latest issue', h1: ISSUE, c2: 'Subscribe free', h2: '/#newsletter', img: COVER, cover: true, alt: COVER_ALT, stack: STACK },
-      { e: ['From the archive', 'Issue 1 · October 2025', 'Cover story'], t1: 'Minister Valdez on', em: 'connecting', t2: 'gender equality with entrepreneurship', x: 'The Minister of Women and Gender Equality and Secretary of State for Small Business and Tourism on what it takes to grow women-led business in Canada.', c1: 'Read the issue', h1: 'https://read.canadiansme.ca/read?issue=she-and-success-she-and-success-business-magazine-october-2025-edition-a9dc', c2: 'Subscribe free', h2: '/#newsletter', img: '/design/cover-oct-2025.webp', cover: true, alt: 'She & Success, Issue 1, October 2025, featuring Minister Rechie Valdez' },
-      { e: [lead.c, 'Growth', 'Expertise'], t1: lead.t, em: '', t2: '', x: lead.x, c1: 'Read the story', h1: lead.href, c2: 'More industry stories', h2: VIEW_PATH.industry, img: lead.big },
+      { e: ['From the archive', 'Issue 1 · October 2025', 'Cover story'], t1: 'Minister Valdez on', em: 'connecting', t2: 'gender equality with entrepreneurship', x: 'The Minister of Women and Gender Equality and Secretary of State for Small Business and Tourism on what it takes to grow women-led business in Canada.', c1: 'Read the issue', h1: '/magazine/she-and-success-she-and-success-business-magazine-october-2025-edition-a9dc/', c2: 'Subscribe free', h2: '/#newsletter', img: '/design/cover-oct-2025.webp', cover: true, alt: 'She & Success, Issue 1, October 2025, featuring Minister Rechie Valdez' },
+      { e: [lead.c, 'Cover story'].concat(lead.c === 'Email Interview' ? [] : ['Feature']), ...shortTitle(lead.t), x: shortText(lead.t, lead.x), c1: 'Read the story', h1: lead.href, c2: 'More industry stories', h2: VIEW_PATH.industry, img: lead.big },
       { e: ['People', 'Leadership', 'Recognition'], t1: 'Celebrating women', em: 'driving', t2: 'progress', x: 'The She & Success Business Awards recognize women entrepreneurs, founders, executives, creators and community leaders across Canada.', c1: 'Visit the awards', h1: 'https://sheandsuccessawards.ca/', c2: 'Meet the Foundation', h2: 'https://sheandsuccessfoundation.ca/', img: MEDIA_BASE + 'Azhar-1080jpg.jpeg' },
     ]
     const slideTo = (i) => { this.paused = true; this.setState({ slide: (i + SL.length) % SL.length }) }
@@ -339,6 +353,17 @@ class Magazine extends React.Component {
       showFounders: !q && view === 'founders', founders: FOUNDERS,
       toPitchBtn: () => this.nav('/contact-us/?topic=podcast'),
       cfTopic: s.cfTopic, cfTopics: CF_TOPICS, onCfTopic: (e) => this.setState({ cfTopic: e.target.value }),
+      ...(() => {
+        const all = (this.boot.issues || []).filter((i) => i.slug)
+        const open = view === 'magazine' ? all.find((i) => i.slug === this.boot.magSlug) || all[0] : null
+        return {
+          showMagazine: !q && view === 'magazine', magOpen: !!open,
+          magTitle: open ? open.month + ' issue' : 'The magazine',
+          magEmbed: open ? open.embed || open.url + '&embed=1' : '', magFull: open ? open.url : READER_LIBRARY,
+          magCount: all.length + (all.length === 1 ? ' issue' : ' issues'),
+          magIssues: all.map((i, n) => ({ ...i, href: '/magazine/' + i.slug + '/', cur: open && i.slug === open.slug ? 'page' : undefined, bd: open && i.slug === open.slug ? '#B31E24' : 'transparent', note: n === 0 ? 'Latest issue' : open && i.slug === open.slug ? 'Now reading' : (i.pages ? i.pages + ' pages' : '') })),
+        }
+      })(),
       fNews: this.link(VIEW_PATH.news), fInterviews: this.link(VIEW_PATH.interviews), fTools: this.link('/#tools'), fProv: this.link('/#provinces'),
     }
   }
@@ -347,7 +372,7 @@ class Magazine extends React.Component {
     const { query, tab } = this.state
     const view = this.view, b = this.boot
     const q = query.trim().toLowerCase()
-    const PAGES = ['article', 'about', 'contact', 'province', 'podcast', 'partners', 'advertise', 'doc', 'founders']
+    const PAGES = ['article', 'about', 'contact', 'province', 'podcast', 'partners', 'advertise', 'doc', 'founders', 'magazine']
     const s = this.state, set = (k) => (e) => this.setState({ [k]: e.target.value })
     const num = (v) => parseFloat(v) || 0
     let resLabel, resMain, resRows, resNote
@@ -422,12 +447,12 @@ class Magazine extends React.Component {
       artHtml: art ? React.createElement('div', { 'data-art-body': '', dangerouslySetInnerHTML: { __html: art.html } }) : null,
       art: art
         ? { ...art, href: '/' + art.s + '/', url: SITE + '/' + art.s + '/', hasHtml: true, useLocal: false, loading: false, missing: false, hasBody: !!art.authorBio, hasX: !!art.x, mins: art.mins || 0, authorImg: art.authorImg || MEDIA_BASE + 'WhatsApp-Image-2025-10-08-at-12.46.32-PM-1.jpeg',
-            shareIn: 'https://www.linkedin.com/shareArticle?mini=true&url=' + SHARE, shareFb: 'https://www.facebook.com/sharer.php?u=' + SHARE }
+            shareIn: 'https://www.linkedin.com/shareArticle?mini=true&url=' + SHARE, shareX: 'https://x.com/intent/post?url=' + SHARE + '&text=' + encodeURIComponent(art.t), shareFb: 'https://www.facebook.com/sharer.php?u=' + SHARE }
         : BLANK,
       footAbout: this.link(VIEW_PATH.about),
       footContact: this.link(VIEW_PATH.contact),
       body: [], related: (b.related || []).map(card), audiences: AUD.map((a, i) => ({ ...a, n: '0' + (i + 1) })), team: TEAM,
-      copyLabel: this.state.copied ? 'Copied' : 'Copy link',
+      copyLabel: this.state.copied ? 'Copied' : 'Copy link', copyDone: this.state.copied ? 'Copied' : '',
       copyLink: () => { navigator.clipboard && navigator.clipboard.writeText(SITE + '/' + (art ? art.s : '') + '/'); this.setState({ copied: true }) },
       contactSent: this.state.contactSent, contactOpen: !this.state.contactSent, onContact: this.sendContact,
       contactFields: CF.map((f) => ({ id: 'cf-' + f.k, label: f.label, type: f.type, area: !!f.area, input: !f.area,

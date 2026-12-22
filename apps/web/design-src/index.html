@@ -121,14 +121,16 @@ a:hover{color:#B31E24}
         <a href="#" onClick="{{ goHome }}" style="color:#6E675C">Home</a><span>/</span><span style="color:#3E3C3D">{{ art.c }}</span>
       </nav>
       <span style="align-self:flex-start;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:16px;padding:6px 10px">{{ art.c }}</span>
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">{{ art.t }}</h1>
-      <sc-if value="{{ art.hasX }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(21px,2vw,26px);line-height:1.54;color:#6E675C;max-width:760px;text-wrap:pretty">{{ art.x }}</p></sc-if>
-      <div style="display:flex;align-items:center;gap:14px;font-size:16px;color:#6E675C;border-top:1px solid #E3DACA;border-bottom:1px solid #E3DACA;padding:16px 0;flex-wrap:wrap">
-        <span style="letter-spacing:.16em;text-transform:uppercase;font-weight:500">By {{ art.author }}</span><span aria-hidden="true" style="color:#C1911A">•</span><span style="letter-spacing:.16em;text-transform:uppercase;font-weight:500">{{ art.d }}</span><sc-if value="{{ art.mins }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="color:#C1911A">•</span><span style="letter-spacing:.16em;text-transform:uppercase;font-weight:500">{{ art.mins }} min read</span></sc-if>
-        <div style="margin-left:auto;display:flex;gap:14px;font-weight:600;font-size:16px">
-          <a href="{{ art.shareIn }}" target="_blank" rel="noopener" style="color:#3E3C3D">LinkedIn</a>
-          <a href="{{ art.shareFb }}" target="_blank" rel="noopener" style="color:#3E3C3D">Facebook</a>
-          <button onClick="{{ copyLink }}" style="border:0;background:transparent;font:inherit;font-weight:600;cursor:pointer;padding:0;color:#B31E24">{{ copyLabel }}</button>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(38px,4.2vw,58px);line-height:1.08;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">{{ art.t }}</h1>
+      <div style="display:flex;align-items:center;gap:12px 16px;font-size:16px;color:#3E3C3D;border-top:1px solid #E3DACA;border-bottom:1px solid #E3DACA;padding:14px 0;flex-wrap:wrap">
+        <span>By <strong style="font-weight:600">{{ art.author }}</strong></span><span style="color:#6E675C">{{ art.d }}</span><sc-if value="{{ art.mins }}" hint-placeholder-val="{{ false }}"><span style="color:#6E675C">· {{ art.mins }} min read</span></sc-if>
+        <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px;color:#6E675C;margin-right:4px">Share</span>
+          <a href="{{ art.shareIn }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn" title="Share on LinkedIn" style="width:40px;height:40px;border-radius:50%;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0" style-hover="background:#0A66C2;border-color:#0A66C2;color:#fff"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"></path></svg></a>
+          <a href="{{ art.shareFb }}" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Share on Facebook" style="width:40px;height:40px;border-radius:50%;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0" style-hover="background:#1877F2;border-color:#1877F2;color:#fff"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"></path></svg></a>
+          <a href="{{ art.shareX }}" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X" style="width:40px;height:40px;border-radius:50%;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0" style-hover="background:#17150F;border-color:#17150F;color:#fff"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.64 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3L17.61 20.65Z"></path></svg></a>
+          <button onClick="{{ copyLink }}" aria-label="Copy link" title="{{ copyLabel }}" style="width:40px;height:40px;border-radius:50%;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0" style-hover="background:#B31E24;border-color:#B31E24;color:#fff"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></button>
+          <span role="status" style="font-size:16px;color:#B31E24;min-width:56px">{{ copyDone }}</span>
         </div>
       </div>
       <div style="background:#F2EADA;display:flex;justify-content:center;border-radius:4px;overflow:hidden"><img src="{{ art.big }}" alt="{{ art.t }}" style="max-width:100%;height:auto;display:block"></div>
@@ -438,6 +440,42 @@ a:hover{color:#B31E24}
   </section>
 </sc-if>
 
+<sc-if value="{{ showMagazine }}" hint-placeholder-val="{{ false }}">
+  <section data-screen-label="Magazine">
+    <div style="background:#17150F;color:#FCF8EF">
+      <div style="max-width:1240px;margin:0 auto;padding:56px 20px 48px;display:flex;flex-direction:column;gap:16px">
+        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">She &amp; Success Business Magazine</span>
+        <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.6vw,64px);line-height:1.06;font-weight:500;letter-spacing:-.01em;color:#FCF8EF;text-wrap:pretty">{{ magTitle }}</h1>
+        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:19px;line-height:1.6;color:#E3DACA;max-width:680px">Every issue, free to read online. Turn the pages below, or choose another issue from the shelf.</p>
+        <sc-if value="{{ magOpen }}" hint-placeholder-val="{{ false }}">
+          <div style="margin-top:20px;border-radius:6px;overflow:hidden;background:#0d0c08;box-shadow:0 30px 70px rgba(0,0,0,.5)">
+            <iframe src="{{ magEmbed }}" title="{{ magTitle }}" allow="fullscreen" allowfullscreen="" style="width:100%;height:min(86vh,880px);border:0;display:block"></iframe>
+          </div>
+          <div style="display:flex;gap:20px;flex-wrap:wrap;align-items:center;font-size:16px">
+            <a href="{{ magFull }}" target="_blank" rel="noopener" style="color:#E8C877;font-weight:600">Open full screen ↗</a>
+            <a href="#issues" style="color:#E3DACA">Choose another issue ↓</a>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+    <div id="issues" style="max-width:1240px;margin:0 auto;padding:72px 20px 112px">
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:3px solid #3E3C3D;padding-bottom:12px;margin-bottom:32px">
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500">All issues</h2>
+        <span style="color:#6E675C;font-size:16px">{{ magCount }}</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:40px 24px">
+        <sc-for list="{{ magIssues }}" as="m" hint-placeholder-count="8">
+          <a href="{{ m.href }}" aria-current="{{ m.cur }}" style="display:flex;flex-direction:column;gap:12px;color:#3E3C3D" style-hover="color:#B31E24">
+            <div style="aspect-ratio:773/1000;border-radius:4px;overflow:hidden;background:#F2EADA;box-shadow:0 14px 34px rgba(23,21,15,.18);outline:3px solid {{ m.bd }};outline-offset:4px"><img src="{{ m.cover }}" alt="She &amp; Success, {{ m.month }} issue" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
+            <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">{{ m.month }}</span>
+            <span style="font-size:16px;color:#6E675C">{{ m.note }}</span>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+</sc-if>
+
 <sc-if value="{{ showAbout }}" hint-placeholder-val="{{ false }}">
   <section data-screen-label="About">
     <div style="background:#F2EADA;border-bottom:1px solid #E3DACA">
@@ -573,7 +611,7 @@ a:hover{color:#B31E24}
 <sc-if value="{{ showContact }}" hint-placeholder-val="{{ false }}">
   <section data-screen-label="Contact" style="max-width:1240px;margin:0 auto;padding:40px 20px 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px">
     <div style="display:flex;flex-direction:column;gap:22px">
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em">Contact Us</h1>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(36px,4vw,48px);line-height:1.125;font-weight:500;letter-spacing:-.01em">Contact Us</h1>
       <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Location</strong><span style="font-family:Lora,Georgia,serif;font-size:17px;line-height:1.5">Cmarketing Inc, 6345 Dixie Rd, Unit 202,<br>Mississauga, ON L5T 1M9</span></div>
       <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Email &amp; Phone</strong><span style="font-family:Lora,Georgia,serif;font-size:17px;line-height:1.6"><a href="mailto:info@sheandsuccess.ca">info@sheandsuccess.ca</a><br><a href="mailto:kripa@canadiansme.ca">kripa@canadiansme.ca</a> / <a href="mailto:raoof@canadiansme.ca">raoof@canadiansme.ca</a><br><a href="tel:+16473957552">+1 647 395 7552</a> / <a href="tel:+14377784446">+1 437 778 4446</a></span></div>
     </div>
@@ -605,7 +643,7 @@ a:hover{color:#B31E24}
       <div style="max-width:1240px;margin:0 auto;padding:112px 24px;display:flex;flex-wrap:wrap;gap:72px;align-items:center">
         <div style="flex:1 1 460px;display:flex;flex-direction:column;gap:28px;align-items:flex-start">
           <span style="font-size:16px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">She &amp; Success Podcast</span>
-          <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty;color:#FCF8EF;font-size:clamp(30px,2.8vw,34px);line-height:1.18">Real insight from women who know their business <em style="font-style:italic;font-weight:500;color:#E8C877">inside out</em></h1>
+          <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty;color:#FCF8EF;font-size:clamp(36px,4vw,48px);line-height:1.125">Real insight from women who know their business <em style="font-style:italic;font-weight:500;color:#E8C877">inside out</em></h1>
           <p style="margin:0;font-family:Lora,Georgia,serif;font-size:19px;line-height:1.6;color:#E3DACA;max-width:540px;text-wrap:pretty">Actionable strategies, hard-earned lessons and stories of resilience from Canadian women in business.</p>
           <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:8px">
             <a href="https://www.youtube.com/@Canadian-SME/videos" target="_blank" rel="noopener" style="height:50px;display:flex;align-items:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;padding:0 22px;border-radius:4px" style-hover="background:#ED3237;color:#FCF8EF">Watch on YouTube</a>
@@ -902,7 +940,7 @@ a:hover{color:#B31E24}
 <sc-if value="{{ showList }}" hint-placeholder-val="{{ false }}">
   <section style="max-width:1240px;margin:0 auto;padding:36px 20px 64px">
     <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:3px solid #3E3C3D;padding-bottom:12px;margin-bottom:28px">
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em">{{ listTitle }}</h1>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(36px,4vw,48px);line-height:1.125;font-weight:500;letter-spacing:-.01em">{{ listTitle }}</h1>
       <span style="color:#6E675C;font-size:16px">{{ listCount }}</span>
     </div>
     <sc-if value="{{ listEmpty }}" hint-placeholder-val="{{ false }}">
@@ -931,7 +969,7 @@ a:hover{color:#B31E24}
         <div style="display:{{ s.disp }};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:560px">
           <div style="display:flex;flex-direction:column;gap:20px;align-items:flex-start">
             <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E3DACA;display:flex;gap:10px;flex-wrap:wrap">{{ s.e1 }}<span style="color:#E8C877">|</span>{{ s.e2 }}<span style="color:#E8C877">|</span>{{ s.e3 }}</span>
-            <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(44px,5.2vw,72px);line-height:1.06;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">{{ s.t1 }} <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">{{ s.em }}</em> {{ s.t2 }}</h1>
+            <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.08;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">{{ s.t1 }} <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">{{ s.em }}</em> {{ s.t2 }}</h1>
             <p style="margin:0;font-family:Lora,Georgia,serif;font-size:19px;line-height:1.6;color:#E3DACA;max-width:560px">{{ s.x }}</p>
             <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
               <a href="{{ s.h1 }}" onClick="{{ s.o1 }}" style="background:#B31E24;color:#fff;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#ED3237;color:#fff">{{ s.c1 }}</a>

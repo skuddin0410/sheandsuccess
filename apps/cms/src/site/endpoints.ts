@@ -347,9 +347,11 @@ export const siteEndpoints: Endpoint[] = [
     const issue = latest
       ? { url: readerLink(latest.slug), month: readerMonth(latest), cover: str(latest.cover_url), title: str(latest.cover_story_title || latest.title) }
       : { url: readerLibrary(), month: '', cover: '', title: '' }
-    // The newest three issues, for the homepage's stack of covers.
-    const recent = await readerIssues(3).catch(() => [])
-    const issues = recent.filter((i) => i.cover_url).map((i) => ({ url: readerLink(i.slug), month: readerMonth(i), cover: str(i.cover_url), title: str(i.cover_story_title || i.title) }))
+    // Every She & Success issue on read.canadiansme.ca, newest first (homepage cover stack, /magazine/ page).
+    const recent = await readerIssues(100).catch(() => [])
+    const issues = recent
+      .filter((i) => i.cover_url)
+      .map((i) => ({ slug: i.slug, url: readerLink(i.slug), embed: readerEmbed(readerLink(i.slug)), month: readerMonth(i), cover: str(i.cover_url), title: str(i.cover_story_title || i.title), pages: Number(i.page_count) || 0 }))
     return json({ posts, issue, issues })
   }),
 
