@@ -14,6 +14,7 @@ type FormKind = 'contact' | 'advertise' | 'awards-contact' | 'awards-sponsorship
 const CONTACT_LABELS: [string, string][] = [
   ['name', 'Name'],
   ['email', 'Email'],
+  ['topic', 'About'],
   ['subject', 'Subject'],
   ['message', 'Message'],
   ['source', 'Sent from'],
@@ -45,7 +46,7 @@ const KINDS: Record<FormKind, { title: string; env: string; fallback: string; la
     env: 'FORMS_NOTIFY_CONTACT_TO',
     fallback: 'info@sheandsuccess.ca',
     labels: () => CONTACT_LABELS,
-    headline: (v) => oneLine(v.name || 'Someone'),
+    headline: (v) => oneLine(`${v.topic && v.topic !== 'General' ? v.topic + ' — ' : ''}${v.name || 'Someone'}`),
   },
   advertise: {
     title: 'Advertising request',

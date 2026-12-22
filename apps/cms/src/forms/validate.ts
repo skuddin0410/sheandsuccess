@@ -74,11 +74,12 @@ export function validate(type: FormType, body: Record<string, any>): Result {
     case 'contact': {
       const name = s(body.name, 120)
       const subject = s(body.subject, 200)
+      const topic = s(body.topic, 60)
       const message = s(body.message, 5000)
       if (name.length < 2) return { ok: false, error: 'Please enter your name.', fields: { name: 'required' } }
       if (!EMAIL.test(email)) return { ok: false, error: 'Please enter a valid email address.', fields: { email: 'invalid' } }
       if (message.length < 10) return { ok: false, error: 'Please add a little more detail to your message.', fields: { message: 'short' } }
-      return ok(email, name, subject ? { name, subject, message, source } : { name, message, source }, false, '', false, ['contact'])
+      return ok(email, name, { name, ...(topic ? { topic } : {}), ...(subject ? { subject } : {}), message, source }, false, '', false, ['contact', ...(topic ? [topic.toLowerCase().replace(/[^a-z]+/g, '-')] : [])])
     }
     case 'advertise': {
       // "Advertise With Us" page: media kit / partnership request.

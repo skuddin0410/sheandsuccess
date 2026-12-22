@@ -4,7 +4,7 @@ import { notFound, permanentRedirect, redirect } from 'next/navigation'
 import { MagazineApp } from '@/design/Magazine'
 import { PAGE_VIEW, PROVINCE_SLUGS } from '@/design/routes'
 import { getDirectory, getPage, getPost, resolve } from '@/lib/cms'
-import { articleBoot, pageBoot } from '@/lib/magazine'
+import { articleBoot, listBoot, pageBoot } from '@/lib/magazine'
 import { meta, SITE_URL } from '@/lib/seo'
 import { viewMeta } from '@/lib/viewMeta'
 
@@ -17,6 +17,7 @@ const clean = (s: string) => decodeURIComponent(s).toLowerCase()
 /** Pages of the design that are not in the CMS (title, description). */
 const VIEW_META: Record<string, [string, string]> = {
   latest: ['Latest', 'The newest stories, interviews and news for Canadian women entrepreneurs.'],
+  'meet-the-founders': ['Meet the Founders', 'Kripa Anand and SK Uddin: two journeys and one shared purpose behind She & Success Business Magazine.'],
   'advertise-with-us': ['Advertise With Us', 'Reach Canada’s women entrepreneurs through the She & Success magazine, website, podcast, awards and foundation.'],
 }
 
@@ -52,6 +53,7 @@ export default async function SlugPage({ params }: Props) {
   const slug = clean((await params).slug)
   const path = `/${slug}/`
   if (PROVINCE_SLUGS[slug]) return <MagazineApp boot={await pageBoot('province', path, { provKey: PROVINCE_SLUGS[slug] })} />
+  if (slug === 'latest') return <MagazineApp boot={await listBoot({ view: 'latest', title: 'Latest', path })} />
   if (PAGE_VIEW[slug]) return <MagazineApp boot={await pageBoot(PAGE_VIEW[slug], path, slug === 'media-partners' ? { anchor: 'media' } : {})} />
   // The old Subscription page: the sign-up form now sits at the bottom of the homepage.
   if (slug === 'subscription') redirect('/#newsletter')
