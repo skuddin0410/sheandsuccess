@@ -24,6 +24,8 @@ export const ALLOWED_IFRAME_HOSTS: string[] = [
   'www.buzzsprout.com',
   'anchor.fm',
   'podcasters.spotify.com',
+  'www.podbean.com',
+  'podbean.com',
   'canadiansme.ca',
   'www.canadiansme.ca',
   'read.canadiansme.ca',
