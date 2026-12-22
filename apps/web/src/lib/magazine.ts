@@ -52,8 +52,8 @@ function homePosts(all: IndexPost[]): BootPost[] {
   return all.filter((p) => keep.has(p.s)).map((p) => light(p))
 }
 
-type Base = Pick<Boot, 'today' | 'issue'>
-const base = (d: IndexData): Base => ({ today: today(), issue: d.issue })
+type Base = Pick<Boot, 'today' | 'issue' | 'issues'>
+const base = (d: IndexData): Base => ({ today: today(), issue: d.issue, issues: d.issues || [] })
 
 export async function homeBoot(query = ''): Promise<Boot> {
   const d = await getIndex()
@@ -99,6 +99,8 @@ export async function articleBoot(d: PostData): Promise<Boot> {
     author: p.author?.name || 'She & Success Editorial',
     authorBio: p.author?.bio || '',
     authorImg: p.author?.avatar?.src || '',
+    x: p.excerpt || '',
+    mins: p.readMinutes || 0,
   }
   return { ...base(idx), view: 'article', path: `/${p.slug}/`, posts: [], article, related: related.map((x) => light(x, false)) }
 }

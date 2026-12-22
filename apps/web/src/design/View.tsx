@@ -54,14 +54,14 @@ export function View({ v }: { v: any }) {
             {" "}
             <div className="ss-wide">
                 {" "}
-                <nav aria-label={"Primary"} data-navmenu={"1"} style={{"display":"flex","alignItems":"stretch","justifyContent":"flex-end","gap":"10px","flex":"1","minWidth":"0","marginRight":"4px"}}>
+                <nav aria-label={"Primary"} data-navmenu={"1"} style={{"display":"flex","alignItems":"stretch","justifyContent":"flex-end","gap":"2px","flex":"1","minWidth":"0","marginRight":"4px"}}>
                   {" "}
                   {L(v.navTop).map((n: any, i9: number) => (
                     <Fragment key={i9}>
                       {" "}
                       <div style={{"position":"relative","display":"flex"}}>
                         {" "}
-                        <button onClick={n?.onClick} aria-expanded={n?.expanded} aria-haspopup={n?.popup} style={S(`display:inline-flex;align-items:center;gap:6px;border:0;border-bottom:3px solid ${Q(n?.bd)};border-top:3px solid transparent;background:${Q(n?.bg)};color:${Q(n?.fg)};font:inherit;font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:0 14px;cursor:pointer;white-space:nowrap`)} className={cx("h0")}>
+                        <button onClick={n?.onClick} aria-expanded={n?.expanded} aria-haspopup={n?.popup} style={S(`display:inline-flex;align-items:center;gap:6px;border:0;border-bottom:3px solid ${Q(n?.bd)};border-top:3px solid transparent;background:${Q(n?.bg)};color:${Q(n?.fg)};font:inherit;font-size:16px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;padding:0 9px;cursor:pointer;white-space:nowrap`)} className={cx("h0")}>
                           {T(n?.label)}
                           {n?.hasMenu ? (
                             <>
@@ -80,9 +80,9 @@ export function View({ v }: { v: any }) {
                               {L(n?.items).map((m: any, i15: number) => (
                                 <Fragment key={i15}>
                                   {" "}
-                                  <button role={"menuitem"} onClick={m?.onClick} style={{"textAlign":"left","border":"0","background":"transparent","font":"inherit","fontSize":"15px","fontWeight":"500","color":"#17150F","padding":"10px 12px","borderRadius":"2px","cursor":"pointer","display":"flex","flexDirection":"column","gap":"2px"}} className={cx("h1")}>
+                                  <button role={"menuitem"} onClick={m?.onClick} style={{"textAlign":"left","border":"0","background":"transparent","font":"inherit","fontSize":"16px","fontWeight":"500","color":"#17150F","padding":"10px 12px","borderRadius":"2px","cursor":"pointer","display":"flex","flexDirection":"column","gap":"2px"}} className={cx("h1")}>
                                     {T(m?.label)}
-                                    <span style={{"fontSize":"14px","fontWeight":"400","color":"#6E675C"}}>
+                                    <span style={{"fontSize":"16px","fontWeight":"400","color":"#6E675C"}}>
                                       {T(m?.sub)}
                                     </span>
                                   </button>
@@ -111,7 +111,7 @@ export function View({ v }: { v: any }) {
                     </svg>
                   </button>
                   {" "}
-                  <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"40px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"14px","fontWeight":"500","padding":"0 16px","borderRadius":"4px","whiteSpace":"nowrap"}} className={cx("h3")}>
+                  <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"40px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 16px","borderRadius":"4px","whiteSpace":"nowrap"}} className={cx("h3")}>
                     {"Subscribe free"}
                   </a>
                   {" "}
@@ -130,7 +130,7 @@ export function View({ v }: { v: any }) {
                     </svg>
                   </button>
                   {" "}
-                  <button onClick={v.openDrawer} aria-label={"Open menu"} style={{"height":"44px","border":"1px solid #17150F","background":"transparent","color":"#17150F","font":"inherit","fontSize":"13px","fontWeight":"500","letterSpacing":".16em","textTransform":"uppercase","padding":"0 16px","borderRadius":"4px","cursor":"pointer"}}>
+                  <button onClick={v.openDrawer} aria-label={"Open menu"} style={{"height":"44px","border":"1px solid #17150F","background":"transparent","color":"#17150F","font":"inherit","fontSize":"16px","fontWeight":"500","letterSpacing":".16em","textTransform":"uppercase","padding":"0 16px","borderRadius":"4px","cursor":"pointer"}}>
                     {"Menu"}
                   </button>
                   {" "}
@@ -238,25 +238,45 @@ export function View({ v }: { v: any }) {
                     {" "}
                   </nav>
                   {" "}
-                  <span style={{"alignSelf":"flex-start","background":"#B31E24","color":"#FCF8EF","fontSize":"14px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","padding":"6px 10px"}}>
+                  <span style={{"alignSelf":"flex-start","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","padding":"6px 10px"}}>
                     {T(v.art?.c)}
                   </span>
                   {" "}
-                  <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(38px,4.2vw,60px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                  <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(36px,4vw,48px)","lineHeight":"1.125","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                     {T(v.art?.t)}
                   </h1>
                   {" "}
-                  <div style={{"display":"flex","alignItems":"center","gap":"14px","fontSize":"16px","color":"#3E3C3D","borderTop":"1px solid #E3DACA","borderBottom":"1px solid #E3DACA","padding":"14px 0","flexWrap":"wrap"}}>
+                  {v.art?.hasX ? (
+                    <>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontStyle":"italic","fontSize":"clamp(21px,2vw,26px)","lineHeight":"1.54","color":"#6E675C","maxWidth":"760px","textWrap":"pretty"}}>
+                        {T(v.art?.x)}
+                      </p>
+                    </>
+                  ) : null}
+                  {" "}
+                  <div style={{"display":"flex","alignItems":"center","gap":"14px","fontSize":"16px","color":"#6E675C","borderTop":"1px solid #E3DACA","borderBottom":"1px solid #E3DACA","padding":"16px 0","flexWrap":"wrap"}}>
                     {" "}
-                    <span>
+                    <span style={{"letterSpacing":".16em","textTransform":"uppercase","fontWeight":"500"}}>
                       {"By "}
-                      <strong style={{"fontWeight":"600"}}>
-                        {T(v.art?.author)}
-                      </strong>
+                      {T(v.art?.author)}
                     </span>
-                    <span style={{"color":"#6E675C"}}>
+                    <span aria-hidden={"true"} style={{"color":"#C1911A"}}>
+                      {"•"}
+                    </span>
+                    <span style={{"letterSpacing":".16em","textTransform":"uppercase","fontWeight":"500"}}>
                       {T(v.art?.d)}
                     </span>
+                    {v.art?.mins ? (
+                      <>
+                        <span aria-hidden={"true"} style={{"color":"#C1911A"}}>
+                          {"•"}
+                        </span>
+                        <span style={{"letterSpacing":".16em","textTransform":"uppercase","fontWeight":"500"}}>
+                          {T(v.art?.mins)}
+                          {" min read"}
+                        </span>
+                      </>
+                    ) : null}
                     {" "}
                     <div style={{"marginLeft":"auto","display":"flex","gap":"14px","fontWeight":"600","fontSize":"16px"}}>
                       {" "}
@@ -280,7 +300,7 @@ export function View({ v }: { v: any }) {
                     <img src={v.art?.big} alt={v.art?.t} style={{"maxWidth":"100%","height":"auto","display":"block"}} />
                   </div>
                   {" "}
-                  <div style={{"maxWidth":"720px","display":"flex","flexDirection":"column","gap":"18px","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#3E3C3D"}}>
+                  <div style={{"maxWidth":"720px","display":"flex","flexDirection":"column","gap":"18px","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D"}}>
                     {" "}
                     {v.art?.hasHtml ? (
                       <>
@@ -312,7 +332,7 @@ export function View({ v }: { v: any }) {
                             {" "}
                             {b?.h ? (
                               <>
-                                <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"18px 0 0","fontSize":"32px","lineHeight":"1.2","fontWeight":"600","color":"#3E3C3D","borderTop":"1px solid #E3DACA","paddingTop":"26px"}}>
+                                <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"18px 0 0","fontSize":"32px","lineHeight":"1.2","fontWeight":"500","color":"#3E3C3D","borderTop":"1px solid #E3DACA","paddingTop":"26px"}}>
                                   {T(b?.text)}
                                 </h2>
                               </>
@@ -384,7 +404,7 @@ export function View({ v }: { v: any }) {
                         {" "}
                         <div style={{"display":"flex","flexDirection":"column","gap":"6px"}}>
                           {" "}
-                          <span style={{"fontSize":"14px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
+                          <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                             {"About the author"}
                           </span>
                           {" "}
@@ -411,7 +431,7 @@ export function View({ v }: { v: any }) {
                 {" "}
                 <aside style={{"display":"flex","flexDirection":"column","gap":"22px","minWidth":"0"}}>
                   {" "}
-                  <h2 style={{"margin":"0","fontSize":"14px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#3E3C3D","borderBottom":"3px solid #3E3C3D","paddingBottom":"10px"}}>
+                  <h2 style={{"margin":"0","fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#3E3C3D","borderBottom":"3px solid #3E3C3D","paddingBottom":"10px"}}>
                     {"Related"}
                   </h2>
                   {" "}
@@ -426,7 +446,7 @@ export function View({ v }: { v: any }) {
                           {T(a?.t)}
                         </span>
                         {" "}
-                        <span style={{"fontSize":"15px","color":"#6E675C"}}>
+                        <span style={{"fontSize":"16px","color":"#6E675C"}}>
                           {T(a?.d)}
                         </span>
                         {" "}
@@ -517,14 +537,14 @@ export function View({ v }: { v: any }) {
                             {T(v.pv?.code)}
                           </span>
                           {" "}
-                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(40px,4.6vw,64px)"}}>
+                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.06","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(44px,5.2vw,72px)"}}>
                             {"Doing business in "}
                             <em style={{"fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
                               {T(v.pv?.name)}
                             </em>
                           </h1>
                           {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                             {T(v.pv?.lede)}
                           </p>
                           {" "}
@@ -559,7 +579,7 @@ export function View({ v }: { v: any }) {
                                 {T(x?.k)}
                               </span>
                               {" "}
-                              <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"28px","fontWeight":"600","lineHeight":"1.1","color":"#3E3C3D"}}>
+                              <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"28px","fontWeight":"500","lineHeight":"1.1","color":"#3E3C3D"}}>
                                 {T(x?.v)}
                               </strong>
                               {" "}
@@ -588,7 +608,7 @@ export function View({ v }: { v: any }) {
                         <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                           {"About the province"}
                         </span>
-                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(32px,3.2vw,44px)"}}>
+                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                           {T(v.pv?.name)}
                           {" at a glance"}
                         </h2>
@@ -650,7 +670,7 @@ export function View({ v }: { v: any }) {
                             {" "}
                             <div style={{"display":"flex","flexDirection":"column","gap":"6px"}}>
                               {" "}
-                              <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"clamp(32px,3vw,42px)","fontWeight":"600","lineHeight":"1","color":"#3E3C3D"}}>
+                              <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1","fontWeight":"500","color":"#3E3C3D"}}>
                                 {T(x?.v)}
                               </strong>
                               {" "}
@@ -682,13 +702,13 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"display":"flex","flexDirection":"column","gap":"20px","maxWidth":"760px"}}>
                       {" "}
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(32px,3.2vw,44px)"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {T(v.pv?.introTitle)}
                       </h2>
                       {" "}
                       {L(v.pv?.intro).map((p: any, i11: number) => (
                         <Fragment key={i11}>
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                             {T(p)}
                           </p>
                         </Fragment>
@@ -702,7 +722,7 @@ export function View({ v }: { v: any }) {
                         <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                           {"Step-by-step guide"}
                         </span>
-                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(32px,3.2vw,44px)"}}>
+                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                           {"How to start a business in "}
                           {T(v.pv?.name)}
                         </h2>
@@ -713,17 +733,17 @@ export function View({ v }: { v: any }) {
                           <Fragment key={i12}>
                             <li style={{"display":"grid","gridTemplateColumns":"64px minmax(0,1fr)","gap":"20px","padding":"28px 0","borderBottom":"1px solid #E3DACA"}}>
                               {" "}
-                              <span style={{"width":"48px","height":"48px","borderRadius":"50%","border":"1px solid #3E3C3D","display":"flex","alignItems":"center","justifyContent":"center","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"24px","fontWeight":"600"}}>
+                              <span style={{"width":"48px","height":"48px","borderRadius":"50%","border":"1px solid #3E3C3D","display":"flex","alignItems":"center","justifyContent":"center","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"24px","fontWeight":"500"}}>
                                 {T(s?.n)}
                               </span>
                               {" "}
                               <div style={{"display":"flex","flexDirection":"column","gap":"8px"}}>
                                 {" "}
-                                <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"26px"}}>
+                                <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"26px"}}>
                                   {T(s?.t)}
                                 </h3>
                                 {" "}
-                                <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                                <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                                   {T(s?.x)}
                                 </p>
                                 {" "}
@@ -774,7 +794,7 @@ export function View({ v }: { v: any }) {
                         <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                           {"Resources"}
                         </span>
-                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(32px,3.2vw,44px)"}}>
+                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                           {"Register, fund and grow in "}
                           {T(v.pv?.name)}
                         </h2>
@@ -782,7 +802,7 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","flexDirection":"column","gap":"16px"}}>
                         {" "}
-                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                           {"Register and stay compliant"}
                         </h3>
                         {" "}
@@ -815,7 +835,7 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","flexDirection":"column","gap":"16px"}}>
                         {" "}
-                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                           {"Support for women entrepreneurs"}
                         </h3>
                         {" "}
@@ -848,7 +868,7 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","flexDirection":"column","gap":"16px"}}>
                         {" "}
-                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                           {"Provincial funding and support"}
                         </h3>
                         {" "}
@@ -881,7 +901,7 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","flexDirection":"column","gap":"16px"}}>
                         {" "}
-                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                           {"Federal support"}
                         </h3>
                         {" "}
@@ -914,7 +934,7 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","flexDirection":"column","gap":"16px"}}>
                         {" "}
-                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                           {"Business networks and data"}
                         </h3>
                         {" "}
@@ -956,7 +976,7 @@ export function View({ v }: { v: any }) {
                             <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                               {"Funding finder"}
                             </span>
-                            <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(32px,3.2vw,44px)"}}>
+                            <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                               {T(v.provCount)}
                               {" programs for women entrepreneurs in Ontario"}
                             </h2>
@@ -989,7 +1009,7 @@ export function View({ v }: { v: any }) {
                                   {" "}
                                   <div style={{"flex":"1 1 360px","display":"flex","flexDirection":"column","gap":"6px"}}>
                                     {" "}
-                                    <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"24px"}}>
+                                    <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"24px"}}>
                                       {T(r?.name)}
                                     </h3>
                                     {" "}
@@ -1023,12 +1043,12 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"flex":"1 1 320px","background":"#F2EADA","borderTop":"3px solid #ED3237","borderRadius":"6px","padding":"32px","display":"flex","flexDirection":"column","gap":"12px","alignItems":"flex-start"}}>
                         {" "}
-                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                        <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                           {T(v.pv?.name)}
                           {" deadlines in your inbox"}
                         </h3>
                         {" "}
-                        <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                        <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                           {"The She & Success Briefing filters funding intakes and provincial dates for where you operate."}
                         </p>
                         {" "}
@@ -1062,7 +1082,7 @@ export function View({ v }: { v: any }) {
                         {"Meet the Founders"}
                       </span>
                       {" "}
-                      <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(44px,5vw,72px)","lineHeight":"1.04","fontWeight":"600","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"balance"}}>
+                      <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(44px,5.2vw,72px)","lineHeight":"1.06","fontWeight":"500","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty"}}>
                         {"Two journeys. One shared purpose."}
                       </h1>
                       {" "}
@@ -1079,7 +1099,7 @@ export function View({ v }: { v: any }) {
                         <img src={"/design/founders-kripa-sk.webp"} alt={"Kripa Anand and SK Uddin on stage at the Small Business Summit 2025"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center 30%","display":"block","position":"absolute","inset":"0"}} />
                         {" "}
                         <figcaption style={{"position":"absolute","left":"20px","top":"20px","background":"rgba(23,21,15,.88)","border":"1px solid #C1911A","borderRadius":"10px","padding":"14px 18px","display":"flex","flexDirection":"column","gap":"4px"}}>
-                          <strong style={{"fontSize":"15px","letterSpacing":".12em","textTransform":"uppercase","color":"#E8C877"}}>
+                          <strong style={{"fontSize":"16px","letterSpacing":".12em","textTransform":"uppercase","color":"#E8C877"}}>
                             {"Kripa Anand + SK Uddin"}
                           </strong>
                           <span style={{"fontSize":"16px","color":"#FCF8EF"}}>
@@ -1095,11 +1115,11 @@ export function View({ v }: { v: any }) {
                           {"“"}
                         </span>
                         {" "}
-                        <span style={{"fontSize":"15px","fontWeight":"600","letterSpacing":".16em","textTransform":"uppercase","color":"#E8C877"}}>
+                        <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".16em","textTransform":"uppercase","color":"#E8C877"}}>
                           {"Our shared vision"}
                         </span>
                         {" "}
-                        <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(26px,2.4vw,32px)","lineHeight":"1.25","fontWeight":"600","color":"#FCF8EF"}}>
+                        <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(26px,2.4vw,32px)","lineHeight":"1.25","fontWeight":"500","color":"#FCF8EF"}}>
                           {"A woman’s work should not only be celebrated. It should be carried into rooms where decisions, introductions and opportunities are made."}
                         </p>
                         {" "}
@@ -1129,11 +1149,11 @@ export function View({ v }: { v: any }) {
                       {"Our shared vision"}
                     </span>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"She & Success grew from a belief we both carried long before the platform had a name: a woman should not have to become louder, better connected or more fortunate simply to have the value of her work recognised. Kripa saw the stories — the women building companies, leading teams, reshaping industries and quietly carrying communities forward, often without the visibility their work had earned. SK saw what those stories needed around them: a credible national platform, long-term media infrastructure and relationships capable of carrying recognition into opportunity."}
                     </p>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Together, we are building the bridge between being remarkable and being recognised. We want every woman who enters this ecosystem to leave with more than attention: greater confidence, stronger connections and a clearer path forward. The legacy we hope to build is a platform women can grow with, contribute to and eventually hold open for the women coming next."}
                     </p>
                     {" "}
@@ -1150,7 +1170,7 @@ export function View({ v }: { v: any }) {
                         {" "}
                         <img src={f?.img} alt={f?.name} loading={"lazy"} style={{"width":"112px","height":"112px","borderRadius":"50%","objectFit":"cover","objectPosition":"center top"}} />
                         {" "}
-                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"36px","lineHeight":"1.1","fontWeight":"600","letterSpacing":".02em","textTransform":"uppercase","color":"#4A1A23"}}>
+                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"36px","lineHeight":"1.1","fontWeight":"500","letterSpacing":"-.01em","color":"#4A1A23"}}>
                           {T(f?.name)}
                         </h2>
                         {" "}
@@ -1164,7 +1184,7 @@ export function View({ v }: { v: any }) {
                           ))}
                         </div>
                         {" "}
-                        <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                        <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                           {T(f?.bio)}
                         </p>
                         {" "}
@@ -1186,7 +1206,7 @@ export function View({ v }: { v: any }) {
                   <div style={{"display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(240px,1fr))","borderRadius":"6px","overflow":"hidden"}}>
                     {" "}
                     <div style={{"background":"#17150F","color":"#FCF8EF","padding":"40px 24px","textAlign":"center","display":"flex","flexDirection":"column","gap":"8px"}}>
-                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"44px","fontWeight":"600","letterSpacing":".04em"}}>
+                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"44px","fontWeight":"500","letterSpacing":".04em"}}>
                         {"VISIBILITY"}
                       </strong>
                       <span style={{"fontSize":"16px","color":"#E3DACA"}}>
@@ -1195,7 +1215,7 @@ export function View({ v }: { v: any }) {
                     </div>
                     {" "}
                     <div style={{"background":"#4A1A23","color":"#FCF8EF","padding":"40px 24px","textAlign":"center","display":"flex","flexDirection":"column","gap":"8px"}}>
-                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"44px","fontWeight":"600","letterSpacing":".04em"}}>
+                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"44px","fontWeight":"500","letterSpacing":".04em"}}>
                         {"ACCESS"}
                       </strong>
                       <span style={{"fontSize":"16px","color":"#E3DACA"}}>
@@ -1204,7 +1224,7 @@ export function View({ v }: { v: any }) {
                     </div>
                     {" "}
                     <div style={{"background":"#17150F","color":"#FCF8EF","padding":"40px 24px","textAlign":"center","display":"flex","flexDirection":"column","gap":"8px"}}>
-                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"44px","fontWeight":"600","letterSpacing":".04em"}}>
+                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"44px","fontWeight":"500","letterSpacing":".04em"}}>
                         {"LEGACY"}
                       </strong>
                       <span style={{"fontSize":"16px","color":"#E3DACA"}}>
@@ -1222,7 +1242,7 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Behind She & Success"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Real rooms, real relationships"}
                     </h2>
                   </div>
@@ -1232,10 +1252,10 @@ export function View({ v }: { v: any }) {
                     <img src={"/design/rechie-valdez-kripa-anand.webp"} alt={"Hon. Rechie Valdez and Kripa Anand with the inaugural She & Success issue"} loading={"lazy"} style={{"flex":"1.6 1 480px","width":"100%","maxHeight":"520px","objectFit":"cover","display":"block"}} />
                     {" "}
                     <figcaption style={{"flex":"1 1 300px","padding":"32px","display":"flex","flexDirection":"column","gap":"10px","justifyContent":"center"}}>
-                      <span style={{"fontSize":"15px","fontWeight":"600","letterSpacing":".16em","textTransform":"uppercase","color":"#E8C877"}}>
+                      <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".16em","textTransform":"uppercase","color":"#E8C877"}}>
                         {"Editorial moment"}
                       </span>
-                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"28px","fontWeight":"600","lineHeight":"1.2","color":"#FCF8EF"}}>
+                      <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"28px","fontWeight":"500","lineHeight":"1.2","color":"#FCF8EF"}}>
                         {"Hon. Rechie Valdez and Kripa Anand with the inaugural She & Success issue."}
                       </strong>
                       <span style={{"fontSize":"16px","lineHeight":"1.6","color":"#E3DACA"}}>
@@ -1251,7 +1271,7 @@ export function View({ v }: { v: any }) {
                   {" "}
                   <div style={{"background":"#F2EADA","borderTop":"3px solid #ED3237","padding":"48px","display":"flex","flexWrap":"wrap","gap":"24px","alignItems":"center","justifyContent":"space-between"}}>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.6vw,40px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Have a story we should tell?"}
                     </h2>
                     {" "}
@@ -1284,7 +1304,7 @@ export function View({ v }: { v: any }) {
                       {"About us"}
                     </span>
                     {" "}
-                    <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(48px,6vw,84px)","maxWidth":"980px"}}>
+                    <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.06","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(44px,5.2vw,72px)","maxWidth":"980px"}}>
                       {"Built for the women building "}
                       <em style={{"fontStyle":"italic","fontWeight":"500","color":"#B31E24"}}>
                         {"Canada’s"}
@@ -1292,7 +1312,7 @@ export function View({ v }: { v: any }) {
                       {" economy."}
                     </h1>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"21px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty","maxWidth":"760px"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"21px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty","maxWidth":"760px"}}>
                       {"She & Success is a digital-first business magazine for Canadian women entrepreneurs and leaders — the resource women turn to at every stage, from first idea to national scale."}
                     </p>
                     {" "}
@@ -1314,11 +1334,11 @@ export function View({ v }: { v: any }) {
                         {"Meet the Founders"}
                       </span>
                       {" "}
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","color":"#FCF8EF","textWrap":"balance"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","color":"#FCF8EF","textWrap":"pretty"}}>
                         {"Two journeys. One shared purpose."}
                       </h2>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                         {"Kripa brings the editorial instinct and human voice. SK brings the platform, reach and long-term infrastructure. Together, visibility becomes access, and access becomes lasting impact."}
                       </p>
                       {" "}
@@ -1340,7 +1360,7 @@ export function View({ v }: { v: any }) {
                       {"Who we are"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"What is She & Success Business Magazine?"}
                     </h2>
                     {" "}
@@ -1348,11 +1368,11 @@ export function View({ v }: { v: any }) {
                   {" "}
                   <div style={{"flex":"1 1 480px","display":"flex","flexDirection":"column","gap":"24px","maxWidth":"720px"}}>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"She & Success is a vibrant, empowering, digital-only business magazine dedicated to Canadian women entrepreneurs. Building on the established credibility of CanadianSME Small Business Magazine, She & Success serves as the ultimate resource for women at every stage of their entrepreneurial journey — from sparking an idea to scaling a thriving business."}
                     </p>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"But She & Success is more than a publication. It’s a platform designed to be your trusted guide and community hub. Whether you’re a startup founder or a seasoned business owner, we provide tools, insights and inspiration to help women navigate the challenges they face and seize the opportunities in the Canadian business landscape."}
                     </p>
                     {" "}
@@ -1417,15 +1437,15 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"flex":"1 1 480px","display":"flex","flexDirection":"column","gap":"22px","maxWidth":"700px"}}>
                       {" "}
-                      <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.25","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(28px,2.8vw,38px)"}}>
+                      <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {"“Women-led businesses are among the fastest-growing in Canada, yet the journey often comes with unique challenges.”"}
                       </p>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                         {"Welcome to She & Success Business Magazine, a platform created to champion and empower Canadian women entrepreneurs. Our commitment is to support you by creating a space that encourages inspiration, meaningful connection and sustained growth."}
                       </p>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                         {"She & Success is more than a magazine. Through our magazine, national podcast, awards, daily spotlights and foundation initiatives, we aim to bring women together, encourage collaboration and support one another in meaningful ways."}
                       </p>
                       {" "}
@@ -1443,7 +1463,7 @@ export function View({ v }: { v: any }) {
                       {"Our readers"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Who She & Success is for"}
                     </h2>
                     {" "}
@@ -1458,11 +1478,11 @@ export function View({ v }: { v: any }) {
                             {T(a?.n)}
                           </span>
                           {" "}
-                          <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","flex":"1 1 280px","fontSize":"28px"}}>
+                          <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","flex":"1 1 280px","fontSize":"28px"}}>
                             {T(a?.t)}
                           </h3>
                           {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty","flex":"2 1 420px"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty","flex":"2 1 420px"}}>
                             {T(a?.x)}
                           </p>
                           {" "}
@@ -1481,7 +1501,7 @@ export function View({ v }: { v: any }) {
                       {"What we stand for"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Our values"}
                     </h2>
                     {" "}
@@ -1498,11 +1518,11 @@ export function View({ v }: { v: any }) {
                             {T(v?.n)}
                           </span>
                           {" "}
-                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
+                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
                             {T(v?.t)}
                           </h3>
                           {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                             {T(v?.x)}
                           </p>
                           {" "}
@@ -1523,7 +1543,7 @@ export function View({ v }: { v: any }) {
                       {"Our team"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Powered by our people"}
                     </h2>
                     {" "}
@@ -1541,7 +1561,7 @@ export function View({ v }: { v: any }) {
                           </div>
                           {" "}
                           <div style={{"display":"flex","flexDirection":"column","gap":"4px"}}>
-                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
+                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px"}}>
                               {T(m?.name)}
                             </h3>
                             <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#6E675C"}}>
@@ -1566,7 +1586,7 @@ export function View({ v }: { v: any }) {
                       {"One voice, three ways to serve"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"The She & Success family"}
                     </h2>
                     {" "}
@@ -1578,10 +1598,10 @@ export function View({ v }: { v: any }) {
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                         {"The voice"}
                       </span>
-                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
+                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
                         {"Business Magazine"}
                       </h3>
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                         {"Reports, interviews, industry coverage and the monthly issue."}
                       </p>
                     </div>
@@ -1590,10 +1610,10 @@ export function View({ v }: { v: any }) {
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#E8C877"}}>
                         {"The recognition"}
                       </span>
-                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"30px"}}>
+                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"30px"}}>
                         {"Business Awards"}
                       </h3>
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                         {"Canada’s national awards program for women entrepreneurs, founders, executives, creators and community leaders."}
                       </p>
                       <span style={{"marginTop":"auto","paddingTop":"8px","fontSize":"16px","color":"#E8C877"}}>
@@ -1605,10 +1625,10 @@ export function View({ v }: { v: any }) {
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                         {"The investment"}
                       </span>
-                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
+                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
                         {"Foundation"}
                       </h3>
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                         {"Grants, mentorship and community programs."}
                       </p>
                       <span style={{"marginTop":"auto","paddingTop":"8px","fontSize":"16px","color":"#B31E24"}}>
@@ -1625,10 +1645,10 @@ export function View({ v }: { v: any }) {
                   <div style={{"background":"#F2EADA","borderTop":"3px solid #ED3237","padding":"56px","display":"flex","flexWrap":"wrap","gap":"32px","alignItems":"center","justifyContent":"space-between"}}>
                     {" "}
                     <div style={{"display":"flex","flexDirection":"column","gap":"10px","maxWidth":"640px"}}>
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,3.2vw,42px)"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {"Have a story we should tell?"}
                       </h2>
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                         {"Pitch an interview, a feature or your expertise to the editorial team."}
                       </p>
                     </div>
@@ -1659,7 +1679,7 @@ export function View({ v }: { v: any }) {
                 {" "}
                 <div style={{"display":"flex","flexDirection":"column","gap":"22px"}}>
                   {" "}
-                  <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(39px,4vw,59px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em"}}>
+                  <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(36px,4vw,48px)","lineHeight":"1.125","fontWeight":"500","letterSpacing":"-.01em"}}>
                     {"Contact Us"}
                   </h1>
                   {" "}
@@ -1797,14 +1817,14 @@ export function View({ v }: { v: any }) {
                         {"She & Success Podcast"}
                       </span>
                       {" "}
-                      <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(40px,4.4vw,60px)"}}>
+                      <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.125","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(36px,4vw,48px)"}}>
                         {"Real insight from women who know their business "}
                         <em style={{"fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
                           {"inside out"}
                         </em>
                       </h1>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.7","color":"#E3DACA","maxWidth":"540px","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"540px","textWrap":"pretty"}}>
                         {"Actionable strategies, hard-earned lessons and stories of resilience from Canadian women in business."}
                       </p>
                       {" "}
@@ -1836,7 +1856,7 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Podcast series"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(36px,3.8vw,52px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Latest episodes"}
                     </h2>
                   </div>
@@ -1856,7 +1876,7 @@ export function View({ v }: { v: any }) {
                             {T(a?.d)}
                           </span>
                           {" "}
-                          <span style={{"display":"-webkit-box","WebkitLineClamp":"3","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"26px","lineHeight":"1.25","fontWeight":"600","textWrap":"pretty"}}>
+                          <span style={{"display":"-webkit-box","WebkitLineClamp":"3","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"26px","lineHeight":"1.25","fontWeight":"500","textWrap":"pretty"}}>
                             {T(a?.t)}
                           </span>
                           {" "}
@@ -1888,7 +1908,7 @@ export function View({ v }: { v: any }) {
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                         {"Video series"}
                       </span>
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {"Watch the conversations"}
                       </h2>
                     </div>
@@ -1947,7 +1967,7 @@ export function View({ v }: { v: any }) {
                         {"Be a guest"}
                       </span>
                       {" "}
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(32px,3.4vw,44px)"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {"How to get featured"}
                       </h2>
                       {" "}
@@ -2022,7 +2042,7 @@ export function View({ v }: { v: any }) {
                         {"Partnership opportunities · 2026"}
                       </span>
                       {" "}
-                      <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(46px,5.6vw,76px)"}}>
+                      <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.06","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(44px,5.2vw,72px)"}}>
                         {"Partner with the women building "}
                         <em style={{"fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
                           {"Canada’s"}
@@ -2030,7 +2050,7 @@ export function View({ v }: { v: any }) {
                         {" economy."}
                       </h1>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"20px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty","maxWidth":"600px"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"20px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty","maxWidth":"600px"}}>
                         {"Reach founders, executives and decision-makers across ten provinces and three territories — through the magazine, podcast, foundation and national awards."}
                       </p>
                       {" "}
@@ -2071,7 +2091,7 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <div style={{"display":"flex","flexDirection":"column","gap":"6px","borderTop":"1px solid #E3DACA","paddingTop":"18px"}}>
                             {" "}
-                            <span style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"clamp(40px,4vw,54px)","fontWeight":"600","lineHeight":"1","color":"#3E3C3D"}}>
+                            <span style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"clamp(44px,5.2vw,72px)","lineHeight":"1","fontWeight":"500","color":"#3E3C3D"}}>
                               {T(m?.v)}
                             </span>
                             {" "}
@@ -2113,11 +2133,11 @@ export function View({ v }: { v: any }) {
                   {" "}
                   <div style={{"flex":"1 1 520px","display":"flex","flexDirection":"column","gap":"22px","maxWidth":"720px"}}>
                     {" "}
-                    <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.22","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,3vw,40px)"}}>
+                    <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"“We built this for the women no one was writing about.”"}
                     </p>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Partnering with us is not a logo placement. It is standing beside these founders in the year they scale — across a magazine, a podcast, a foundation and a national awards program, four ways into the same community of women who run companies, hire people and move capital."}
                     </p>
                     {" "}
@@ -2131,7 +2151,7 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"The platform"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"One platform, four ways to reach Canada’s women in business"}
                     </h2>
                   </div>
@@ -2143,11 +2163,11 @@ export function View({ v }: { v: any }) {
                         {" "}
                         <div style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderTop":"3px solid #ED3237","borderRadius":"6px","padding":"32px","display":"flex","flexDirection":"column","gap":"12px"}}>
                           {" "}
-                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
+                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
                             {T(c?.t)}
                           </h3>
                           {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                             {T(c?.x)}
                           </p>
                           {" "}
@@ -2166,10 +2186,10 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Rate card · 2026"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Opportunities and pricing"}
                     </h2>
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Prices are in Canadian dollars and do not include tax. Banner prices cover a two-week run."}
                     </p>
                   </div>
@@ -2230,7 +2250,7 @@ export function View({ v }: { v: any }) {
                         {T(v.rateNoteTitle)}
                       </span>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                         {T(v.rateNote)}
                       </p>
                       {" "}
@@ -2250,10 +2270,10 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Editorial calendar 2026"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Align your campaign to the month that matches your offer"}
                     </h2>
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Then carry it through to the She & Success Awards at year end."}
                     </p>
                   </div>
@@ -2269,7 +2289,7 @@ export function View({ v }: { v: any }) {
                             {T(m?.m)}
                           </span>
                           {" "}
-                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"25px"}}>
+                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"25px"}}>
                             {T(m?.t)}
                           </h3>
                           {" "}
@@ -2296,11 +2316,11 @@ export function View({ v }: { v: any }) {
                         {"Year-long sponsorship"}
                       </span>
                       {" "}
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,46px)"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {"Own a special series"}
                       </h2>
                       {" "}
-                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                      <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                         {"A category partner owns the section, the interviews inside it and the social cut-downs that follow. All series publish every month."}
                       </p>
                       {" "}
@@ -2311,7 +2331,7 @@ export function View({ v }: { v: any }) {
                         <Fragment key={i11}>
                           <li style={{"display":"flex","flexWrap":"wrap","gap":"6px 32px","padding":"22px 0","borderBottom":"1px solid #3E3C3D","alignItems":"baseline"}}>
                             {" "}
-                            <span style={{"flex":"0 0 220px","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"28px","fontWeight":"600","color":"#FCF8EF"}}>
+                            <span style={{"flex":"0 0 220px","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"28px","fontWeight":"500","color":"#FCF8EF"}}>
                               {T(s?.t)}
                             </span>
                             {" "}
@@ -2334,7 +2354,7 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Specifications"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Artwork specifications"}
                     </h2>
                   </div>
@@ -2346,7 +2366,7 @@ export function View({ v }: { v: any }) {
                         {" "}
                         <div style={{"display":"flex","flexDirection":"column","gap":"6px"}}>
                           {" "}
-                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px","marginBottom":"4px"}}>
+                          <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"28px","marginBottom":"4px"}}>
                             {T(g?.t)}
                           </h3>
                           {" "}
@@ -2392,7 +2412,7 @@ export function View({ v }: { v: any }) {
                         <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                           {"Let’s work together"}
                         </span>
-                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                        <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                           {"Let’s empower, celebrate and advance women together."}
                         </h2>
                       </div>
@@ -2402,7 +2422,7 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <div style={{"borderTop":"1px solid #E3DACA","paddingTop":"18px","display":"flex","flexDirection":"column","gap":"6px"}}>
                             {" "}
-                            <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"26px","fontWeight":"600"}}>
+                            <strong style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"26px","fontWeight":"500"}}>
                               {T(p?.name)}
                             </strong>
                             {" "}
@@ -2431,10 +2451,10 @@ export function View({ v }: { v: any }) {
                         <>
                           {" "}
                           <div role={"status"} style={{"display":"flex","flexDirection":"column","gap":"10px"}}>
-                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"32px"}}>
+                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"32px"}}>
                               {"Thank you — we’ll be in touch."}
                             </h3>
-                            <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty"}}>
+                            <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                               {"Our partnerships team will reply within two business days with the full 2026 media kit and a tailored proposal."}
                             </p>
                           </div>
@@ -2447,7 +2467,7 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <form onSubmit={v.onAdSubmit} noValidate={true} style={{"display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(220px,1fr))","gap":"20px"}}>
                             {" "}
-                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"32px","gridColumn":"1/-1"}}>
+                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"32px","gridColumn":"1/-1"}}>
                               {"Request the media kit"}
                             </h3>
                             {" "}
@@ -2519,11 +2539,11 @@ export function View({ v }: { v: any }) {
                       {"Partners"}
                     </span>
                     {" "}
-                    <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(44px,5vw,68px)","maxWidth":"880px"}}>
+                    <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.06","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(44px,5.2vw,72px)","maxWidth":"880px"}}>
                       {"Organizations building the ecosystem with us"}
                     </h1>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"20px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty","maxWidth":"720px"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"20px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty","maxWidth":"720px"}}>
                       {"She & Success works with networks, associations and media partners that share our commitment to Canadian women in business."}
                     </p>
                     {" "}
@@ -2553,7 +2573,7 @@ export function View({ v }: { v: any }) {
                       {"Strategic partners"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Networks that open doors"}
                     </h2>
                     {" "}
@@ -2574,11 +2594,11 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <div style={{"flex":"1 1 380px","minWidth":"0","display":"flex","flexDirection":"column","gap":"10px"}}>
                             {" "}
-                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
+                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
                               {T(p?.name)}
                             </h3>
                             {" "}
-                            <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty","maxWidth":"720px"}}>
+                            <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty","maxWidth":"720px"}}>
                               {T(p?.desc)}
                             </p>
                             {" "}
@@ -2605,7 +2625,7 @@ export function View({ v }: { v: any }) {
                       {"Media partners"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(34px,3.6vw,48px)"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                       {"Voices that amplify the story"}
                     </h2>
                     {" "}
@@ -2626,11 +2646,11 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <div style={{"flex":"1 1 380px","minWidth":"0","display":"flex","flexDirection":"column","gap":"10px"}}>
                             {" "}
-                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
+                            <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.08","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty","fontSize":"30px"}}>
                               {T(p?.name)}
                             </h3>
                             {" "}
-                            <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.7","color":"#3E3C3D","textWrap":"pretty","maxWidth":"720px"}}>
+                            <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty","maxWidth":"720px"}}>
                               {T(p?.desc)}
                             </p>
                             {" "}
@@ -2657,7 +2677,7 @@ export function View({ v }: { v: any }) {
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#E8C877"}}>
                         {"Partner with us"}
                       </span>
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"600","lineHeight":"1.08","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(32px,3.4vw,44px)"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontWeight":"500","lineHeight":"1.18","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty","fontSize":"clamp(30px,2.8vw,34px)"}}>
                         {"Reach Canada’s women founders and leaders"}
                       </h2>
                     </div>
@@ -2708,7 +2728,7 @@ export function View({ v }: { v: any }) {
                 {" "}
                 <div style={{"display":"flex","alignItems":"baseline","justifyContent":"space-between","gap":"16px","flexWrap":"wrap","borderBottom":"3px solid #3E3C3D","paddingBottom":"12px","marginBottom":"28px"}}>
                   {" "}
-                  <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"41px","fontWeight":"600","letterSpacing":"-.01em"}}>
+                  <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(36px,4vw,48px)","lineHeight":"1.125","fontWeight":"500","letterSpacing":"-.01em"}}>
                     {T(v.listTitle)}
                   </h1>
                   {" "}
@@ -2743,7 +2763,7 @@ export function View({ v }: { v: any }) {
                           {T(a?.c)}
                         </span>
                         {" "}
-                        <h2 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"22px","lineHeight":"1.28","fontWeight":"600","textWrap":"pretty"}}>
+                        <h2 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"22px","lineHeight":"1.28","fontWeight":"500","textWrap":"pretty"}}>
                           <a href={a?.href}>
                             {T(a?.t)}
                           </a>
@@ -2801,7 +2821,7 @@ export function View({ v }: { v: any }) {
                             {T(s?.e3)}
                           </span>
                           {" "}
-                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(36px,3.8vw,56px)","lineHeight":"1.06","fontWeight":"600","letterSpacing":"-.01em","textWrap":"balance"}}>
+                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(44px,5.2vw,72px)","lineHeight":"1.06","fontWeight":"500","letterSpacing":"-.01em","textWrap":"pretty"}}>
                             {T(s?.t1)}
                             {" "}
                             <em style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
@@ -2811,7 +2831,7 @@ export function View({ v }: { v: any }) {
                             {T(s?.t2)}
                           </h1>
                           {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.55","color":"#E3DACA","maxWidth":"560px"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"560px"}}>
                             {T(s?.x)}
                           </p>
                           {" "}
@@ -2828,6 +2848,12 @@ export function View({ v }: { v: any }) {
                           </div>
                           {" "}
                         </div>
+                        {" "}
+                        {s?.isStack ? (
+                          <>
+                            {T(s?.stack)}
+                          </>
+                        ) : null}
                         {" "}
                         {s?.isCover ? (
                           <>
@@ -2899,7 +2925,7 @@ export function View({ v }: { v: any }) {
                       {T(v.editorMonth)}
                     </span>
                     {" "}
-                    <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(26px,2.4vw,34px)","lineHeight":"1.25","fontWeight":"500","fontStyle":"italic","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","fontStyle":"italic","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"“Every month we meet Canadian women building remarkable businesses without the visibility their work has earned. This issue is for them, and for every reader deciding what to build next.”"}
                     </p>
                     {" "}
@@ -2928,7 +2954,7 @@ export function View({ v }: { v: any }) {
                   <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                     {"Exclusive"}
                   </span>
-                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                     {"This week in She & Success"}
                   </h2>
                   <p style={{"margin":"0","fontSize":"17px","lineHeight":"1.55","color":"#3E3C3D","textWrap":"pretty"}}>
@@ -2948,11 +2974,11 @@ export function View({ v }: { v: any }) {
                       {T(v.topLead?.c)}
                     </span>
                     {" "}
-                    <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(29px,2.6vw,39px)","lineHeight":"1.15","fontWeight":"600","letterSpacing":"-.01em","textWrap":"balance"}}>
+                    <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","textWrap":"pretty"}}>
                       {T(v.topLead?.t)}
                     </h3>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.55","color":"#3E3C3D"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#3E3C3D"}}>
                       {T(v.topLead?.x)}
                     </p>
                     {" "}
@@ -2985,7 +3011,7 @@ export function View({ v }: { v: any }) {
                               {T(a?.c)}
                             </span>
                             {" "}
-                            <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"21px","lineHeight":"1.3","fontWeight":"600","textWrap":"pretty"}}>
+                            <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"21px","lineHeight":"1.3","fontWeight":"500","textWrap":"pretty"}}>
                               <a href={a?.href}>
                                 {T(a?.t)}
                               </a>
@@ -3014,7 +3040,7 @@ export function View({ v }: { v: any }) {
                   <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                     {"Useful now"}
                   </span>
-                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                     {"Calculators built for Canadian rules"}
                   </h2>
                   <p style={{"margin":"0","fontSize":"17px","lineHeight":"1.55","color":"#3E3C3D","textWrap":"pretty"}}>
@@ -3136,7 +3162,7 @@ export function View({ v }: { v: any }) {
                           {T(v.resLabel)}
                         </span>
                         {" "}
-                        <span style={{"fontSize":"clamp(32px,4vw,44px)","fontWeight":"600","lineHeight":"1","color":"#B31E24"}}>
+                        <span style={{"fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1","fontWeight":"600","color":"#B31E24"}}>
                           {T(v.resMain)}
                         </span>
                         {" "}
@@ -3169,7 +3195,7 @@ export function View({ v }: { v: any }) {
                 {" "}
                 <div role={"note"} aria-label={"Disclaimer"} style={{"marginTop":"20px","display":"grid","gridTemplateColumns":"auto minmax(0,1fr)","gap":"16px","alignItems":"start","background":"#F2EADA","border":"1px solid #E3DACA","borderLeft":"4px solid #B31E24","borderRadius":"6px","padding":"22px 24px"}}>
                   {" "}
-                  <span aria-hidden={"true"} style={{"width":"28px","height":"28px","borderRadius":"50%","background":"#B31E24","color":"#FCF8EF","display":"flex","alignItems":"center","justifyContent":"center","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"20px","fontWeight":"600","fontStyle":"italic"}}>
+                  <span aria-hidden={"true"} style={{"width":"28px","height":"28px","borderRadius":"50%","background":"#B31E24","color":"#FCF8EF","display":"flex","alignItems":"center","justifyContent":"center","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"20px","fontWeight":"500","fontStyle":"italic"}}>
                     {"i"}
                   </span>
                   {" "}
@@ -3179,7 +3205,7 @@ export function View({ v }: { v: any }) {
                       {"Disclaimer"}
                     </strong>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"16px","lineHeight":"1.65","color":"#3E3C3D","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"16px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"These calculators are for general information and planning only. Results are estimates based on the figures you enter and on rates current as of December 2026; they do not account for every exemption, rebate, fee or individual circumstance. They are not tax, legal, accounting or financial advice. Confirm rates with the Canada Revenue Agency or your provincial tax authority, and speak with a qualified professional before making decisions. She & Success Business Magazine accepts no liability for decisions made using these tools."}
                     </p>
                     {" "}
@@ -3197,7 +3223,7 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#E8C877"}}>
                       {"Where you operate"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"balance"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#FCF8EF","textWrap":"pretty"}}>
                       {"Business in your province"}
                     </h2>
                     <p style={{"margin":"0","fontSize":"17px","lineHeight":"1.55","color":"#E3DACA","textWrap":"pretty"}}>
@@ -3214,7 +3240,7 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <div style={{"display":"flex","justifyContent":"space-between","alignItems":"baseline","gap":"10px"}}>
                             {" "}
-                            <span style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"26px","fontWeight":"600","lineHeight":"1.1"}}>
+                            <span style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"26px","fontWeight":"500","lineHeight":"1.1"}}>
                               {T(p?.name)}
                             </span>
                             {" "}
@@ -3251,7 +3277,7 @@ export function View({ v }: { v: any }) {
                     <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Interviews"}
                     </span>
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"In conversation"}
                     </h2>
                   </div>
@@ -3267,7 +3293,7 @@ export function View({ v }: { v: any }) {
                             <img src={a?.img} alt={a?.alt} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
                           </a>
                           {" "}
-                          <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"21px","lineHeight":"1.3","fontWeight":"600","textWrap":"pretty"}}>
+                          <h3 style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"21px","lineHeight":"1.3","fontWeight":"500","textWrap":"pretty"}}>
                             <a href={a?.href}>
                               {T(a?.t)}
                             </a>
@@ -3312,7 +3338,7 @@ export function View({ v }: { v: any }) {
                       {"Digital edition"}
                     </span>
                     {" "}
-                    <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"27px","fontWeight":"600","lineHeight":"1.2"}}>
+                    <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"27px","fontWeight":"500","lineHeight":"1.2"}}>
                       {T(v.issueMonth)}
                       {" issue"}
                     </h3>
@@ -3363,14 +3389,14 @@ export function View({ v }: { v: any }) {
                       {"She & Success Podcast"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em"}}>
                       {"Insights you can take "}
                       <em style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
                         {"anywhere"}
                       </em>
                     </h2>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.55","color":"#E3DACA","maxWidth":"620px"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"620px"}}>
                       {"Candid conversations with Canadian women founders, executives and experts — the strategies, setbacks and lessons behind their success."}
                     </p>
                     {" "}
@@ -3396,7 +3422,7 @@ export function View({ v }: { v: any }) {
                             {T(a?.d)}
                           </span>
                           {" "}
-                          <span style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"24px","lineHeight":"1.2","fontWeight":"600"}}>
+                          <span style={{"display":"-webkit-box","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"24px","lineHeight":"1.2","fontWeight":"500"}}>
                             {T(a?.t)}
                           </span>
                           {" "}
@@ -3431,7 +3457,7 @@ export function View({ v }: { v: any }) {
                         </span>
                       </span>
                       {" "}
-                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                      <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                         {T(v.bwLead?.name)}
                       </h2>
                       {" "}
@@ -3499,7 +3525,7 @@ export function View({ v }: { v: any }) {
                   <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                     {"Choose your journey"}
                   </span>
-                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                     {"Where are you in your business?"}
                   </h2>
                 </div>
@@ -3511,7 +3537,7 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <a href={j?.href} style={{"border":"1px solid #E3DACA","borderTop":"3px solid #3E3C3D","borderRadius":"0 0 6px 6px","background":"#FCF8EF","padding":"24px","display":"flex","flexDirection":"column","gap":"10px","color":"#3E3C3D"}} className={cx("h9")}>
                         {" "}
-                        <span style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"30px","fontWeight":"600","lineHeight":"1.1"}}>
+                        <span style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"30px","fontWeight":"500","lineHeight":"1.1"}}>
                           {T(j?.t)}
                         </span>
                         {" "}
@@ -3539,7 +3565,7 @@ export function View({ v }: { v: any }) {
                   <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                     {"Events & Community"}
                   </span>
-                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                  <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                     {"Connect with Canada’s women in business"}
                   </h2>
                   <p style={{"margin":"0","fontSize":"17px","lineHeight":"1.55","color":"#3E3C3D","textWrap":"pretty"}}>
@@ -3561,7 +3587,7 @@ export function View({ v }: { v: any }) {
                         {"National awards"}
                       </span>
                       {" "}
-                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"26px","fontWeight":"600"}}>
+                      <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"26px","fontWeight":"500"}}>
                         {"She & Success Business Awards"}
                       </h3>
                       {" "}
@@ -3583,7 +3609,7 @@ export function View({ v }: { v: any }) {
                       {"Foundation"}
                     </span>
                     {" "}
-                    <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"29px","fontWeight":"600"}}>
+                    <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"29px","fontWeight":"500"}}>
                       {"She & Success Foundation"}
                     </h3>
                     {" "}
@@ -3603,7 +3629,7 @@ export function View({ v }: { v: any }) {
                       {"Contribute"}
                     </span>
                     {" "}
-                    <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"29px","fontWeight":"600"}}>
+                    <h3 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"29px","fontWeight":"500"}}>
                       {"Share your story"}
                     </h3>
                     {" "}
@@ -3635,11 +3661,11 @@ export function View({ v }: { v: any }) {
                       {"Meet the Founders"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","color":"#FCF8EF","textWrap":"balance"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","color":"#FCF8EF","textWrap":"pretty"}}>
                       {"Two journeys. One shared purpose."}
                     </h2>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.7","color":"#E3DACA","textWrap":"pretty"}}>
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#E3DACA","textWrap":"pretty"}}>
                       {"Kripa brings the editorial instinct and human voice. SK brings the platform, reach and long-term infrastructure. Together, visibility becomes access, and access becomes lasting impact."}
                     </p>
                     {" "}
@@ -3663,7 +3689,7 @@ export function View({ v }: { v: any }) {
                       {"The She & Success Briefing · Free"}
                     </span>
                     {" "}
-                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(34px,3.2vw,49px)","lineHeight":"1.08","fontWeight":"600","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(30px,2.8vw,34px)","lineHeight":"1.18","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"pretty"}}>
                       {"Stories, funding and opportunities, in five minutes"}
                     </h2>
                     {" "}

@@ -5,27 +5,28 @@ a:hover{color:#B31E24}
 *{box-sizing:border-box}
 :focus-visible{outline:2px solid #B31E24;outline-offset:2px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
-[data-art-body]{font-family:Lora,Georgia,serif;font-size:19px;line-height:1.75;color:#3E3C3D}
-[data-art-body] > *{margin:0 0 22px}
-[data-art-body] h2,[data-art-body] h3,[data-art-body] h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.2;color:#3E3C3D;margin:36px 0 14px}
-[data-art-body] h2{font-size:34px}[data-art-body] h3{font-size:28px}[data-art-body] h4{font-size:24px}
+[data-art-body]{font-family:Lora,Georgia,serif;font-size:20px;line-height:1.6;color:#3E3C3D;max-width:72ch}
+[data-art-body] > *{margin:0 0 24px}
+[data-art-body] h2,[data-art-body] h3,[data-art-body] h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.18;color:#3E3C3D;margin:40px 0 16px;text-wrap:pretty;hyphens:none}
+[data-art-body] h2{font-size:34px}[data-art-body] h3{font-size:28px;line-height:1.25}[data-art-body] h4{font-size:24px;line-height:1.3}
 [data-art-body] strong{font-weight:700}
 [data-art-body] a{color:#B31E24;text-decoration:underline;text-underline-offset:3px}
 [data-art-body] img{max-width:100%;height:auto;display:block;margin:8px auto;border-radius:4px}
 [data-art-body] figure{margin:28px 0}
-[data-art-body] figcaption{font-family:Jost,sans-serif;font-size:15px;color:#6E675C;margin-top:8px}
+[data-art-body] figcaption,[data-art-body] .wp-element-caption{font-family:Jost,'Helvetica Neue',Arial,sans-serif;font-size:17px;line-height:26px;color:#6E675C;margin-top:8px}
 [data-art-body] ul,[data-art-body] ol{padding-left:24px}
 [data-art-body] li{margin-bottom:8px}
-[data-art-body] blockquote{margin:28px 0;padding-left:22px;border-left:3px solid #B31E24;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:28px;line-height:1.3;color:#B31E24}
+[data-art-body] blockquote{margin:32px 0;padding:24px 32px;background:#F2EADA;border-top:3px solid #ED3237;font-family:'Cormorant Garamond',Georgia,serif;font-style:normal;font-weight:400;font-size:30px;line-height:1.3;color:#3E3C3D}
+[data-art-body] blockquote p{margin:0}
 [data-art-body] iframe{width:100%;aspect-ratio:16/9;height:auto;border:0}
-[data-art-body] table{width:100%;border-collapse:collapse;font-size:16px}
+[data-art-body] table{width:100%;border-collapse:collapse;font-family:Jost,'Helvetica Neue',Arial,sans-serif;font-size:16px}
 [data-art-body] td,[data-art-body] th{border:1px solid #E3DACA;padding:10px}
 
 /* Header: the wide (desktop) and narrow (phone/tablet) versions are both in the page; CSS shows one,
-   so phones never flash the desktop menu while the page loads. Same 1180px switch as the design. */
+   so phones never flash the desktop menu while the page loads. Switches at 1280px: the brand's 16px minimum makes the menu wider than the design's. */
 .ss-wide{display:contents}
 .ss-narrow{display:none}
-@media (max-width:1179.98px){.ss-wide{display:none}.ss-narrow{display:contents}}
+@media (max-width:1279.98px){.ss-wide{display:none}.ss-narrow{display:contents}}
 
 /* Old articles: keep wide embeds and images inside the column. */
 [data-art-body] iframe[src*="podbean.com"]{aspect-ratio:auto;height:150px}
@@ -33,3 +34,10 @@ a:hover{color:#B31E24}
 
 .ss-skip{position:absolute;left:-9999px;top:0;z-index:100;background:#17150F;color:#FCF8EF;padding:10px 16px}
 .ss-skip:focus{left:12px;top:12px}
+
+/* Brand guidelines, typography (Edition 01, 2026): three faces, one job each. Headlines never hyphenate
+   and wrap "pretty"; body text is left-aligned, never justified; no faux bold or italic. */
+h1,h2,h3{hyphens:none;text-wrap:pretty}
+p,li{text-align:left}
+[data-art-body] p[style*="text-align:justify"],[data-art-body] .has-text-align-justify{text-align:left!important}
+[data-art-body] .has-text-align-center:not(h1):not(h2):not(h3){text-align:left}
