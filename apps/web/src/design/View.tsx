@@ -2903,16 +2903,16 @@ export function View({ v }: { v: any }) {
               {" "}
               <section data-screen-label={"Hero"} style={{"background":"#17150F","color":"#fff"}}>
                 {" "}
-                <div style={{"maxWidth":"1240px","margin":"0 auto","padding":"80px 20px 48px","display":"flex","flexDirection":"column","gap":"40px"}}>
+                <div style={{"maxWidth":"1240px","margin":"0 auto","padding":"64px 20px 40px","display":"flex","flexDirection":"column","gap":"40px"}}>
                   {" "}
                   {L(v.slides).map((s: any, i9: number) => (
                     <Fragment key={i9}>
                       {" "}
-                      <div style={S(`display:${Q(s?.disp)};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:560px`)}>
+                      <div style={S(`display:${Q(s?.disp)};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:470px`)}>
                         {" "}
-                        <div style={{"display":"flex","flexDirection":"column","gap":"20px","alignItems":"flex-start"}}>
+                        <div style={{"display":"flex","flexDirection":"column","gap":"16px","alignItems":"flex-start"}}>
                           {" "}
-                          <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#E3DACA","display":"flex","gap":"10px","flexWrap":"wrap"}}>
+                          <span style={{"fontSize":"13px","fontWeight":"600","letterSpacing":".2em","textTransform":"uppercase","color":"#E3DACA","display":"flex","gap":"10px","flexWrap":"wrap"}}>
                             {T(s?.e1)}
                             <span style={{"color":"#E8C877"}}>
                               {"|"}
@@ -2924,7 +2924,7 @@ export function View({ v }: { v: any }) {
                             {T(s?.e3)}
                           </span>
                           {" "}
-                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(40px,4.4vw,60px)","lineHeight":"1.08","fontWeight":"500","letterSpacing":"-.01em","textWrap":"pretty"}}>
+                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(32px,3.3vw,46px)","lineHeight":"1.12","fontWeight":"500","letterSpacing":"-.01em","textWrap":"pretty"}}>
                             {T(s?.t1)}
                             {" "}
                             <em style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
@@ -2934,7 +2934,7 @@ export function View({ v }: { v: any }) {
                             {T(s?.t2)}
                           </h1>
                           {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"560px"}}>
+                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"500px"}}>
                             {T(s?.x)}
                           </p>
                           {" "}
@@ -2961,7 +2961,7 @@ export function View({ v }: { v: any }) {
                         {s?.isCover ? (
                           <>
                             {" "}
-                            <a href={s?.h1} style={{"justifySelf":"center","display":"block","width":"min(100%,380px)","aspectRatio":"3/4","borderRadius":"4px","overflow":"hidden","background":"#2a2620","boxShadow":"0 30px 70px rgba(0,0,0,.55)","transform":"rotate(-2deg)"}} className={cx("hj")}>
+                            <a href={s?.h1} style={{"justifySelf":"center","display":"block","width":"min(100%,320px)","aspectRatio":"3/4","borderRadius":"4px","overflow":"hidden","background":"#2a2620","boxShadow":"0 30px 70px rgba(0,0,0,.55)","transform":"rotate(-2deg)"}} className={cx("hj")}>
                               <img src={s?.img} alt={s?.alt} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
                             </a>
                             {" "}
