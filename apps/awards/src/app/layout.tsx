@@ -2,12 +2,11 @@ import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
 import type { ReactNode } from 'react'
 
-import { getChrome } from '@/lib/cms'
 import { NOINDEX, SITE_NAME, SITE_URL } from '@/lib/seo'
-import Footer from '@/ui/Footer'
-import Header from '@/ui/Header'
+import { Footer, Header } from '@/design/Chrome'
 
-import './site.css'
+import '@/design/fonts.css'
+import '@/design/generated/design.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -18,9 +17,7 @@ export const metadata: Metadata = {
   ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION.split(',').map((v) => v.trim()) } } : {}),
 }
 
-export const viewport: Viewport = { themeColor: '#070806', width: 'device-width', initialScale: 1 }
-
-export const dynamic = 'force-dynamic'
+export const viewport: Viewport = { themeColor: '#1F1418', width: 'device-width', initialScale: 1 }
 
 const GA_ID = (process.env.GA_ID || '').trim()
 
@@ -37,19 +34,18 @@ const org = {
   sameAs: ['https://sheandsuccess.ca', 'https://www.instagram.com/sheandsuccess_businessmagazine/', 'https://linkedin.com/company/she-and-success-business-magazine'],
 }
 
-export default async function RootLayout({ children }: { children: ReactNode }) {
-  const chrome = await getChrome()
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
-        <link rel="preload" href="/assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
       </head>
       <body>
-        <Header logo={chrome.logo} logoAlt={chrome.logoAlt} nav={chrome.nav} status={chrome.status} />
+        <Header />
         {children}
-        <Footer chrome={chrome} />
+        <Footer />
         {GA_ID && !NOINDEX ? (
           <>
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="lazyOnload" />

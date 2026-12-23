@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<header style="background:#1F1418;color:#FBF7F1;position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(240,169,58,0.25)">
+  <a href="#main" style="position:absolute;left:12px;top:-60px;background:#F0A93A;color:#1F1418;padding:10px 16px;font:600 15px/1 'Hanken Grotesk',sans-serif;text-decoration:none;z-index:60;border-radius:2px" style-focus="top:12px">Skip to main content</a>
+  <div style="max-width:1320px;margin:0 auto;padding:10px clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="./" aria-label="She &amp; Success Business Awards — home" style="display:flex;align-items:center;flex-shrink:0">
+      <img src="{{ logoSrc }}" alt="She &amp; Success" width="213" height="80" style="height:80px;width:auto;display:block">
+    </a>
+    <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+      <nav aria-label="Primary" style="display:flex;align-items:center;gap:clamp(14px,1.8vw,28px)">
+        <sc-for list="{{ links }}" as="l" hint-placeholder-count="7">
+          <a href="{{ l.href }}" aria-current="{{ l.current }}" style="color:#FBF7F1;text-decoration:none;font:500 15px/1.2 'Hanken Grotesk',sans-serif;padding:8px 0;border-bottom:2px solid {{ l.border }};white-space:nowrap" style-hover="color:#F0A93A">{{ l.label }}</a>
+        </sc-for>
+        <a href="nominate-now" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #F0A93A;color:#F0A93A;padding:10px 16px;font:600 14px/1 'Hanken Grotesk',sans-serif;text-decoration:none;letter-spacing:0.02em;white-space:nowrap;border-radius:2px" style-hover="background:#F0A93A;color:#1F1418">{{ statusLabel }}</a>
+      </nav>
+    </sc-if>
+    <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{ toggle }}" aria-expanded="{{ open }}" aria-controls="mobile-nav" style="background:transparent;border:1px solid rgba(251,247,241,0.4);color:#FBF7F1;min-height:44px;padding:0 16px;font:600 14px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;border-radius:2px">{{ menuLabel }}</button>
+    </sc-if>
+  </div>
+  <sc-if value="{{ showMobile }}" hint-placeholder-val="{{ false }}">
+    <nav id="mobile-nav" aria-label="Primary" style="border-top:1px solid rgba(251,247,241,0.15);padding:8px clamp(16px,4vw,40px) 24px;display:flex;flex-direction:column">
+      <sc-for list="{{ links }}" as="l" hint-placeholder-count="7">
+        <a href="{{ l.href }}" aria-current="{{ l.current }}" style="color:#FBF7F1;text-decoration:none;font:500 22px/1.2 'Cormorant Garamond',serif;padding:14px 0;border-bottom:1px solid rgba(251,247,241,0.12)">{{ l.label }}</a>
+      </sc-for>
+      <a href="nominate-now" style="margin-top:20px;display:flex;justify-content:center;border:1px solid #F0A93A;color:#F0A93A;padding:16px;font:600 15px/1 'Hanken Grotesk',sans-serif;text-decoration:none;border-radius:2px">{{ statusLabel }}</a>
+    </nav>
+  </sc-if>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;100%&quot;,&quot;height&quot;:&quot;90px&quot;},&quot;current&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;home&quot;,&quot;about&quot;,&quot;categories&quot;,&quot;sponsorship&quot;,&quot;judging&quot;,&quot;faq&quot;,&quot;contact&quot;,&quot;&quot;],&quot;default&quot;:&quot;home&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { open: false, wide: typeof window === 'undefined' ? true : window.innerWidth >= 1100 };
+  componentDidMount() {
+    this.onResize = () => { const wide = window.innerWidth >= 1100; if (wide !== this.state.wide) this.setState({ wide, open: false }); };
+    this.onKey = (e) => { if (e.key === 'Escape' && this.state.open) this.setState({ open: false }); };
+    window.addEventListener('resize', this.onResize);
+    window.addEventListener('keydown', this.onKey);
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.onResize); window.removeEventListener('keydown', this.onKey); }
+  renderVals() {
+    const logoSrc = (window.__resources && window.__resources.logo) || 'assets/brand/logo.png';
+    const cur = this.props.current || '';
+    const items = [
+      ['home', 'Home', './'], ['about', 'About', 'about'], ['categories', 'Categories', 'categories'],
+      ['sponsorship', 'Sponsorship', 'sponsors-partners'], ['judging', 'Judging panel', 'judging-panel'],
+      ['faq', 'FAQs', 'faq'], ['contact', 'Contact', 'contact']
+    ];
+    const status = (window.SS_CONFIG && window.SS_CONFIG.nominationStatus) || 'closed';
+    return {
+      logoSrc,
+      links: items.map(([k, label, href]) => ({ label, href, current: k === cur ? 'page' : undefined, border: k === cur ? '#F0A93A' : 'transparent' })),
+      statusLabel: status === 'open' ? 'Nominate now' : status === 'upcoming' ? 'Nominations opening soon' : 'Nominations closed',
+      wide: this.state.wide, narrow: !this.state.wide, open: this.state.open,
+      showMobile: !this.state.wide && this.state.open,
+      menuLabel: this.state.open ? 'Close' : 'Menu',
+      toggle: () => this.setState(s => ({ open: !s.open }))
+    };
+  }
+}
+</script>
+</body>
+</html>

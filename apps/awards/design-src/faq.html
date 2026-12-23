@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>FAQs | She &amp; Success Business Awards</title>
+<meta name="description" content="Find answers to common questions about nominations, judging, categories, timelines, and the virtual She &amp; Success Business Awards ceremony.">
+<meta property="og:title" content="FAQs | She &amp; Success Business Awards">
+<meta property="og:description" content="Find answers to common questions about nominations, judging, categories, timelines, and the virtual She &amp; Success Business Awards ceremony.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sheandsuccessawards.ca/faq">
+<link rel="icon" type="image/png" href="assets/brand/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<script src="site-config.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#FBF7F1;color:#1F1418;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#A81F29}
+a:hover{color:#7A141C}
+:focus-visible{outline:3px solid #F0A93A;outline-offset:3px}
+summary::-webkit-details-marker{display:none}
+details[open] .ss-plus{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</helmet>
+<dc-import name="SiteHeader" current="faq" hint-size="100%,85px"></dc-import>
+<main id="main" tabindex="-1" style="outline:none">
+
+<section aria-labelledby="hero-title" style="background:#1F1418;color:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(16px,4vw,40px);display:flex;flex-direction:column;gap:24px">
+    <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#F0A93A">FAQs</p>
+    <h1 id="hero-title" style="margin:0;font:500 clamp(36px,4.6vw,58px)/0.98 'Cormorant Garamond',serif">Questions answered</h1>
+    <p style="margin:0;max-width:680px;font-size:18px;line-height:1.65;color:#E4D8D0">Everything you need to know about nominating, sponsoring the awards, and attending the gala. If you don't find what you're looking for, reach out to us directly.</p>
+  </div>
+</section>
+
+<section aria-labelledby="q-title" style="background:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px">
+    <div style="display:flex;flex-direction:column;gap:18px;align-self:start">
+      <h2 id="q-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif">Questions</h2>
+      <p style="margin:0;font-size:18px;line-height:1.65;color:#5E4F52">Find answers about nominations, sponsorships, judging, and the gala event.</p>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+        <button type="button" onClick="{{ expandAll }}" style="width:fit-content;min-height:44px;padding:0 18px;background:transparent;border:1px solid #1F1418;color:#1F1418;font:600 15px/1 'Hanken Grotesk',sans-serif;cursor:pointer;border-radius:2px" style-hover="background:#1F1418;color:#FBF7F1">{{ expandLabel }}</button>
+      </div>
+      <div style="margin-top:20px;padding-top:24px;border-top:1px solid #E3D7C6;display:flex;flex-direction:column;gap:10px">
+        <h3 style="margin:0;font:500 26px/1.15 'Cormorant Garamond',serif">Still have questions?</h3>
+        <p style="margin:0;font-size:16px;color:#5E4F52">Didn't find your answer here?</p>
+        <a href="contact" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Contact →</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid #1F1418">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="10">
+        <details open="{{ allOpen }}" style="border-bottom:1px solid #D9C9B2">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:500 23px/1.25 'Cormorant Garamond',serif">{{ f.q }}<span class="ss-plus" aria-hidden="true" style="font:300 28px/1 'Hanken Grotesk',sans-serif;color:#A81F29;transition:transform .2s;flex-shrink:0">+</span></summary>
+          <p style="margin:0;padding:0 0 18px;font-size:17px;line-height:1.65;color:#5E4F52;max-width:680px">{{ f.a }}</p>
+          <sc-if value="{{ f.href }}" hint-placeholder-val="{{ false }}"><a href="{{ f.href }}" style="display:inline-block;margin-bottom:24px;font-weight:600;font-size:16px">{{ f.link }}</a></sc-if>
+        </details>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="cta-title" style="background:#A81F29;color:#FFFFFF">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(16px,4vw,40px);display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:14px;max-width:680px">
+      <h2 id="cta-title" style="margin:0;font:500 clamp(30px,3.2vw,42px)/1.02 'Cormorant Garamond',serif">Ready to get involved?</h2>
+      <p style="margin:0;font-size:18px;line-height:1.6">Nominate, sponsor the awards, or stay in the loop with our latest news.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a href="nominate-now" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#FFFFFF;color:#A81F29;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#FBF7F1;color:#7A141C">{{ nominateLabel }}</a>
+      <a href="https://sheandsuccess.ca/subscription/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border:1px solid #FFFFFF;color:#FFFFFF;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#FFFFFF;color:#A81F29">Subscribe to the magazine</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { allOpen: false };
+  renderVals() {
+    const s = (window.SS_CONFIG && window.SS_CONFIG.nominationStatus) || 'closed';
+    return {
+      nominateLabel: s === 'open' ? 'Nominate now' : s === 'upcoming' ? 'Nominations opening soon' : 'Nominations closed',
+      allOpen: this.state.allOpen,
+      expandLabel: this.state.allOpen ? 'Collapse all answers' : 'Expand all answers',
+      expandAll: () => { const next = !this.state.allOpen; document.querySelectorAll('main details').forEach(d => { d.open = next; }); this.setState({ allOpen: next }); },
+      faqs: [
+        { q: 'Who can be nominated?', a: 'Any woman entrepreneur, founder, executive, creator, or community leader working in Canada is eligible. Nominations are open nationwide, with optional global consideration for relevant leaders.' },
+        { q: 'What is the nomination deadline?', a: 'Deadlines are posted on the Nominate page. Mark your calendar early—we announce key dates well in advance to give you time to prepare.', href: 'nominate-now', link: 'Go to the Nominate page →' },
+        { q: 'Can I nominate myself?', a: 'Yes. Self-nominations are welcome and encouraged. Visit the Nominate page to submit your own story and accomplishments directly.', href: 'nominate-now', link: 'Go to the Nominate page →' },
+        { q: 'How is the judging done?', a: 'Our judging process is transparent and rigorous. Learn more on the Judging Panel page, where we detail our criteria, panel composition, and selection methodology.', href: 'judging-panel', link: 'See the judging panel →' },
+        { q: 'How do I become a sponsor?', a: 'We welcome Founding Partners who share our vision. Download our Sponsorship Deck or contact us directly to explore partnership opportunities and benefits.', href: 'sponsors-partners', link: 'Sponsorship opportunities →' },
+        { q: 'How do I get gala tickets?', a: 'The gala is a virtual event, so you can attend the awards ceremony from anywhere. Contact us for event access and updates.', href: 'contact', link: 'Contact us →' },
+        { q: 'When does nomination close?', a: 'Closing dates are listed on the Nominate page. We announce all dates early so you have ample time to gather materials and craft a strong submission.', href: 'nominate-now', link: 'Go to the Nominate page →' },
+        { q: 'Can I submit my own name?', a: 'Absolutely. Self-nominations are not only allowed but encouraged. Head to the Nominate page to share your achievements and vision in your own words.' },
+        { q: 'How does judging work?', a: 'Our process is built on transparency and expertise. The Judging Panel page walks you through our criteria, who sits on the panel, and exactly how winners are selected.' },
+        { q: 'What about sponsoring?', a: 'Founding Partners are at the heart of what we do. Download our Sponsorship Deck to see the full range of benefits, or reach out directly to discuss how your organization can be part of this inaugural year.', href: 'assets/docs/she-and-success-sponsorship-deck-2026.pdf', link: 'Download the sponsorship deck (PDF) →' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

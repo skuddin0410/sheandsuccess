@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>She &amp; Success Awards | Celebrating Canadian Women Leaders</title>
+<meta name="description" content="She &amp; Success Awards celebrates women entrepreneurs, leaders, and innovators across Canada. Recognizing excellence, impact, and success in business and leadership.">
+<meta property="og:title" content="She &amp; Success Awards | Celebrating Canadian Women Leaders">
+<meta property="og:description" content="She &amp; Success Awards celebrates women entrepreneurs, leaders, and innovators across Canada. Recognizing excellence, impact, and success in business and leadership.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sheandsuccessawards.ca/assets/img/home-hero-a.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sheandsuccessawards.ca/">
+<link rel="icon" type="image/png" href="assets/brand/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<script src="site-config.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FBF7F1;color:#1F1418;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#A81F29}
+a:hover{color:#7A141C}
+:focus-visible{outline:3px solid #F0A93A;outline-offset:3px}
+img{max-width:100%}
+summary::-webkit-details-marker{display:none}
+details[open] .ss-plus{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</helmet>
+<dc-import name="SiteHeader" current="home" hint-size="100%,85px"></dc-import>
+<main id="main" tabindex="-1" style="outline:none">
+
+<section aria-labelledby="hero-title" style="background:#1F1418;color:#FBF7F1;overflow:hidden">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(48px,8vw,112px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,6vw,80px);align-items:center">
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#F0A93A">She &amp; Success Business Awards · Canada</p>
+      <h1 id="hero-title" style="margin:0;font:500 clamp(36px,4.6vw,60px)/0.98 'Cormorant Garamond',serif;letter-spacing:-0.01em;text-wrap:balance">Celebrating Canadian women driving progress.</h1>
+      <p style="margin:0;max-width:560px;font-size:clamp(17px,1.4vw,19px);line-height:1.65;color:#E4D8D0;text-wrap:pretty">The She &amp; Success Business Awards recognize the outstanding contributions of women entrepreneurs, founders, executives, creators, and community leaders who are transforming the landscape of business and society. This pioneering national awards program is the first of its kind, and it begins with your participation.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a href="{{ nominateHref }}" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#F0A93A;color:#1F1418;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#F6BF67;color:#1F1418">{{ nominateLabel }}</a>
+        <a href="sponsors-partners" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border:1px solid rgba(251,247,241,0.55);color:#FBF7F1;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="border-color:#F0A93A;color:#F0A93A">Sponsor</a>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <div role="region" aria-roledescription="carousel" aria-label="Photo highlights" onMouseEnter="{{ hoverOn }}" onMouseLeave="{{ hoverOff }}" style="display:flex;flex-direction:column;gap:10px">
+        <div aria-live="{{ live }}" style="position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:#2C2024">
+          <div style="display:flex;height:100%;transform:translateX({{ trackX }});transition:transform .7s cubic-bezier(.65,0,.35,1)">
+            <sc-for list="{{ slides }}" as="s" hint-placeholder-count="1">
+              <img src="{{ s.src }}" alt="{{ s.alt }}" aria-hidden="{{ s.hidden }}" width="800" height="1000" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block">
+            </sc-for>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:4px">
+          <button type="button" onClick="{{ prev }}" aria-label="Previous photo" style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:transparent;border:1px solid rgba(251,247,241,0.4);color:#FBF7F1;font:400 18px/1 'Hanken Grotesk',sans-serif;cursor:pointer;border-radius:2px" style-hover="border-color:#F0A93A;color:#F0A93A">‹</button>
+          <div style="display:flex;align-items:center;gap:2px">
+            <sc-for list="{{ slides }}" as="s" hint-placeholder-count="5">
+              <button type="button" onClick="{{ s.go }}" aria-label="{{ s.label }}" aria-current="{{ s.current }}" style="width:24px;height:40px;display:flex;align-items:center;justify-content:center;background:transparent;border:0;padding:0;cursor:pointer"><span style="display:block;width:{{ s.dotW }};height:6px;border-radius:3px;background:{{ s.dotBg }};transition:width .3s, background .3s"></span></button>
+            </sc-for>
+          </div>
+          <button type="button" onClick="{{ next }}" aria-label="Next photo" style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:transparent;border:1px solid rgba(251,247,241,0.4);color:#FBF7F1;font:400 18px/1 'Hanken Grotesk',sans-serif;cursor:pointer;border-radius:2px" style-hover="border-color:#F0A93A;color:#F0A93A">›</button>
+        </div>
+        <button type="button" onClick="{{ togglePlay }}" style="align-self:center;background:transparent;border:0;color:#D9CCC4;font:500 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;min-height:32px;padding:0 8px" style-hover="color:#F0A93A">{{ playLabel }}</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="moment-title" style="background:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:end">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#A81F29">The moment</p>
+      <h2 id="moment-title" style="margin:0;font:500 clamp(30px,3.2vw,42px)/1.02 'Cormorant Garamond',serif;text-wrap:balance">Canada's inaugural national honors</h2>
+      <p style="margin:0;font-size:18px;line-height:1.6;color:#5E4F52;max-width:520px">Celebrating women who build, lead, and inspire across every sector and region</p>
+    </div>
+    <dl style="margin:0;display:grid;grid-template-columns:1fr 1fr;gap:32px;border-top:1px solid #1F1418;padding-top:28px">
+      <div style="display:flex;flex-direction:column-reverse;gap:10px"><dt style="font-size:16px;line-height:1.5;color:#5E4F52">National awards program celebrating women leaders</dt><dd style="margin:0;font:500 clamp(48px,5.5vw,72px)/0.9 'Cormorant Garamond',serif;color:#A81F29">1st</dd></div>
+      <div style="display:flex;flex-direction:column-reverse;gap:10px"><dt style="font-size:16px;line-height:1.5;color:#5E4F52">Award categories spanning every industry and sector</dt><dd style="margin:0;font:500 clamp(48px,5.5vw,72px)/0.9 'Cormorant Garamond',serif;color:#A81F29">10</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section aria-labelledby="powered-title" style="background:#F1E8DA">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(40px,5vw,56px) clamp(16px,4vw,40px);display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between">
+    <h2 id="powered-title" style="margin:0;font:600 13px/1.4 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#1F1418">Powered by She &amp; Success Business Magazine</h2>
+    <ul style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px">
+      <li><a href="https://issuu.com/canadiansme/docs/she_success_business_magazine_octob_95a3f4bc7d3219" target="_blank" rel="noopener" style="font:500 20px/1.3 'Cormorant Garamond',serif">October issue <span style="font:400 13px 'Hanken Grotesk',sans-serif">(Issuu)</span></a></li>
+      <li><a href="https://issuu.com/canadiansme/docs/she_success_business_magazine_decem_d4571969306e24" target="_blank" rel="noopener" style="font:500 20px/1.3 'Cormorant Garamond',serif">December issue <span style="font:400 13px 'Hanken Grotesk',sans-serif">(Issuu)</span></a></li>
+      <li><a href="https://issuu.com/canadiansme/docs/she_success_business_magazine_january_2026" target="_blank" rel="noopener" style="font:500 20px/1.3 'Cormorant Garamond',serif">January 2026 issue <span style="font:400 13px 'Hanken Grotesk',sans-serif">(Issuu)</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="origin-title" style="background:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
+    <img src="assets/img/home-origin.jpeg" alt="" width="800" height="600" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#A81F29">Origin</p>
+      <h2 id="origin-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif;text-wrap:balance">Why She &amp; Success Business Awards exists</h2>
+      <p style="margin:0;font-size:18px;line-height:1.7;color:#5E4F52;text-wrap:pretty">Canada's women leaders are making significant impacts in business and communities, yet their achievements often remain unrecognized. The She &amp; Success Business Awards aim to highlight and celebrate these contributions.</p>
+      <a href="about" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Learn about the awards →</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="process-title" style="background:#FBF7F1;border-top:1px solid #E3D7C6">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:flex;flex-direction:column;gap:56px">
+    <h2 id="process-title" style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#A81F29">How it works</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 40px">
+      <article style="display:flex;flex-direction:column;gap:16px">
+        <img src="assets/img/home-step1.jpeg" alt="" width="600" height="400" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
+        <p style="margin:8px 0 0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">01 · Nominate freely · Process</p>
+        <h3 style="margin:0;font:500 26px/1.15 'Cormorant Garamond',serif">Tell us about the women reshaping your world</h3>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Nominate a woman leader by providing her name, background, and contributions. The process is free and open to all, ensuring merit-based recognition.</p>
+        <a href="{{ nominateHref }}" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">{{ nominateLabel }} →</a>
+      </article>
+      <article style="display:flex;flex-direction:column;gap:16px">
+        <img src="assets/img/home-step2.jpeg" alt="" width="600" height="400" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
+        <p style="margin:8px 0 0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">02 · Judging rigor · Standards</p>
+        <h3 style="margin:0;font:500 26px/1.15 'Cormorant Garamond',serif">Each nomination is evaluated with precision</h3>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Judges from across Canada evaluate each nomination based on criteria like impact, innovation, and leadership, ensuring a fair and thorough process.</p>
+        <a href="judging-panel" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Meet the judges →</a>
+      </article>
+      <article style="display:flex;flex-direction:column;gap:16px">
+        <img src="assets/img/home-step3.jpeg" alt="" width="600" height="400" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
+        <p style="margin:8px 0 0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">03 · Celebration earned · Recognition</p>
+        <h3 style="margin:0;font:500 26px/1.15 'Cormorant Garamond',serif">Winners shine on a national stage</h3>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Finalists are announced in October, and winners are celebrated at the inaugural virtual gala. This event highlights their achievements and provides national media coverage, amplifying their stories and inspiring future leaders.</p>
+        <a href="about" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Explore →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="impact-title" style="background:#1F1418;color:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#F0A93A">Impact</p>
+      <h2 id="impact-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif;text-wrap:balance">Why recognition matters right now</h2>
+      <p style="margin:0;font-size:18px;line-height:1.7;color:#E4D8D0;text-wrap:pretty">Women leaders shape markets, build futures, and strengthen communities. They deserve a stage that matches their ambition. This awards program exists to make that happen.</p>
+      <a href="about" style="width:fit-content;color:#F0A93A;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0" style-hover="color:#F6BF67">Learn more →</a>
+    </div>
+    <img src="assets/img/home-impact.jpeg" alt="" width="800" height="600" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
+  </div>
+</section>
+
+<section aria-labelledby="pillars-title" style="background:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:flex;flex-direction:column;gap:56px">
+    <div style="display:flex;flex-direction:column;gap:18px;max-width:760px">
+      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#A81F29">Our pillars</p>
+      <h2 id="pillars-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif;text-wrap:balance">Three core principles that form the foundation of our initiatives</h2>
+      <p style="margin:0;font-size:18px;line-height:1.65;color:#5E4F52">We believe women leaders deserve platforms that amplify their work and impact across Canada and beyond</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px">
+      <article style="display:flex;flex-direction:column;gap:14px"><img src="assets/img/pillar-empower.jpeg" alt="" width="600" height="600" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><h3 style="margin:10px 0 0;font:500 26px/1.15 'Cormorant Garamond',serif">Empower women leaders</h3><p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Create visibility and opportunity for the women shaping Canadian business and society</p></article>
+      <article style="display:flex;flex-direction:column;gap:14px"><img src="assets/img/pillar-recognize.jpeg" alt="" width="600" height="600" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><h3 style="margin:10px 0 0;font:500 26px/1.15 'Cormorant Garamond',serif">Recognize true excellence</h3><p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Honor achievement with credibility, rigor, and the respect these leaders have earned</p></article>
+      <article style="display:flex;flex-direction:column;gap:14px"><img src="assets/img/pillar-community.jpeg" alt="" width="600" height="600" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><h3 style="margin:10px 0 0;font:500 26px/1.15 'Cormorant Garamond',serif">Build lasting community</h3><p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Connect women leaders with peers, mentors, investors, and allies who fuel growth</p></article>
+    </div>
+    <a href="about" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Explore our mission →</a>
+  </div>
+</section>
+
+<section aria-labelledby="timeline-title" style="background:#F1E8DA">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px">
+    <div style="display:flex;flex-direction:column;gap:18px;align-self:start">
+      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#A81F29">Timeline · 2026 awards cycle</p>
+      <h2 id="timeline-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif;text-wrap:balance">Key dates for the inaugural year</h2>
+      <p style="margin:0;font-size:17px;line-height:1.65;color:#5E4F52">Nominations open and the call goes out across Canada. Tell us about the women leaders reshaping your industry and community.</p>
+      <p style="margin:0;padding:14px 16px;background:#FBF7F1;border:1px solid #D9C9B2;font-size:15px;line-height:1.55;color:#1F1418;border-radius:2px"><strong>Past cycle.</strong> These dates belong to the 2026 awards, which have concluded. Dates for future cycles have not yet been published.</p>
+      <a href="categories" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">View all categories →</a>
+    </div>
+    <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-left:1px solid #1F1418">
+      <li style="padding:0 0 32px 28px;position:relative;display:flex;flex-direction:column;gap:6px"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:11px;height:11px;background:#A81F29;border-radius:50%"></span><p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">February 2026</p><h3 style="margin:0;font:500 28px/1.15 'Cormorant Garamond',serif">Nominations Open</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#5E4F52">The deadline passes on Sept 30th at midnight EST. All submissions are locked and verification begins.</p></li>
+      <li style="padding:0 0 32px 28px;position:relative;display:flex;flex-direction:column;gap:6px"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:11px;height:11px;background:#A81F29;border-radius:50%"></span><p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">September 2026</p><h3 style="margin:0;font:500 28px/1.15 'Cormorant Garamond',serif">Nominations Closed</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#5E4F52">The nomination deadline has passed. All submissions are now locked, and the verification process has begun.</p></li>
+      <li style="padding:0 0 32px 28px;position:relative;display:flex;flex-direction:column;gap:6px"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:11px;height:11px;background:#A81F29;border-radius:50%"></span><p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">October 2026</p><h3 style="margin:0;font:500 28px/1.15 'Cormorant Garamond',serif">Judging underway</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#5E4F52">Expert judges from across Canada evaluate every nomination with rigor and care. The selection process moves forward in August.</p></li>
+      <li style="padding:0 0 32px 28px;position:relative;display:flex;flex-direction:column;gap:6px"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:11px;height:11px;background:#A81F29;border-radius:50%"></span><p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">October 2026</p><h3 style="margin:0;font:500 28px/1.15 'Cormorant Garamond',serif">Finalists announced</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#5E4F52">Finalists are revealed and the nation learns who will be honored. Media coverage amplifies their stories and impact.</p></li>
+      <li style="padding:0 0 0 28px;position:relative;display:flex;flex-direction:column;gap:6px"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:11px;height:11px;background:#A81F29;border-radius:50%"></span><p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:#5E4F52">November 2026 · Past event</p><h3 style="margin:0;font:500 28px/1.15 'Cormorant Garamond',serif">Virtual Celebrations</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#5E4F52">The inaugural She &amp; Success Awards virtual gala was scheduled for November 27th, 2026, bringing together founders, investors, media, and allies to celebrate and recognize outstanding women, honor excellence, and spotlight achievements in leadership, entrepreneurship, and success.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="cats-title" style="background:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:flex;flex-direction:column;gap:48px">
+    <div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end">
+      <div style="display:flex;flex-direction:column;gap:18px;max-width:760px">
+        <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#A81F29">Categories</p>
+        <h2 id="cats-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif;text-wrap:balance">Ten award categories celebrating diverse paths</h2>
+        <p style="margin:0;font-size:18px;line-height:1.65;color:#5E4F52">From tech founders to social entrepreneurs, from corporate executives to creative visionaries—we honor women leading across every industry and community</p>
+      </div>
+      <a href="categories" style="display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:1px solid #1F1418;color:#1F1418;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#1F1418;color:#FBF7F1">See all 10 categories</a>
+    </div>
+    <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:28px">
+      <li><a href="categories#business-woman-of-the-year" style="display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#1F1418" style-hover="color:#A81F29"><img src="assets/img/cat-business-woman.jpeg" alt="" width="600" height="750" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><span style="font:600 12px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:#5E4F52">Recognition</span><span style="font:500 24px/1.15 'Cormorant Garamond',serif">Business Woman of the Year</span><span style="font-size:15px;line-height:1.5;color:#5E4F52">The Pinnacle Award for Excellence in Leadership</span></a></li>
+      <li><a href="categories#women-in-finance" style="display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#1F1418" style-hover="color:#A81F29"><img src="assets/img/cat-finance.jpeg" alt="" width="600" height="750" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><span style="font:600 12px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:#5E4F52">Pathways</span><span style="font:500 24px/1.15 'Cormorant Garamond',serif">Women in Finance Award</span><span style="font-size:15px;line-height:1.5;color:#5E4F52">Transforming Wealth &amp; Economic Empowerment</span></a></li>
+      <li><a href="categories#women-in-tech" style="display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#1F1418" style-hover="color:#A81F29"><img src="assets/img/cat-tech.jpeg" alt="" width="600" height="750" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><span style="font:600 12px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:#5E4F52">Leadership</span><span style="font:500 24px/1.15 'Cormorant Garamond',serif">Women in Tech Award</span><span style="font-size:15px;line-height:1.5;color:#5E4F52">Driving the Digital Future</span></a></li>
+      <li><a href="categories#community-impact" style="display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#1F1418" style-hover="color:#A81F29"><img src="assets/img/cat-community.jpeg" alt="" width="600" height="750" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><span style="font:600 12px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:#5E4F52">Impact</span><span style="font:500 24px/1.15 'Cormorant Garamond',serif">Community Impact Award</span><span style="font-size:15px;line-height:1.5;color:#5E4F52">Heart of the Community</span></a></li>
+      <li><a href="categories#black-business-woman-of-the-year" style="display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#1F1418" style-hover="color:#A81F29"><img src="assets/img/cat-black-business-woman.jpeg" alt="" width="600" height="750" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px"><span style="font:600 12px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:#5E4F52">Vision</span><span style="font:500 24px/1.15 'Cormorant Garamond',serif">Black Business Woman of the Year</span><span style="font-size:15px;line-height:1.5;color:#5E4F52">Excellence, Resilience, and Legacy</span></a></li>
+    </ul>
+    <p style="margin:0;font:500 24px/1.3 'Cormorant Garamond',serif;color:#1F1418">Ten categories. One mission. Celebrate them all.</p>
+  </div>
+</section>
+
+<section aria-labelledby="steps-title" style="background:#FBF7F1;border-top:1px solid #E3D7C6">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
+    <img src="assets/img/home-steps.jpeg" alt="" width="800" height="800" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
+    <div style="display:flex;flex-direction:column;gap:32px">
+      <h2 id="steps-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif">Three steps to recognition</h2>
+      <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:28px">
+        <li style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding-bottom:28px;border-bottom:1px solid #E3D7C6"><span aria-hidden="true" style="font:500 40px/1 'Cormorant Garamond',serif;color:#A81F29">1</span><div><h3 style="margin:0 0 8px;font:500 26px/1.15 'Cormorant Garamond',serif">Step one: nominate</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#5E4F52">Tell us about a woman leader you admire or nominate yourself for consideration</p></div></li>
+        <li style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding-bottom:28px;border-bottom:1px solid #E3D7C6"><span aria-hidden="true" style="font:500 40px/1 'Cormorant Garamond',serif;color:#A81F29">2</span><div><h3 style="margin:0 0 8px;font:500 26px/1.15 'Cormorant Garamond',serif">Step two: review</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#5E4F52">Our team verifies nominations and expert judges evaluate each candidate against clear criteria</p></div></li>
+        <li style="display:grid;grid-template-columns:48px 1fr;gap:16px"><span aria-hidden="true" style="font:500 40px/1 'Cormorant Garamond',serif;color:#A81F29">3</span><div><h3 style="margin:0 0 8px;font:500 26px/1.15 'Cormorant Garamond',serif">Step three: celebrate</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#5E4F52">Finalists are announced and winners honored at the virtual gala with national media coverage</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="cta-title" style="background:#A81F29;color:#FFFFFF">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(16px,4vw,40px);display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:14px;max-width:680px">
+      <h2 id="cta-title" style="margin:0;font:500 clamp(30px,3.2vw,42px)/1.02 'Cormorant Garamond',serif">Ready to nominate?</h2>
+      <p style="margin:0;font-size:18px;line-height:1.6">{{ ctaText }}</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a href="{{ nominateHref }}" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#FFFFFF;color:#A81F29;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#FBF7F1;color:#7A141C">{{ nominateLabel }}</a>
+      <a href="sponsors-partners" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border:1px solid #FFFFFF;color:#FFFFFF;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#FFFFFF;color:#A81F29">Sponsor</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="faq-title" style="background:#FBF7F1">
+  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px">
+    <div style="display:flex;flex-direction:column;gap:18px;align-self:start">
+      <h2 id="faq-title" style="margin:0;font:500 clamp(30px,3.2vw,42px)/1 'Cormorant Garamond',serif">FAQ</h2>
+      <p style="margin:0;font-size:18px;line-height:1.65;color:#5E4F52">Find answers to common questions about nominations, judging, and the virtual gala</p>
+      <div style="margin-top:20px;padding-top:24px;border-top:1px solid #E3D7C6;display:flex;flex-direction:column;gap:10px">
+        <h3 style="margin:0;font:500 26px/1.15 'Cormorant Garamond',serif">More questions</h3>
+        <p style="margin:0;font-size:16px;color:#5E4F52">Have more questions? Contact us</p>
+        <a href="contact" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Contact →</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid #1F1418">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="8">
+        <details style="border-bottom:1px solid #D9C9B2">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:500 23px/1.25 'Cormorant Garamond',serif">{{ f.q }}<span class="ss-plus" aria-hidden="true" style="font:300 28px/1 'Hanken Grotesk',sans-serif;color:#A81F29;transition:transform .2s;flex-shrink:0">+</span></summary>
+          <p style="margin:0;padding:0 0 24px;font-size:17px;line-height:1.65;color:#5E4F52;max-width:680px">{{ f.a }}</p>
+        </details>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+</main>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { idx: 0, playing: true, hover: false };
+  SLIDES = ['home-hero-a.jpeg', 'home-hero-b.jpeg', 'pillar-empower.jpeg', 'pillar-recognize.jpeg', 'pillar-community.jpeg', 'home-step2.jpeg'];
+  componentDidMount() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) this.setState({ playing: false });
+    this.timer = setInterval(() => { if (this.state.playing && !this.state.hover) this.go(this.state.idx + 1); }, 5000);
+  }
+  componentWillUnmount() { clearInterval(this.timer); }
+  go(i) { const n = this.SLIDES.length; this.setState({ idx: ((i % n) + n) % n }); }
+  renderVals() {
+    const s = (window.SS_CONFIG && window.SS_CONFIG.nominationStatus) || 'closed';
+    const { idx, playing } = this.state, n = this.SLIDES.length;
+    return {
+      slides: this.SLIDES.map((f, i) => ({
+        src: 'assets/img/' + f, alt: i === 0 ? 'Three smiling women standing and hugging in a bright workspace with plants and drawings in the background.' : '', opacity: i === idx ? 1 : 0, hidden: i === idx ? 'false' : 'true',
+        go: () => this.go(i), label: 'Show photo ' + (i + 1) + ' of ' + n, current: i === idx ? 'true' : undefined,
+        dotW: i === idx ? '20px' : '6px', dotBg: i === idx ? '#F0A93A' : 'rgba(251,247,241,0.45)'
+      })),
+      trackX: (-idx * 100) + '%',
+      prev: () => this.go(idx - 1), next: () => this.go(idx + 1),
+      togglePlay: () => this.setState(x => ({ playing: !x.playing })),
+      playLabel: playing ? 'Pause slideshow' : 'Play slideshow',
+      live: playing ? 'off' : 'polite',
+      hoverOn: () => this.setState({ hover: true }), hoverOff: () => this.setState({ hover: false }),
+      nominateHref: 'nominate-now',
+      nominateLabel: s === 'open' ? 'Nominate now' : s === 'upcoming' ? 'Nominations opening soon' : 'Nominations closed',
+      ctaText: s === 'open' ? 'Tell us about a woman leader who deserves recognition.' : 'Nominations are closed. Tell us about a woman leader who deserves recognition when the next cycle opens.',
+      faqs: [
+        { q: 'Who can be nominated?', a: 'Any woman entrepreneur, founder, executive, creator, or community leader working in Canada is eligible. Nominations are open nationwide and self-nominations are welcome.' },
+        { q: 'How are winners selected?', a: 'Expert judges from across Canada evaluate nominees against clear criteria including impact, innovation, leadership, and community contribution. The process is transparent and rigorous.' },
+        { q: 'Can I attend the gala?', a: 'As this is a virtual gala, you can attend the awards ceremony from anywhere. We are currently building a waitlist for early access and event updates.' },
+        { q: 'Is this awards program only for Canada?', a: 'The inaugural year focuses on Canadian women leaders. Global nominations may be considered in future years.' },
+        { q: 'How much does it cost to nominate?', a: 'The nomination process is free and open to all, ensuring merit-based recognition.' },
+        { q: 'Who qualifies to nominate?', a: "Anyone can nominate a woman leader they admire. You don't need to be affiliated with an organization or know the nominee personally. Self-nominations are equally welcome and encouraged." },
+        { q: "What's the nomination deadline?", a: 'The nomination deadline has passed. All submissions are now locked, and the verification process has begun.' },
+        { q: 'How does judging actually work?', a: 'Expert judges from across Canada evaluate each nominee using transparent criteria including impact, innovation, leadership, and community contribution. Every submission receives rigorous review.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
