@@ -964,13 +964,13 @@ a:hover{color:#B31E24}
 
 <sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}">
   <section data-screen-label="Hero" style="background:#17150F;color:#fff">
-    <div style="max-width:1240px;margin:0 auto;padding:80px 20px 48px;display:flex;flex-direction:column;gap:40px">
+    <div style="max-width:1240px;margin:0 auto;padding:64px 20px 40px;display:flex;flex-direction:column;gap:40px">
       <sc-for list="{{ slides }}" as="s" hint-placeholder-count="1">
-        <div style="display:{{ s.disp }};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:560px">
-          <div style="display:flex;flex-direction:column;gap:20px;align-items:flex-start">
-            <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E3DACA;display:flex;gap:10px;flex-wrap:wrap">{{ s.e1 }}<span style="color:#E8C877">|</span>{{ s.e2 }}<span style="color:#E8C877">|</span>{{ s.e3 }}</span>
-            <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.08;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">{{ s.t1 }} <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">{{ s.em }}</em> {{ s.t2 }}</h1>
-            <p style="margin:0;font-family:Lora,Georgia,serif;font-size:19px;line-height:1.6;color:#E3DACA;max-width:560px">{{ s.x }}</p>
+        <div style="display:{{ s.disp }};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:470px">
+          <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+            <span style="font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#E3DACA;display:flex;gap:10px;flex-wrap:wrap">{{ s.e1 }}<span style="color:#E8C877">|</span>{{ s.e2 }}<span style="color:#E8C877">|</span>{{ s.e3 }}</span>
+            <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(32px,3.3vw,46px);line-height:1.12;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">{{ s.t1 }} <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">{{ s.em }}</em> {{ s.t2 }}</h1>
+            <p style="margin:0;font-family:Lora,Georgia,serif;font-size:17px;line-height:1.6;color:#E3DACA;max-width:500px">{{ s.x }}</p>
             <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
               <a href="{{ s.h1 }}" onClick="{{ s.o1 }}" style="background:#B31E24;color:#fff;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#ED3237;color:#fff">{{ s.c1 }}</a>
               <a href="{{ s.h2 }}" onClick="{{ s.o2 }}" style="border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:16px;padding:13px 22px;border-radius:4px" style-hover="border-color:#fff;color:#fff">{{ s.c2 }}</a>
@@ -978,7 +978,7 @@ a:hover{color:#B31E24}
           </div>
           <sc-if value="{{ s.isStack }}" hint-placeholder-val="{{ false }}">{{ s.stack }}</sc-if>
           <sc-if value="{{ s.isCover }}" hint-placeholder-val="{{ false }}">
-            <a href="{{ s.h1 }}" style="justify-self:center;display:block;width:min(100%,380px);aspect-ratio:3/4;border-radius:4px;overflow:hidden;background:#2a2620;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(-2deg)" style-hover="transform:rotate(0deg)"><img src="{{ s.img }}" alt="{{ s.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
+            <a href="{{ s.h1 }}" style="justify-self:center;display:block;width:min(100%,320px);aspect-ratio:3/4;border-radius:4px;overflow:hidden;background:#2a2620;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(-2deg)" style-hover="transform:rotate(0deg)"><img src="{{ s.img }}" alt="{{ s.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
           </sc-if>
           <sc-if value="{{ s.isPhoto }}" hint-placeholder-val="{{ true }}">
             <div style="aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#2a2620;box-shadow:0 24px 60px rgba(0,0,0,.35)"><img src="{{ s.img }}" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
