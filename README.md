@@ -6,7 +6,7 @@ The three She & Success websites, on the same stack as CanadianSME, each with it
 | Folder | What it is | Will run at |
 | --- | --- | --- |
 | `apps/web` | Magazine website, Next.js 15 — the SmartMag design of the WordPress site | `sheandsuccess.ca` |
-| `apps/awards` | Awards website, Next.js 15 — same design as the current site (moved here from the `sheandsuccessawards` repo) | `sheandsuccessawards.ca` |
+| `apps/awards` | Awards website, Next.js 15 — the new design from `apps/awards/design-src` (converted with `pnpm --filter @sheandsuccess/awards design:convert`); page text and pictures live in the design files, forms go to the CMS Inbox | `sheandsuccessawards.ca` |
 | `apps/foundation` | Foundation website, Next.js 15 — same design as the current site (moved here from the `sheandsuccessfoundation` repo) | `sheandsuccessfoundation.ca` |
 | `apps/cms` | **The one CMS** for all three (Payload 3), login required | `cms.sheandsuccess.ca` |
 | `packages/shared` | Data contracts (`site.ts` magazine, `awards.ts`, `foundation.ts`), URL shapes, form types | — |
