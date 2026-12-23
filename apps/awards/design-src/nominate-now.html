@@ -1,155 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-CA">
 <head>
 <meta charset="utf-8">
+<title>2027 Nomination Information | She &amp; Success Business Awards</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
+<meta name="description" content="How nominations will work for the 2027 She &amp; Success Business Awards, with an interest form.">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<x-dc>
-<helmet>
-<title>Nominate Now | She &amp; Success Business Awards</title>
-<meta name="description" content="Nominate a woman leader for the She &amp; Success Business Awards. Nominations are free and merit based. See the current nomination status and how the process works.">
-<meta property="og:title" content="Nominate Now | She &amp; Success Business Awards">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://sheandsuccessawards.ca/nominate-now">
-<link rel="icon" type="image/png" href="assets/brand/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
-<script src="site-config.js"></script>
-<style>
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:#FBF7F1;color:#1F1418;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:#A81F29}
-a:hover{color:#7A141C}
-:focus-visible{outline:3px solid #F0A93A;outline-offset:3px}
-img{max-width:100%}
-summary::-webkit-details-marker{display:none}
-details[open] .ss-plus{transform:rotate(45deg)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
-</helmet>
-<dc-import name="SiteHeader" current="" hint-size="100%,85px"></dc-import>
-<main id="main" tabindex="-1" style="outline:none">
-
-<section aria-labelledby="hero-title" style="background:#1F1418;color:#FBF7F1">
-  <div style="max-width:1320px;margin:0 auto;padding:clamp(48px,8vw,104px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,6vw,80px);align-items:center">
-    <div style="display:flex;flex-direction:column;gap:24px">
-      <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.16em;text-transform:uppercase;color:#F0A93A">Nominate</p>
-      <h1 id="hero-title" style="margin:0;font:500 clamp(34px,4.2vw,54px)/1 'Cormorant Garamond',serif;text-wrap:balance">Nominate a woman who inspires success</h1>
-      <p style="margin:0;max-width:560px;font-size:18px;line-height:1.65;color:#E4D8D0">Recognize the entrepreneurs, founders, and leaders transforming Canada through innovation and impact. Every nomination celebrates the women building the future.</p>
-      <div role="status" style="display:flex;flex-direction:column;gap:8px;padding:20px 22px;border:1px solid {{ statusBorder }};background:rgba(251,247,241,0.05);border-radius:2px;max-width:560px">
-        <p style="margin:0;font:600 13px/1 'Hanken Grotesk',sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:{{ statusBorder }}">Nomination status</p>
-        <p style="margin:0;font:500 28px/1.15 'Cormorant Garamond',serif">{{ statusTitle }}</p>
-        <p style="margin:0;font-size:16px;line-height:1.55;color:#E4D8D0">{{ statusText }}</p>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <sc-if value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
-          <a href="{{ formUrl }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#F0A93A;color:#1F1418;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#F6BF67;color:#1F1418">Open the nomination form<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"> (opens in a new tab)</span></a>
-        </sc-if>
-        <sc-if value="{{ notOpen }}" hint-placeholder-val="{{ true }}">
-          <a href="#updates" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#F0A93A;color:#1F1418;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#F6BF67;color:#1F1418">Get notified when nominations open</a>
-        </sc-if>
-        <a href="about" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border:1px solid rgba(251,247,241,0.55);color:#FBF7F1;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="border-color:#F0A93A;color:#F0A93A">Learn about the awards</a>
-      </div>
-    </div>
-    <img src="assets/img/home-step1.jpeg" alt="" width="800" height="600" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
-  </div>
-</section>
-
-<section aria-labelledby="who-title" style="background:#FBF7F1">
-  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
-    <img src="assets/img/nominate-who.jpeg" alt="" width="800" height="600" loading="lazy" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
-    <div style="display:flex;flex-direction:column;gap:20px">
-      <h2 id="who-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif">Who can be nominated</h2>
-      <p style="margin:0;font-size:18px;line-height:1.7;color:#5E4F52">Women entrepreneurs, founders, co-founders, and business leaders at any stage. Startups, small businesses, and growing enterprises all qualify. Nominations come from anyone, including the nominee herself.</p>
-      <a href="categories" style="width:fit-content;display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:1px solid #1F1418;color:#1F1418;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#1F1418;color:#FBF7F1">See the 10 categories</a>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="how-title" style="background:#F1E8DA">
-  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
-    <div style="display:flex;flex-direction:column;gap:28px">
-      <h2 id="how-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif">How nominations work</h2>
-      <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:24px">
-        <li style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding-bottom:24px;border-bottom:1px solid #D9C9B2"><span aria-hidden="true" style="font:500 40px/1 'Cormorant Garamond',serif;color:#A81F29">1</span><div><h3 style="margin:0 0 8px;font:500 26px/1.15 'Cormorant Garamond',serif">Submit your nomination</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#5E4F52">Fill out the online form with nominee details and your story of why she deserves recognition.</p></div></li>
-        <li style="display:grid;grid-template-columns:48px 1fr;gap:16px"><span aria-hidden="true" style="font:500 40px/1 'Cormorant Garamond',serif;color:#A81F29">2</span><div><h3 style="margin:0 0 8px;font:500 26px/1.15 'Cormorant Garamond',serif">Our jury reviews</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#5E4F52">A panel of respected leaders evaluates each nomination against clear criteria and impact measures.</p><a href="judging-panel" style="display:inline-block;margin-top:10px;font-weight:600">Meet the judging panel →</a></div></li>
-      </ol>
-    </div>
-    <img src="assets/img/nominate-steps.jpeg" alt="" width="800" height="600" loading="lazy" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 15%;display:block;border-radius:2px">
-  </div>
-</section>
-
-<section aria-labelledby="faq-title" style="background:#FBF7F1">
-  <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(16px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px">
-    <div style="display:flex;flex-direction:column;gap:18px;align-self:start">
-      <h2 id="faq-title" style="margin:0;font:500 clamp(28px,3vw,40px)/1.05 'Cormorant Garamond',serif">Questions</h2>
-      <p style="margin:0;font-size:18px;line-height:1.65;color:#5E4F52">Find answers about the nomination process and eligibility requirements.</p>
-      <div style="margin-top:20px;padding-top:24px;border-top:1px solid #E3D7C6;display:flex;flex-direction:column;gap:10px">
-        <h3 style="margin:0;font:500 26px/1.15 'Cormorant Garamond',serif">Need more help?</h3>
-        <p style="margin:0;font-size:16px;color:#5E4F52">Reach out to our team for support.</p>
-        <a href="contact" style="width:fit-content;font:600 16px/1 'Hanken Grotesk',sans-serif;padding:8px 0">Contact →</a>
-      </div>
-    </div>
-    <div style="border-top:1px solid #1F1418">
-      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="10">
-        <details style="border-bottom:1px solid #D9C9B2">
-          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:500 23px/1.25 'Cormorant Garamond',serif">{{ f.q }}<span class="ss-plus" aria-hidden="true" style="font:300 28px/1 'Hanken Grotesk',sans-serif;color:#A81F29;transition:transform .2s;flex-shrink:0">+</span></summary>
-          <p style="margin:0;padding:0 0 24px;font-size:17px;line-height:1.65;color:#5E4F52;max-width:680px">{{ f.a }}</p>
-        </details>
-      </sc-for>
-    </div>
-  </div>
-</section>
-
-<section id="updates" aria-labelledby="cta-title" style="background:#A81F29;color:#FFFFFF">
-  <div style="max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(16px,4vw,40px);display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center">
-    <div style="display:flex;flex-direction:column;gap:14px;max-width:680px">
-      <h2 id="cta-title" style="margin:0;font:500 clamp(30px,3.2vw,42px)/1.02 'Cormorant Garamond',serif">Help us celebrate Canada's women leaders</h2>
-      <p style="margin:0;font-size:18px;line-height:1.6">Every nomination amplifies the voices and achievements of women building the future. Make it count. Sign up for updates in the footer below to hear when the next nomination window is announced.</p>
-    </div>
-    <div style="display:flex;flex-wrap:wrap;gap:12px">
-      <a href="#nl-email" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#FFFFFF;color:#A81F29;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#FBF7F1;color:#7A141C">Sign up for updates</a>
-      <a href="about" style="display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border:1px solid #FFFFFF;color:#FFFFFF;text-decoration:none;font:600 16px/1 'Hanken Grotesk',sans-serif;border-radius:2px" style-hover="background:#FFFFFF;color:#A81F29">Learn more</a>
-    </div>
-  </div>
-</section>
-
+<a class="skip" href="#main">Skip to main content</a>
+<header class="hd"><div class="hd-in">
+<a class="logo" href="index.html" aria-label="She &amp; Success Business Awards — home"><img src="img/logo.png" alt=""></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Primary"><a href="finalists.html">Finalists</a><a href="about.html">About</a><a href="categories.html">Categories</a><a href="judging-panel.html">Judging panel</a><a href="sponsors-partners.html">Partners</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a><a class="btn sm" href="winners.html">Meet the 2026 Winners</a></nav>
+</div></header>
+<main id="main">
+<section class="ink"><div class="w two hero "><div class="st-c"><p class="eb">Nomination information · 2027</p><h1>Nominate a woman for the 2027 awards</h1><p class="lead">A new year. A new national search. Nominations for 2027 are not open yet — register your interest and we will email you the moment they are.</p><div class="ns"><p class="eb s">Nomination status</p><p class="h3">2027 dates not yet announced</p><p>The 2026 awards have concluded and winners were celebrated on November 27, 2026. Dates for 2027 nominations will be announced soon.</p></div><div class="btns"><a class="btn " href="#interest">Register nomination interest</a><a class="btn gh" href="winners.html">Meet the 2026 winners</a></div></div><img src="img/nominate-who.jpg" alt="" class="r43"></div></section><section><div class="w"><div class="hdg"><p class="eb">How nominating will work</p><h2>Three short stages</h2><p class="pills"><span>Free nomination</span><span>Approximately 8–10 minutes</span><span>Save and continue later</span></p></div><ol class="stg"><li><span>1</span><h3>Nominee and category</h3><p>Name, business or organization, province, award category, and whether this is a self-nomination.</p></li><li><span>2</span><h3>Her story and impact</h3><p>Leadership, measurable impact, innovation, community contribution and supporting links.</p></li><li><span>3</span><h3>Review and submit</h3><p>Optional photo or media, the confirmations below, a final review, and an emailed confirmation receipt.</p></li></ol><div class="card conf"><h3>Before you submit, you will be asked to confirm</h3><ul><li><strong>Nominee contact:</strong> the nominee may be contacted by the She &amp; Success Business Awards team about this nomination.</li><li><strong>Accuracy:</strong> the information provided is true and accurate to the best of your knowledge.</li><li><strong>Privacy:</strong> you have read the <a href="privacy.html">privacy policy</a> and consent to the information being used to administer the awards.</li><li><strong>Media and content:</strong> you have the right to share any photos, logos or content you upload, and they may be used to recognize the nominee if she becomes a finalist or winner.</li></ul><p class="sm">Judging is independent and every nomination is assessed against the same criteria. <a href="judging-panel.html">How judging works</a>.</p></div></div></section><section class="sand" id="interest"><div class="w two"><div class="st-c"><h2>Be first to hear when 2027 nominations open</h2><p class="mut">We will email you once — when the 2027 nomination window and categories are confirmed. You can also choose to hear about judging, partnerships and media.</p><a class="arr" href="faq.html#nominations" >Nomination FAQs <span aria-hidden="true">→</span></a></div><form class="card g2" data-form novalidate aria-label="2027 Awards updates sign-up"><div class=""><label for="in-name">First name <i>(optional)</i></label><input id="in-name" type="text" autocomplete="given-name" ></div><div class=""><label for="in-email">Email <b>*</b></label><input id="in-email" type="email" autocomplete="email" required></div><fieldset class="full" data-need><legend>Keep me updated about <b>*</b></legend><div class="chips"><label><input type="checkbox" id="in-0" value="Nominations" checked>Nominations</label><label><input type="checkbox" id="in-1" value="Judging opportunities">Judging opportunities</label><label><input type="checkbox" id="in-2" value="Partnerships">Partnerships</label><label><input type="checkbox" id="in-3" value="Media">Media</label><label><input type="checkbox" id="in-4" value="General updates">General updates</label></div></fieldset><label class="ck full"><input id="in-ok" type="checkbox" required><span>I agree to receive email updates about the 2027 She &amp; Success Business Awards. I can unsubscribe at any time. See our <a href="privacy.html">privacy policy</a>. <b>*</b></span></label><div class="full"><button class="btn dk">Get 2027 updates</button><p class="st" role="status"></p></div></form></div></section>
 </main>
-<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
-</x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  renderVals() {
-    const c = window.SS_CONFIG || {};
-    const s = c.nominationStatus || 'closed';
-    const map = {
-      open: ['Nominations are open', 'Nominations are free and merit based. The form opens in a new tab on our nomination partner site.', '#7FD18B'],
-      upcoming: ['Nominations open soon', 'The next nomination window has not opened yet. Sign up for updates to hear when it does.', '#F0A93A'],
-      closed: ['Nominations are closed', 'The 2026 nomination deadline (September 30, 2026) has passed. All submissions are locked. Dates for the next cycle have not yet been published.', '#F0A93A']
-    };
-    const m = map[s] || map.closed;
-    return {
-      isOpen: s === 'open', notOpen: s !== 'open', formUrl: c.nominationFormUrl,
-      statusTitle: m[0], statusText: m[1], statusBorder: m[2],
-      faqs: [
-        { q: 'Who can nominate?', a: 'Anyone can nominate. Colleagues, friends, family, business partners, or community members can put forward a woman entrepreneur they believe deserves recognition. Self-nominations are welcome too.' },
-        { q: 'Is self-nomination allowed?', a: 'Yes. We encourage women entrepreneurs to nominate themselves. Your story matters, and you know your impact best.' },
-        { q: 'Is there a nomination fee?', a: 'No. Nominations are completely free. We believe recognition should be accessible to all.' },
-        { q: 'How are winners selected?', a: 'Our judging panel reviews all nominations against clear criteria including innovation, leadership, community impact, and business growth. Finalists are announced before the awards gala.' },
-        { q: 'What are the award categories?', a: 'We recognize excellence across ten categories. See the Categories page for the full list and descriptions.' },
-        { q: 'When is the nomination deadline?', a: 'The nomination deadline has passed. All submissions are now locked, and the verification process has begun.' },
-        { q: 'Can I nominate someone outside Canada?', a: 'Our primary focus is celebrating Canadian women entrepreneurs. Global nominations may be considered if the nominee has significant Canadian business operations.' },
-        { q: 'What information do I need to nominate?', a: "You'll provide the nominee's name, business details, location, and a description of their achievements and impact. You'll also confirm your own contact information." },
-        { q: 'How will I know if my nomination was received?', a: "You'll receive a confirmation email after submitting your nomination. Keep this for your records." },
-        { q: 'Can I nominate multiple people?', a: "Yes. Submit a separate nomination for each person you'd like to recognize." }
-      ]
-    };
-  }
-}
-</script>
+<section class="sand soc"><div class="w two">
+<div><p class="eb">Community</p><h2>Follow the She &amp; Success journey</h2><p class="mut">Meet the women, revisit the inaugural celebration, and follow the stories shaping the next awards year.</p></div>
+<ul class="socs"><li><a href="https://www.instagram.com/sheandsuccess_businessmagazine/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="7" r="1.3"/></svg>Instagram</a></li><li><a href="https://linkedin.com/company/she-and-success-business-magazine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 3h18v18H3zM6 10v8h2.6v-8zM7.3 6a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM10.6 10v8h2.6v-4.3c0-2 2.6-2.2 2.6 0V18h2.6v-5c0-3.9-4-3.8-5.2-1.8V10z" fill-rule="evenodd"/></svg>LinkedIn</a></li><li><a href="https://www.facebook.com/sheandsuccessbusinessmagazine/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.900V12h2.500V9.800c0-2.500 1.500-3.900 3.800-3.900 1.100 0 2.200.2 2.200.2v2.500h-1.200c-1.200 0-1.600.8-1.600 1.500V12h2.700l-.4 2.900h-2.300v7A10 10 0 0022 12z"/></svg>Facebook</a></li><li><a href="https://x.com/shesuccessmag" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M17.500 3h3.200l-7 8 8.300 10h-6.500l-5-6.300L4.700 21H1.500l7.500-8.600L1 3h6.600l4.600 5.900zm-1.100 16h1.700L6.700 4.800H4.800z"/></svg>X</a></li></ul>
+</div></section>
+<footer class="ink"><div class="w ft">
+<div class="ft-b"><a class="logo" href="index.html" aria-label="She &amp; Success Business Awards — home"><img src="img/logo.png" alt=""></a>
+<h2>Stay close to the stories shaping what comes next</h2>
+<p>Receive winner features, founder stories, partnership opportunities and 2027 She &amp; Success Business Awards updates.</p>
+<form class="nl" data-form novalidate id="newsletter"><div class="row"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" placeholder="Email address" autocomplete="email" required><button class="btn">Subscribe</button></div>
+<label class="ck"><input id="nl-ok" type="checkbox" required><span>I agree to receive email updates from She &amp; Success Business Awards. We respect your inbox. Unsubscribe anytime.</span></label><p class="st" role="status"></p></form></div>
+<nav aria-label="The 2026 awards"><h2>The 2026 awards</h2><a href="winners.html">2026 Winners</a><a href="finalists.html">2026 Finalists</a><a href="index.html#celebration">Watch the celebration</a><a href="categories.html">Categories</a><a href="judging-panel.html">Judging panel</a></nav>
+<nav aria-label="Looking ahead"><h2>Looking ahead</h2><a href="nominate-now.html">2027 Nomination Updates</a><a href="sponsors-partners.html">2027 Partnership Opportunities</a><a href="https://docsend.com/v/yzwq9/sheandsuccess-media-kit" target="_blank" rel="noopener">Media kit <small>(opens DocSend)</small></a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</div><div class="w ft-e"><div><a href="https://www.instagram.com/sheandsuccess_businessmagazine/" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/company/she-and-success-business-magazine" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/sheandsuccessbusinessmagazine/" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/shesuccessmag" target="_blank" rel="noopener">X</a></div><div><span>© 2026 Cmarketing Inc</span><a href="privacy.html">Privacy policy</a><a href="terms-of-service.html">Terms of service</a><button type="button" data-ck>Cookie settings</button></div></div></footer>
+<dialog id="ck" aria-labelledby="ck-t"><h2 id="ck-t">Cookie settings</h2><p>This site stores only your cookie preference in your browser. Analytics are not active; if they are introduced, they stay off until you allow them.</p><label class="ck"><input id="ck-an" type="checkbox"><span>Allow analytics if introduced</span></label><div class="btns"><button class="btn dk" id="ck-save" type="button">Save</button><button class="btn ol" id="ck-no" type="button">Cancel</button></div></dialog>
+<script src="site.js"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
-import Categories from '@/design/generated/Categories'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Categories')
+export const metadata = pageMeta('/categories')
 
 export default function Page() {
-  return <Categories />
+  return <DesignPage route="/categories" />
 }

@@ -1,8 +1,8 @@
-import Home from '@/design/generated/Home'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Home')
+export const metadata = pageMeta('/')
 
 export default function Page() {
-  return <Home />
+  return <DesignPage route="/" />
 }

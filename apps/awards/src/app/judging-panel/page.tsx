@@ -1,8 +1,8 @@
-import Judging from '@/design/generated/Judging'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Judging')
+export const metadata = pageMeta('/judging-panel')
 
 export default function Page() {
-  return <Judging />
+  return <DesignPage route="/judging-panel" />
 }

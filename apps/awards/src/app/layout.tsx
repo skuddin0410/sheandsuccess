@@ -1,23 +1,23 @@
 import type { Metadata, Viewport } from 'next'
-import Script from 'next/script'
 import type { ReactNode } from 'react'
 
 import { NOINDEX, SITE_NAME, SITE_URL } from '@/lib/seo'
-import { Footer, Header } from '@/design/Chrome'
+import Behaviour from '@/design/Behaviour'
 
 import '@/design/fonts.css'
-import '@/design/generated/design.css'
+import '@/design/generated/site.css'
+import '@/design/extra.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
   description: 'The She & Success Business Awards celebrate women entrepreneurs, leaders, and innovators across Canada.',
-  icons: { icon: '/assets/brand/logo.png' },
+  icons: { icon: '/img/logo.png' },
   robots: NOINDEX ? { index: false, follow: false } : { index: true, follow: true, 'max-image-preview': 'large' },
   ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION.split(',').map((v) => v.trim()) } } : {}),
 }
 
-export const viewport: Viewport = { themeColor: '#1F1418', width: 'device-width', initialScale: 1 }
+export const viewport: Viewport = { themeColor: '#1C1316', width: 'device-width', initialScale: 1 }
 
 const GA_ID = (process.env.GA_ID || '').trim()
 
@@ -36,22 +36,15 @@ const org = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en-CA">
       <head>
         <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
       </head>
       <body>
-        <Header />
         {children}
-        <Footer />
-        {GA_ID && !NOINDEX ? (
-          <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="lazyOnload" />
-            <Script id="ga4" strategy="lazyOnload">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');`}</Script>
-          </>
-        ) : null}
+        <Behaviour gaId={GA_ID && !NOINDEX ? GA_ID : ''} />
       </body>
     </html>
   )
