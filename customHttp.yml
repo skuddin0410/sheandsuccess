@@ -27,3 +27,21 @@ applications:
         headers:
           - key: 'Cache-Control'
             value: 'public, max-age=31536000, immutable'
+  # Awards website: pictures, fonts and the sponsorship deck in apps/awards/public/assets: 30 days in the browser.
+  - appRoot: apps/awards
+    customHeaders:
+      - pattern: '/assets/**/*'
+        headers:
+          - key: 'Cache-Control'
+            value: 'public, max-age=2592000, stale-while-revalidate=86400'
+      - pattern: '/_next/static/**/*'
+        headers:
+          - key: 'Cache-Control'
+            value: 'public, max-age=31536000, immutable'
+  # Foundation website (Amplify needs an entry for every app in this repository).
+  - appRoot: apps/foundation
+    customHeaders:
+      - pattern: '/_next/static/**/*'
+        headers:
+          - key: 'Cache-Control'
+            value: 'public, max-age=31536000, immutable'
