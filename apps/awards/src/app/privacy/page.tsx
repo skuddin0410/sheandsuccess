@@ -1,8 +1,8 @@
-import Privacy from '@/design/generated/Privacy'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Privacy')
+export const metadata = pageMeta('/privacy')
 
 export default function Page() {
-  return <Privacy />
+  return <DesignPage route="/privacy" />
 }

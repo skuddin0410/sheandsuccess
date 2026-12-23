@@ -1,8 +1,6 @@
 import { NextResponse } from 'next/server'
 
-import { SS_CONFIG } from '@/design/config'
-
-/** A stable address for the sponsorship deck: sends the visitor to the current PDF. */
+/** A stable address for the sponsorship deck PDF. */
 export async function GET(req: Request) {
-  return NextResponse.redirect(new URL(SS_CONFIG.sponsorshipDeck, req.url), 307)
+  return NextResponse.redirect(new URL('/assets/docs/she-and-success-sponsorship-deck-2026.pdf', req.url), 307)
 }

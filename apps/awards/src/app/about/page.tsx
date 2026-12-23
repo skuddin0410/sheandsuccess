@@ -1,8 +1,8 @@
-import About from '@/design/generated/About'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('About')
+export const metadata = pageMeta('/about')
 
 export default function Page() {
-  return <About />
+  return <DesignPage route="/about" />
 }

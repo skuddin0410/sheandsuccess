@@ -1,8 +1,8 @@
-import Sponsorship from '@/design/generated/Sponsorship'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Sponsorship')
+export const metadata = pageMeta('/sponsors-partners')
 
 export default function Page() {
-  return <Sponsorship />
+  return <DesignPage route="/sponsors-partners" />
 }

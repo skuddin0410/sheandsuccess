@@ -1,8 +1,8 @@
-import Contact from '@/design/generated/Contact'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Contact')
+export const metadata = pageMeta('/contact')
 
 export default function Page() {
-  return <Contact />
+  return <DesignPage route="/contact" />
 }

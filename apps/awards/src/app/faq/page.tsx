@@ -1,8 +1,8 @@
-import Faq from '@/design/generated/Faq'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Faq')
+export const metadata = pageMeta('/faq')
 
 export default function Page() {
-  return <Faq />
+  return <DesignPage route="/faq" />
 }

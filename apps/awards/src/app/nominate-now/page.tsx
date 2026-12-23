@@ -1,8 +1,8 @@
-import Nominate from '@/design/generated/Nominate'
+import DesignPage from '@/design/DesignPage'
 import { pageMeta } from '@/lib/seo'
 
-export const metadata = pageMeta('Nominate')
+export const metadata = pageMeta('/nominate-now')
 
 export default function Page() {
-  return <Nominate />
+  return <DesignPage route="/nominate-now" />
 }
