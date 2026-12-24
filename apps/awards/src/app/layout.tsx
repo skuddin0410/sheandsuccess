@@ -7,6 +7,8 @@ import Behaviour from '@/design/Behaviour'
 import '@/design/fonts.css'
 import '@/design/generated/site.css'
 import '@/design/extra.css'
+import '@/design/herocard.css'
+import '@/design/awards-hero.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

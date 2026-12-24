@@ -38,6 +38,8 @@ export type Boot = {
   today: string
   issue: IndexData['issue']
   issues?: IndexData['issues']
+  /** The first four issues (oldest first), for the home page hero card. */
+  firstIssues?: IndexData['issues']
   posts: BootPost[]
   query?: string
   provKey?: string

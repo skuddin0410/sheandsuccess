@@ -6,6 +6,8 @@
 import fs from 'fs'
 import path from 'path'
 
+import { header, hero } from './hero.mjs'
+
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const SRC = path.join(ROOT, 'design-src')
 const OUT = path.join(ROOT, 'src/design/generated')
@@ -39,6 +41,16 @@ for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.html')).sort()) {
   for (const [a, b] of PATCHES[name] || []) {
     if (!body.includes(a)) throw new Error(`Patch text not found in ${f}: ${a.slice(0, 60)}`)
     body = body.split(a).join(b)
+  }
+  // New header (all pages) and hero card (home page) from the "She & Success Websites" design PDF.
+  const hs = body.indexOf('<header'), he = body.indexOf('</header>')
+  if (hs < 0 || he < 0) throw new Error('No header in ' + f)
+  body = body.slice(0, hs) + header(route(name)) + body.slice(he + '</header>'.length)
+  if (name === 'index') {
+    const ms = body.indexOf('<section', body.indexOf('<main'))
+    const me = body.indexOf('</section>', ms) + '</section>'.length
+    if (!body.slice(ms, me).includes('class="sl"')) throw new Error('Home hero not found')
+    body = body.slice(0, ms) + hero() + body.slice(me)
   }
   body = body
     .replace(/\b(href|src)="index\.html(#[^"]*)?"/g, (_, a, h) => `${a}="/${h || ''}"`)

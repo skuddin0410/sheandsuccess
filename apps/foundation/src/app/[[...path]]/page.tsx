@@ -4,6 +4,7 @@ import Script from 'next/script'
 
 import { getPage } from '@/lib/cms'
 import { meta } from '@/lib/seo'
+import { HERO } from '@/ui/hero'
 
 export const dynamic = 'force-dynamic'
 
@@ -20,6 +21,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return meta({ title: p.seo.title || p.title, description: p.seo.description, image: p.seo.image, path, isHome: path === '/' })
 }
 
+/** Home page: the new hero card (design PDF) takes the place of the CMS's top section; the rest stays as it is. */
+function homeHtml(sections: string[]) {
+  const rest = sections.filter((h, i) => !(i === 0 && h.includes('section_header36')))
+  return HERO + rest.join('')
+}
+
 /** Every page of the site: its sections, exactly as designed, filled from the CMS. */
 export default async function Page({ params }: Props) {
   const path = await pathOf(params)
@@ -27,7 +34,7 @@ export default async function Page({ params }: Props) {
   if (!p) notFound()
   return (
     <>
-      <main className="main-wrapper" dangerouslySetInnerHTML={{ __html: p.sections.join('') }} />
+      <main className="main-wrapper" dangerouslySetInnerHTML={{ __html: path === '/' ? homeHtml(p.sections) : p.sections.join('') }} />
       {p.fillout ? <Script src="https://server.fillout.com/embed/v1/" strategy="afterInteractive" /> : null}
     </>
   )

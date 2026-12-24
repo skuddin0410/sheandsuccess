@@ -7,6 +7,7 @@ import { NOINDEX, SITE_URL } from '@/lib/seo'
 import Behaviour from '@/ui/Behaviour'
 import Raw from '@/ui/Raw'
 import { globalStyles } from '@/ui/globalStyles'
+import { HEADER } from '@/ui/hero'
 
 export const dynamic = 'force-dynamic'
 
@@ -41,11 +42,14 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <style dangerouslySetInnerHTML={{ __html: '*{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-o-font-smoothing:antialiased}' }} />
         {/* eslint-disable-next-line @next/next/no-css-tags */}
         <link href="/css/extra.css" rel="stylesheet" type="text/css" />
+        {/* eslint-disable-next-line @next/next/no-css-tags */}
+        <link href="/css/herocard.css" rel="stylesheet" type="text/css" />
       </head>
       <body>
         <div className="page-wrapper">
           <Raw html={globalStyles} />
-          <Raw html={chrome.header} />
+          {/* New header from the design PDF (the CMS header menu is no longer shown). */}
+          <Raw html={HEADER} />
           {children}
           <Raw html={chrome.footer} />
         </div>
