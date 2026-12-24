@@ -39,7 +39,7 @@ a:hover{color:#B31E24}
 </helmet>
 <div style="min-height:100vh;display:flex;flex-direction:column">
 
-<div style="background:#17150F;color:#E3DACA;font-size:16px">
+<div class="mag-topbar" style="background:#17150F;color:#E3DACA;font-size:16px">
   <div style="max-width:1240px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
     <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span style="font-weight:600;color:#fff">Friday, December 4, 2026</span><span>Empowering business through women entrepreneurs.</span></div>
     <div style="display:flex;gap:16px;align-items:center">
@@ -50,35 +50,29 @@ a:hover{color:#B31E24}
     </div>
   </div>
 </div>
-<header style="position:sticky;top:0;z-index:20;background:#FCF8EF;border-bottom:1px solid #E3DACA">
-  <div style="max-width:1240px;margin:0 auto;padding:0 20px;display:flex;align-items:stretch;gap:32px;min-height:96px">
-    <a href="#" onClick="{{ goHome }}" style="display:flex;align-items:center;flex:none;padding:10px 0"><img src="assets/logo.png" alt="She &amp; Success Magazine" style="height:74px;width:auto;display:block"></a>
-    <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
-      <nav aria-label="Primary" data-navmenu="1" style="display:flex;align-items:stretch;justify-content:flex-end;gap:2px;flex:1;min-width:0;margin-right:4px">
-        <sc-for list="{{ navTop }}" as="n" hint-placeholder-count="5">
-          <div style="position:relative;display:flex">
-            <button onClick="{{ n.onClick }}" aria-expanded="{{ n.expanded }}" aria-haspopup="{{ n.popup }}" style="display:inline-flex;align-items:center;gap:6px;border:0;border-bottom:3px solid {{ n.bd }};border-top:3px solid transparent;background:{{ n.bg }};color:{{ n.fg }};font:inherit;font-size:16px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;padding:0 9px;cursor:pointer;white-space:nowrap" style-hover="color:#B31E24">{{ n.label }}<sc-if value="{{ n.hasMenu }}" hint-placeholder-val="{{ false }}"><svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true" style="flex:none"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if></button>
-            <sc-if value="{{ n.open }}" hint-placeholder-val="{{ false }}">
-              <div role="menu" style="position:absolute;top:100%;left:0;width:{{ n.w }};background:#FCF8EF;border:1px solid #E3DACA;border-top:3px solid #ED3237;box-shadow:0 18px 44px rgba(23,21,15,.22);padding:8px;display:grid;grid-template-columns:{{ n.cols }};z-index:30">
-                <sc-for list="{{ n.items }}" as="m" hint-placeholder-count="4">
-                  <button role="menuitem" onClick="{{ m.onClick }}" style="text-align:left;border:0;background:transparent;font:inherit;font-size:16px;font-weight:500;color:#17150F;padding:10px 12px;border-radius:2px;cursor:pointer;display:flex;flex-direction:column;gap:2px" style-hover="background:#F2EADA;color:#B31E24">{{ m.label }}<span style="font-size:16px;font-weight:400;color:#6E675C">{{ m.sub }}</span></button>
-                </sc-for>
-              </div>
-            </sc-if>
-          </div>
-        </sc-for>
-      </nav>
-      <div style="display:flex;gap:10px;align-items:center;flex:none;padding-left:24px;border-left:1px solid #E3DACA;margin:22px 0">
-        <button onClick="{{ toggleSearch }}" aria-label="Search" aria-expanded="{{ searchExpanded }}" style="width:40px;height:40px;border-radius:50%;border:1px solid #E3DACA;background:transparent;color:#17150F;display:flex;align-items:center;justify-content:center;cursor:pointer" style-hover="border-color:#17150F"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="m13 13 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button>
-        <a href="#newsletter" onClick="{{ toNewsletter }}" style="height:40px;display:flex;align-items:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;padding:0 16px;border-radius:4px;white-space:nowrap" style-hover="background:#17150F;color:#FCF8EF">Subscribe free</a>
-      </div>
-    </sc-if>
-    <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
-      <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
-        <button onClick="{{ toggleSearch }}" aria-label="Search" style="width:44px;height:44px;border-radius:50%;border:1px solid #E3DACA;background:transparent;color:#17150F;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="m13 13 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button>
-        <button onClick="{{ openDrawer }}" aria-label="Open menu" style="height:44px;border:1px solid #17150F;background:transparent;color:#17150F;font:inherit;font-size:16px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:0 16px;border-radius:4px;cursor:pointer">Menu</button>
-      </div>
-    </sc-if>
+<header class="xh xh-follow mag-xh">
+  <div class="xh-in">
+    <a class="xh-logo" href="#" onClick="{{ goHome }}" aria-label="She &amp; Success Magazine, home"><img class="xh-darkl" src="assets/logo.png" alt="" width="800" height="300"><img class="xh-light" src="assets/logo-light.png" alt="" width="800" height="300"></a>
+    <nav class="xh-nav" aria-label="Primary" data-navmenu="1">
+      <sc-for list="{{ navTop }}" as="n" hint-placeholder-count="6">
+        <div class="xh-item">
+          <button type="button" onClick="{{ n.onClick }}" aria-expanded="{{ n.expanded }}" aria-haspopup="{{ n.popup }}" aria-current="{{ n.cur }}">{{ n.label }}</button>
+          <sc-if value="{{ n.open }}" hint-placeholder-val="{{ false }}">
+            <div role="menu" class="xh-menu" style="width:{{ n.w }};grid-template-columns:{{ n.cols }}">
+              <sc-for list="{{ n.items }}" as="m" hint-placeholder-count="4">
+                <button type="button" role="menuitem" onClick="{{ m.onClick }}">{{ m.label }}<small>{{ m.sub }}</small></button>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </nav>
+    <div class="xh-tools">
+      <button type="button" class="xh-search" onClick="{{ toggleSearch }}" aria-label="Search" aria-expanded="{{ searchExpanded }}"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="8" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="m16.5 16.5 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg></button>
+      <a class="xh-cta" href="#newsletter" onClick="{{ toNewsletter }}">Subscribe</a>
+      <a class="xh-mlink" href="#newsletter" onClick="{{ toNewsletter }}">Subscribe</a>
+      <button type="button" class="xh-burger" onClick="{{ openDrawer }}" aria-label="Open menu">Menu</button>
+    </div>
   </div>
   <sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}">
     <div style="border-top:1px solid #3E3C3D;background:#FCF8EF;border-bottom:1px solid #E3DACA">
@@ -963,41 +957,7 @@ a:hover{color:#B31E24}
 </sc-if>
 
 <sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}">
-  <section data-screen-label="Hero" style="background:#17150F;color:#fff">
-    <div style="max-width:1240px;margin:0 auto;padding:64px 20px 40px;display:flex;flex-direction:column;gap:40px">
-      <sc-for list="{{ slides }}" as="s" hint-placeholder-count="1">
-        <div style="display:{{ s.disp }};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:470px">
-          <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-            <span style="font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#E3DACA;display:flex;gap:10px;flex-wrap:wrap">{{ s.e1 }}<span style="color:#E8C877">|</span>{{ s.e2 }}<span style="color:#E8C877">|</span>{{ s.e3 }}</span>
-            <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(32px,3.3vw,46px);line-height:1.12;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">{{ s.t1 }} <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">{{ s.em }}</em> {{ s.t2 }}</h1>
-            <p style="margin:0;font-family:Lora,Georgia,serif;font-size:17px;line-height:1.6;color:#E3DACA;max-width:500px">{{ s.x }}</p>
-            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
-              <a href="{{ s.h1 }}" onClick="{{ s.o1 }}" style="background:#B31E24;color:#fff;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#ED3237;color:#fff">{{ s.c1 }}</a>
-              <a href="{{ s.h2 }}" onClick="{{ s.o2 }}" style="border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:16px;padding:13px 22px;border-radius:4px" style-hover="border-color:#fff;color:#fff">{{ s.c2 }}</a>
-            </div>
-          </div>
-          <sc-if value="{{ s.isStack }}" hint-placeholder-val="{{ false }}">{{ s.stack }}</sc-if>
-          <sc-if value="{{ s.isCover }}" hint-placeholder-val="{{ false }}">
-            <a href="{{ s.h1 }}" style="justify-self:center;display:block;width:min(100%,320px);aspect-ratio:3/4;border-radius:4px;overflow:hidden;background:#2a2620;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(-2deg)" style-hover="transform:rotate(0deg)"><img src="{{ s.img }}" alt="{{ s.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-          </sc-if>
-          <sc-if value="{{ s.isPhoto }}" hint-placeholder-val="{{ true }}">
-            <div style="aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#2a2620;box-shadow:0 24px 60px rgba(0,0,0,.35)"><img src="{{ s.img }}" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
-          </sc-if>
-        </div>
-      </sc-for>
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
-        <div style="display:flex;gap:8px;align-items:center">
-          <sc-for list="{{ dots }}" as="d" hint-placeholder-count="3">
-            <button onClick="{{ d.onClick }}" aria-label="{{ d.label }}" style="width:{{ d.w }};height:10px;border-radius:999px;border:0;background:{{ d.bg }};cursor:pointer;padding:0;transition:width .25s"></button>
-          </sc-for>
-        </div>
-        <div style="display:flex;gap:8px">
-          <button onClick="{{ prevSlide }}" aria-label="Previous slide" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:22px;cursor:pointer" style-hover="border-color:#fff">‹</button>
-          <button onClick="{{ nextSlide }}" aria-label="Next slide" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:22px;cursor:pointer" style-hover="border-color:#fff">›</button>
-        </div>
-      </div>
-    </div>
-  </section>
+  {{ heroCard }}
 
   <section data-screen-label="Top stories" style="max-width:1240px;margin:0 auto;padding:72px 20px 0">
     <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Exclusive</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">This week in She &amp; Success</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Original reporting and features for Canadian women in business.</p></div>

@@ -3,6 +3,8 @@
 import { usePathname, useRouter } from 'next/navigation'
 import { useEffect } from 'react'
 
+import { initHeader, initHeroCard } from './herocard'
+
 /**
  * The design's site.js (menu, slideshow, finalist search, cookie settings), run again after every page change,
  * plus: fast page changes for links inside the site, the forms sending to the CMS Inbox through /api/forms/<kind>,
@@ -68,7 +70,13 @@ export default function Behaviour({ gaId }: { gaId: string }) {
     const $ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector(s) as T | null
     const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll(s)] as T[]
 
-    // Menu (phone)
+    // New header and hero card (design PDF)
+    const xh = $('.xh')
+    if (xh) off.push(initHeader(xh))
+    const hc = $('[data-hero]')
+    if (hc) off.push(initHeroCard(hc))
+
+    // Menu (phone, old design header — kept for safety)
     const m = $('.menu')
     const nav = $('#nav')
     const setMenu = (o: boolean) => {

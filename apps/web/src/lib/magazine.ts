@@ -57,7 +57,10 @@ const base = (d: IndexData, allIssues = false): Base => ({ today: today(), issue
 
 export async function homeBoot(query = ''): Promise<Boot> {
   const d = await getIndex()
-  return { ...base(d), view: 'home', path: '/', posts: homePosts(d.posts), query }
+  const all = d.issues || []
+  const FIRST = ['October 2025', 'November 2025', 'December 2025', 'January 2026']
+  const firstIssues = FIRST.map((m) => all.find((i) => i.month === m)).filter((i): i is NonNullable<typeof i> => !!i)
+  return { ...base(d), view: 'home', path: '/', posts: homePosts(d.posts), query, firstIssues }
 }
 
 /** Topic and category lists. `view` is a design view key (latest, finance…) or '' for other categories. */

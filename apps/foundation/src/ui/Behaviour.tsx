@@ -3,6 +3,8 @@
 import { usePathname, useRouter } from 'next/navigation'
 import { useEffect } from 'react'
 
+import { initHeader, initHeroCard } from './herocard'
+
 /**
  * The site's small helper script (as on the old site): highlights the current page in the menus, opens the
  * mobile menu and the "Community" dropdown, and sends the e-mail sign-up boxes to the shared CMS Inbox.
@@ -95,6 +97,24 @@ export default function Behaviour() {
 
     return () => cleanups.forEach((c) => c())
   }, [router])
+
+  // New header (design PDF): phone menu, once.
+  useEffect(() => {
+    const xh = document.querySelector<HTMLElement>('.xh')
+    return xh ? initHeader(xh) : undefined
+  }, [])
+
+  // Every page: current link in the new header, and the home page's hero card.
+  useEffect(() => {
+    const here = path.replace(/\/$/, '') || '/'
+    document.querySelectorAll<HTMLAnchorElement>('.xh-nav a').forEach((a) => {
+      const h = a.getAttribute('href') || ''
+      if (h === here || (h !== '/' && here.startsWith(h + '/'))) a.setAttribute('aria-current', 'page')
+      else a.removeAttribute('aria-current')
+    })
+    const hc = document.querySelector<HTMLElement>('[data-hero]')
+    return hc ? initHeroCard(hc) : undefined
+  }, [path])
 
   // Every page: current-page highlight and the sign-up forms on it.
   useEffect(() => {

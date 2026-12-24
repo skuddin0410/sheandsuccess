@@ -11,6 +11,7 @@ import {
 import { provinceSlug, READER_LIBRARY, VIEW_PATH } from './routes'
 import type { Boot } from './types'
 import { CoverStack } from './CoverStack'
+import MagHero from './MagHero'
 import { View } from './View'
 
 /**
@@ -233,7 +234,7 @@ class Magazine extends React.Component {
     this.provObs()
     this.arrive()
     if (this.state.query.trim()) this.loadIndex()
-    this.timer = setInterval(() => { if (!this.paused && this.view === 'home' && !document.hidden) this.setState((s) => ({ slide: (s.slide + 1) % 4 })) }, 7000)
+    // (The old hero's slide timer is gone: the hero card runs its own slides.)
     this.onDoc = (e) => { if (this.state.menu && !(e.target.closest && e.target.closest('[data-navmenu]'))) this.setState({ menu: '' }) }
     document.addEventListener('mousedown', this.onDoc)
     this.onKey = (e) => { if (e.key === 'Escape' && (this.state.menu || this.state.drawer)) this.setState({ menu: '', drawer: false }) }
@@ -261,7 +262,7 @@ class Magazine extends React.Component {
       { label: 'Magazine', fn: () => this.nav('/magazine/'), keys: ['magazine'] },
       { label: 'Interviews', fn: () => this.go('interviews'), keys: ['interviews'] },
       { label: 'Podcast', fn: () => this.go('podcast'), keys: ['podcast'] },
-      { label: 'Tools & Funding', m: 'tools', keys: ['province'], items: [
+      { label: 'Tools & funding', m: 'tools', keys: ['province'], items: [
         item('Business calculators', () => this.scrollId('tools'), 'GST/HST, loan and break-even'), item('Province guides', () => this.scrollId('provinces'), 'Register, fund and grow in your province'),
         item('Funding in Ontario', () => this.nav('/ontario/#pv-funding'), 'Grants, loans and programs for women')] },
       { label: 'About', m: 'about', keys: ['about', 'contact', 'partners', 'founders', 'advertise'], items: [
@@ -269,7 +270,7 @@ class Magazine extends React.Component {
         item('Submit a story', () => this.nav('/contact-us/?topic=story')), item('Awards', () => window.open('https://sheandsuccessawards.ca/', '_blank')), item('Foundation', () => window.open('https://sheandsuccessfoundation.ca/', '_blank')), item('Contact', () => this.go('contact'))] },
     ]
     const navTop = TOP.map((n) => { const on = !q && n.keys.includes(view), open = !!n.m && s.menu === n.m
-      return { label: n.label, hasMenu: !!n.m, popup: n.m ? 'true' : undefined, open, expanded: n.m ? String(open) : undefined, fg: on || open ? '#B31E24' : '#17150F', bg: open ? '#F2EADA' : 'transparent', bd: on ? '#ED3237' : 'transparent', items: n.items || [], cols: n.wide ? 'repeat(3,minmax(0,1fr))' : '1fr', w: n.wide ? 'min(780px,calc(100vw - 40px))' : '300px',
+      return { label: n.label, cur: on && view !== 'home' ? 'page' : undefined, hasMenu: !!n.m, popup: n.m ? 'true' : undefined, open, expanded: n.m ? String(open) : undefined, fg: on || open ? '#B31E24' : '#17150F', bg: open ? '#F2EADA' : 'transparent', bd: on ? '#ED3237' : 'transparent', items: n.items || [], cols: n.wide ? 'repeat(3,minmax(0,1fr))' : '1fr', w: n.wide ? 'min(780px,calc(100vw - 40px))' : '300px',
         onClick: n.m ? () => this.setState((st) => ({ menu: st.menu === n.m ? '' : n.m })) : () => { this.setState({ menu: '' }); n.fn() } } })
     const drawerItems = [].concat(...TOP.map((n) => (n.m ? n.items : [item(n.label, n.fn)])))
 
@@ -327,6 +328,7 @@ class Magazine extends React.Component {
       navTop, drawerItems, wide: s.wide, narrow: !s.wide, searchOpen: s.searchOpen, searchExpanded: String(s.searchOpen),
       toggleSearch: () => this.setState((st) => ({ searchOpen: !st.searchOpen, drawer: false, query: st.searchOpen ? '' : st.query })), drawerOpen: s.drawer, openDrawer: () => this.setState({ drawer: true, searchOpen: false }), closeDrawer: () => this.setState({ drawer: false }),
       toContactBtn: () => this.go('contact'), toNewsletter: this.link('/#newsletter'), toContact: this.link(VIEW_PATH.contact),
+      heroCard: <MagHero issues={(this.boot.firstIssues || this.boot.issues || []).map((i) => ({ slug: i.slug, month: i.month, cover: i.cover }))} />,
       slides: SL.map((x, i) => ({ ...x, disp: i === s.slide ? 'grid' : 'none', isStack: !!x.stack, isCover: !!x.cover && !x.stack, isPhoto: !x.cover, e1: x.e[0], e2: x.e[1], e3: x.e[2], h1: x.h1 || '#', h2: x.h2 || '#' })),
       dots: SL.map((x, i) => ({ label: 'Show slide ' + (i + 1), bg: i === s.slide ? '#fff' : 'rgba(255,255,255,.35)', w: i === s.slide ? '28px' : '10px', onClick: () => slideTo(i) })),
       prevSlide: () => slideTo(s.slide - 1), nextSlide: () => slideTo(s.slide + 1),

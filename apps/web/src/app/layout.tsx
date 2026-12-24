@@ -18,6 +18,8 @@ import '@fontsource/jost/500.css'
 import '@fontsource/jost/600.css'
 import '@/design/design.css'
 import '@/design/hover.css'
+import '@/design/herocard.css'
+import '@/design/mag-hero.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

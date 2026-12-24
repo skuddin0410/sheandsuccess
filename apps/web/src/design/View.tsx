@@ -9,7 +9,7 @@ export function View({ v }: { v: any }) {
   return (
     <>
       <div style={{"minHeight":"100vh","display":"flex","flexDirection":"column"}}>
-        <div style={{"background":"#17150F","color":"#E3DACA","fontSize":"16px"}}>
+        <div style={{"background":"#17150F","color":"#E3DACA","fontSize":"16px"}} className={cx("mag-topbar")}>
           {" "}
           <div style={{"maxWidth":"1240px","margin":"0 auto","padding":"8px 20px","display":"flex","alignItems":"center","justifyContent":"space-between","gap":"16px","flexWrap":"wrap"}}>
             {" "}
@@ -44,98 +44,77 @@ export function View({ v }: { v: any }) {
             {" "}
           </div>
         </div>
-        <header style={{"position":"sticky","top":"0","zIndex":"20","background":"#FCF8EF","borderBottom":"1px solid #E3DACA"}}>
+        <header className={cx("xh xh-follow mag-xh")}>
           {" "}
-          <div style={{"maxWidth":"1240px","margin":"0 auto","padding":"0 20px","display":"flex","alignItems":"stretch","gap":"32px","minHeight":"96px"}}>
+          <div className={cx("xh-in")}>
             {" "}
-            <a href={(v.goHome as any)?.href || "#"} onClick={v.goHome} style={{"display":"flex","alignItems":"center","flex":"none","padding":"10px 0"}}>
-              <img src={"/design/logo.png"} alt={"She & Success Magazine"} style={{"height":"74px","width":"auto","display":"block"}} />
+            <a href={(v.goHome as any)?.href || "#"} onClick={v.goHome} aria-label={"She & Success Magazine, home"} className={cx("xh-logo")}>
+              <img src={"/design/logo.png"} alt={""} width={"800"} height={"300"} className={cx("xh-darkl")} />
+              <img src={"/design/logo-light.png"} alt={""} width={"800"} height={"300"} className={cx("xh-light")} />
             </a>
             {" "}
-            <div className="ss-wide">
-                {" "}
-                <nav aria-label={"Primary"} data-navmenu={"1"} style={{"display":"flex","alignItems":"stretch","justifyContent":"flex-end","gap":"2px","flex":"1","minWidth":"0","marginRight":"4px"}}>
+            <nav aria-label={"Primary"} data-navmenu={"1"} className={cx("xh-nav")}>
+              {" "}
+              {L(v.navTop).map((n: any, i7: number) => (
+                <Fragment key={i7}>
                   {" "}
-                  {L(v.navTop).map((n: any, i9: number) => (
-                    <Fragment key={i9}>
-                      {" "}
-                      <div style={{"position":"relative","display":"flex"}}>
+                  <div className={cx("xh-item")}>
+                    {" "}
+                    <button type={"button"} onClick={n?.onClick} aria-expanded={n?.expanded} aria-haspopup={n?.popup} aria-current={n?.cur}>
+                      {T(n?.label)}
+                    </button>
+                    {" "}
+                    {n?.open ? (
+                      <>
                         {" "}
-                        <button onClick={n?.onClick} aria-expanded={n?.expanded} aria-haspopup={n?.popup} style={S(`display:inline-flex;align-items:center;gap:6px;border:0;border-bottom:3px solid ${Q(n?.bd)};border-top:3px solid transparent;background:${Q(n?.bg)};color:${Q(n?.fg)};font:inherit;font-size:16px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;padding:0 9px;cursor:pointer;white-space:nowrap`)} className={cx("h0")}>
-                          {T(n?.label)}
-                          {n?.hasMenu ? (
-                            <>
-                              <svg width={"10"} height={"10"} viewBox={"0 0 12 12"} aria-hidden={"true"} style={{"flex":"none"}}>
-                                <path d={"M2.5 4.5 6 8l3.5-3.5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"}></path>
-                              </svg>
-                            </>
-                          ) : null}
-                        </button>
-                        {" "}
-                        {n?.open ? (
-                          <>
-                            {" "}
-                            <div role={"menu"} style={S(`position:absolute;top:100%;left:0;width:${Q(n?.w)};background:#FCF8EF;border:1px solid #E3DACA;border-top:3px solid #ED3237;box-shadow:0 18px 44px rgba(23,21,15,.22);padding:8px;display:grid;grid-template-columns:${Q(n?.cols)};z-index:30`)}>
+                        <div role={"menu"} style={S(`width:${Q(n?.w)};grid-template-columns:${Q(n?.cols)}`)} className={cx("xh-menu")}>
+                          {" "}
+                          {L(n?.items).map((m: any, i13: number) => (
+                            <Fragment key={i13}>
                               {" "}
-                              {L(n?.items).map((m: any, i15: number) => (
-                                <Fragment key={i15}>
-                                  {" "}
-                                  <button role={"menuitem"} onClick={m?.onClick} style={{"textAlign":"left","border":"0","background":"transparent","font":"inherit","fontSize":"16px","fontWeight":"500","color":"#17150F","padding":"10px 12px","borderRadius":"2px","cursor":"pointer","display":"flex","flexDirection":"column","gap":"2px"}} className={cx("h1")}>
-                                    {T(m?.label)}
-                                    <span style={{"fontSize":"16px","fontWeight":"400","color":"#6E675C"}}>
-                                      {T(m?.sub)}
-                                    </span>
-                                  </button>
-                                  {" "}
-                                </Fragment>
-                              ))}
+                              <button type={"button"} role={"menuitem"} onClick={m?.onClick}>
+                                {T(m?.label)}
+                                <small>
+                                  {T(m?.sub)}
+                                </small>
+                              </button>
                               {" "}
-                            </div>
-                            {" "}
-                          </>
-                        ) : null}
+                            </Fragment>
+                          ))}
+                          {" "}
+                        </div>
                         {" "}
-                      </div>
-                      {" "}
-                    </Fragment>
-                  ))}
+                      </>
+                    ) : null}
+                    {" "}
+                  </div>
                   {" "}
-                </nav>
-                {" "}
-                <div style={{"display":"flex","gap":"10px","alignItems":"center","flex":"none","paddingLeft":"24px","borderLeft":"1px solid #E3DACA","margin":"22px 0"}}>
-                  {" "}
-                  <button onClick={v.toggleSearch} aria-label={"Search"} aria-expanded={v.searchExpanded} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"transparent","color":"#17150F","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer"}} className={cx("h2")}>
-                    <svg width={"16"} height={"16"} viewBox={"0 0 20 20"} aria-hidden={"true"}>
-                      <circle cx={"8.5"} cy={"8.5"} r={"6"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"}></circle>
-                      <path d={"m13 13 5 5"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"}></path>
-                    </svg>
-                  </button>
-                  {" "}
-                  <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"40px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 16px","borderRadius":"4px","whiteSpace":"nowrap"}} className={cx("h3")}>
-                    {"Subscribe free"}
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-            </div>
+                </Fragment>
+              ))}
+              {" "}
+            </nav>
             {" "}
-            <div className="ss-narrow">
-                {" "}
-                <div style={{"marginLeft":"auto","display":"flex","gap":"8px","alignItems":"center"}}>
-                  {" "}
-                  <button onClick={v.toggleSearch} aria-label={"Search"} style={{"width":"44px","height":"44px","borderRadius":"50%","border":"1px solid #E3DACA","background":"transparent","color":"#17150F","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer"}}>
-                    <svg width={"16"} height={"16"} viewBox={"0 0 20 20"} aria-hidden={"true"}>
-                      <circle cx={"8.5"} cy={"8.5"} r={"6"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"}></circle>
-                      <path d={"m13 13 5 5"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"}></path>
-                    </svg>
-                  </button>
-                  {" "}
-                  <button onClick={v.openDrawer} aria-label={"Open menu"} style={{"height":"44px","border":"1px solid #17150F","background":"transparent","color":"#17150F","font":"inherit","fontSize":"16px","fontWeight":"500","letterSpacing":".16em","textTransform":"uppercase","padding":"0 16px","borderRadius":"4px","cursor":"pointer"}}>
-                    {"Menu"}
-                  </button>
-                  {" "}
-                </div>
-                {" "}
+            <div className={cx("xh-tools")}>
+              {" "}
+              <button type={"button"} onClick={v.toggleSearch} aria-label={"Search"} aria-expanded={v.searchExpanded} className={cx("xh-search")}>
+                <svg width={"24"} height={"24"} viewBox={"0 0 24 24"} aria-hidden={"true"}>
+                  <circle cx={"10.5"} cy={"10.5"} r={"8"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.5"}></circle>
+                  <path d={"m16.5 16.5 6 6"} stroke={"currentColor"} strokeWidth={"1.5"} strokeLinecap={"round"}></path>
+                </svg>
+              </button>
+              {" "}
+              <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} className={cx("xh-cta")}>
+                {"Subscribe"}
+              </a>
+              {" "}
+              <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} className={cx("xh-mlink")}>
+                {"Subscribe"}
+              </a>
+              {" "}
+              <button type={"button"} onClick={v.openDrawer} aria-label={"Open menu"} className={cx("xh-burger")}>
+                {"Menu"}
+              </button>
+              {" "}
             </div>
             {" "}
           </div>
@@ -194,7 +173,7 @@ export function View({ v }: { v: any }) {
                   {L(v.drawerItems).map((d: any, i9: number) => (
                     <Fragment key={i9}>
                       {" "}
-                      <button onClick={d?.onClick} style={{"textAlign":"left","border":"0","borderBottom":"1px solid #3E3C3D","background":"transparent","font":"inherit","fontSize":"17px","fontWeight":"400","color":"#FCF8EF","padding":"14px 0","cursor":"pointer"}} className={cx("h4")}>
+                      <button onClick={d?.onClick} style={{"textAlign":"left","border":"0","borderBottom":"1px solid #3E3C3D","background":"transparent","font":"inherit","fontSize":"17px","fontWeight":"400","color":"#FCF8EF","padding":"14px 0","cursor":"pointer"}} className={cx("h0")}>
                         {T(d?.label)}
                       </button>
                       {" "}
@@ -205,7 +184,7 @@ export function View({ v }: { v: any }) {
                 {" "}
                 <div style={{"padding":"20px","marginTop":"auto"}}>
                   {" "}
-                  <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"50px","display":"flex","alignItems":"center","justifyContent":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","borderRadius":"4px"}} className={cx("h5")}>
+                  <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"50px","display":"flex","alignItems":"center","justifyContent":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","borderRadius":"4px"}} className={cx("h1")}>
                     {"Subscribe free"}
                   </a>
                   {" "}
@@ -273,25 +252,25 @@ export function View({ v }: { v: any }) {
                         {"Share"}
                       </span>
                       {" "}
-                      <a href={v.art?.shareIn} target={"_blank"} rel={"noopener"} aria-label={"Share on LinkedIn"} title={"Share on LinkedIn"} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h6")}>
+                      <a href={v.art?.shareIn} target={"_blank"} rel={"noopener"} aria-label={"Share on LinkedIn"} title={"Share on LinkedIn"} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h2")}>
                         <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} aria-hidden={"true"}>
                           <path fill={"currentColor"} d={"M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"}></path>
                         </svg>
                       </a>
                       {" "}
-                      <a href={v.art?.shareFb} target={"_blank"} rel={"noopener"} aria-label={"Share on Facebook"} title={"Share on Facebook"} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h7")}>
+                      <a href={v.art?.shareFb} target={"_blank"} rel={"noopener"} aria-label={"Share on Facebook"} title={"Share on Facebook"} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h3")}>
                         <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} aria-hidden={"true"}>
                           <path fill={"currentColor"} d={"M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"}></path>
                         </svg>
                       </a>
                       {" "}
-                      <a href={v.art?.shareX} target={"_blank"} rel={"noopener"} aria-label={"Share on X"} title={"Share on X"} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h8")}>
+                      <a href={v.art?.shareX} target={"_blank"} rel={"noopener"} aria-label={"Share on X"} title={"Share on X"} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h4")}>
                         <svg width={"15"} height={"15"} viewBox={"0 0 24 24"} aria-hidden={"true"}>
                           <path fill={"currentColor"} d={"M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.64 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3L17.61 20.65Z"}></path>
                         </svg>
                       </a>
                       {" "}
-                      <button onClick={v.copyLink} aria-label={"Copy link"} title={v.copyLabel} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h9")}>
+                      <button onClick={v.copyLink} aria-label={"Copy link"} title={v.copyLabel} style={{"width":"40px","height":"40px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","display":"inline-flex","alignItems":"center","justifyContent":"center","cursor":"pointer","padding":"0"}} className={cx("h5")}>
                         <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} aria-hidden={"true"}>
                           <path fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} d={"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"}></path>
                         </svg>
@@ -447,7 +426,7 @@ export function View({ v }: { v: any }) {
                   {L(v.related).map((a: any, i9: number) => (
                     <Fragment key={i9}>
                       {" "}
-                      <a href={a?.href} style={{"display":"flex","flexDirection":"column","gap":"8px","color":"#3E3C3D"}} className={cx("h0")}>
+                      <a href={a?.href} style={{"display":"flex","flexDirection":"column","gap":"8px","color":"#3E3C3D"}} className={cx("h6")}>
                         {" "}
                         <img src={a?.img} alt={a?.alt} loading={"lazy"} style={{"width":"100%","aspectRatio":"16/9","objectFit":"cover","objectPosition":"center top","display":"block","background":"#F2EADA","borderRadius":"4px"}} />
                         {" "}
@@ -512,7 +491,7 @@ export function View({ v }: { v: any }) {
                           {L(g?.items).map((p: any, i13: number) => (
                             <Fragment key={i13}>
                               {" "}
-                              <button onClick={p?.onClick} aria-current={p?.cur} style={S(`display:flex;justify-content:space-between;align-items:center;gap:8px;border:0;border-left:3px solid ${Q(p?.bd)};background:${Q(p?.bg)};font:inherit;font-size:16px;color:${Q(p?.fg)};padding:8px 10px;text-align:left;cursor:pointer;border-radius:0 4px 4px 0`)} className={cx("ha")}>
+                              <button onClick={p?.onClick} aria-current={p?.cur} style={S(`display:flex;justify-content:space-between;align-items:center;gap:8px;border:0;border-left:3px solid ${Q(p?.bd)};background:${Q(p?.bg)};font:inherit;font-size:16px;color:${Q(p?.fg)};padding:8px 10px;text-align:left;cursor:pointer;border-radius:0 4px 4px 0`)} className={cx("h7")}>
                                 {T(p?.name)}
                                 <span style={{"fontSize":"16px","color":"#B8AE9C"}}>
                                   {T(p?.code)}
@@ -559,15 +538,15 @@ export function View({ v }: { v: any }) {
                           {" "}
                           <div style={{"display":"flex","gap":"10px","flexWrap":"wrap","marginTop":"6px"}}>
                             {" "}
-                            <button onClick={v.jumpStart} style={{"height":"48px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","cursor":"pointer"}} className={cx("hb")}>
+                            <button onClick={v.jumpStart} style={{"height":"48px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","cursor":"pointer"}} className={cx("h8")}>
                               {"Start a business here →"}
                             </button>
                             {" "}
-                            <button onClick={v.jumpFunding} style={{"height":"48px","border":"1px solid rgba(252,248,239,.5)","background":"transparent","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","cursor":"pointer"}} className={cx("hc")}>
+                            <button onClick={v.jumpFunding} style={{"height":"48px","border":"1px solid rgba(252,248,239,.5)","background":"transparent","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","cursor":"pointer"}} className={cx("h9")}>
                               {"Grants & funding"}
                             </button>
                             {" "}
-                            <button onClick={v.jumpWatch} style={{"height":"48px","border":"1px solid rgba(252,248,239,.5)","background":"transparent","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","cursor":"pointer"}} className={cx("hc")}>
+                            <button onClick={v.jumpWatch} style={{"height":"48px","border":"1px solid rgba(252,248,239,.5)","background":"transparent","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","cursor":"pointer"}} className={cx("h9")}>
                               {"What to watch"}
                             </button>
                             {" "}
@@ -643,7 +622,7 @@ export function View({ v }: { v: any }) {
                           </strong>
                         </div>
                         {" "}
-                        <a href={v.pv?.netUrl} target={"_blank"} rel={"noopener"} style={{"borderTop":"1px solid #E3DACA","paddingTop":"14px","display":"flex","flexDirection":"column","gap":"4px","color":"#3E3C3D"}} className={cx("h0")}>
+                        <a href={v.pv?.netUrl} target={"_blank"} rel={"noopener"} style={{"borderTop":"1px solid #E3DACA","paddingTop":"14px","display":"flex","flexDirection":"column","gap":"4px","color":"#3E3C3D"}} className={cx("h6")}>
                           <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#6E675C"}}>
                             {"Business network"}
                           </span>
@@ -820,7 +799,7 @@ export function View({ v }: { v: any }) {
                           {L(v.pvComply).map((l: any, i13: number) => (
                             <Fragment key={i13}>
                               {" "}
-                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("hd")}>
+                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("ha")}>
                                 {" "}
                                 <span style={{"display":"flex","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","justifyContent":"space-between","gap":"10px","fontSize":"17px","fontWeight":"500"}}>
                                   {T(l?.t)}
@@ -853,7 +832,7 @@ export function View({ v }: { v: any }) {
                           {L(v.pvWomen).map((l: any, i13: number) => (
                             <Fragment key={i13}>
                               {" "}
-                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("hd")}>
+                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("ha")}>
                                 {" "}
                                 <span style={{"display":"flex","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","justifyContent":"space-between","gap":"10px","fontSize":"17px","fontWeight":"500"}}>
                                   {T(l?.t)}
@@ -886,7 +865,7 @@ export function View({ v }: { v: any }) {
                           {L(v.pvProv).map((l: any, i13: number) => (
                             <Fragment key={i13}>
                               {" "}
-                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("hd")}>
+                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("ha")}>
                                 {" "}
                                 <span style={{"display":"flex","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","justifyContent":"space-between","gap":"10px","fontSize":"17px","fontWeight":"500"}}>
                                   {T(l?.t)}
@@ -919,7 +898,7 @@ export function View({ v }: { v: any }) {
                           {L(v.pvFed).map((l: any, i13: number) => (
                             <Fragment key={i13}>
                               {" "}
-                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("hd")}>
+                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("ha")}>
                                 {" "}
                                 <span style={{"display":"flex","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","justifyContent":"space-between","gap":"10px","fontSize":"17px","fontWeight":"500"}}>
                                   {T(l?.t)}
@@ -952,7 +931,7 @@ export function View({ v }: { v: any }) {
                           {L(v.pvNet).map((l: any, i13: number) => (
                             <Fragment key={i13}>
                               {" "}
-                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("hd")}>
+                              <a href={l?.url} target={"_blank"} rel={"noopener"} style={{"border":"1px solid #E3DACA","borderRadius":"6px","background":"#FCF8EF","padding":"18px 20px","display":"flex","flexDirection":"column","gap":"6px","color":"#3E3C3D"}} className={cx("ha")}>
                                 {" "}
                                 <span style={{"display":"flex","WebkitLineClamp":"2","WebkitBoxOrient":"vertical","overflow":"hidden","justifyContent":"space-between","gap":"10px","fontSize":"17px","fontWeight":"500"}}>
                                   {T(l?.t)}
@@ -1061,7 +1040,7 @@ export function View({ v }: { v: any }) {
                           {"The She & Success Briefing filters funding intakes and provincial dates for where you operate."}
                         </p>
                         {" "}
-                        <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"48px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("h3")}>
+                        <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"48px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("hb")}>
                           {"Subscribe free"}
                         </a>
                         {" "}
@@ -1285,10 +1264,10 @@ export function View({ v }: { v: any }) {
                     </h2>
                     {" "}
                     <div style={{"display":"flex","gap":"12px","flexWrap":"wrap"}}>
-                      <a href={"/contact-us/?topic=story"} style={{"display":"inline-flex","alignItems":"center","height":"50px","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"600","padding":"0 22px","borderRadius":"4px"}} className={cx("h3")}>
+                      <a href={"/contact-us/?topic=story"} style={{"display":"inline-flex","alignItems":"center","height":"50px","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"600","padding":"0 22px","borderRadius":"4px"}} className={cx("hb")}>
                         {"Submit a story"}
                       </a>
-                      <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"display":"inline-flex","alignItems":"center","height":"50px","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"600","padding":"0 22px","borderRadius":"4px"}} className={cx("h3")}>
+                      <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"display":"inline-flex","alignItems":"center","height":"50px","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"600","padding":"0 22px","borderRadius":"4px"}} className={cx("hb")}>
                         {"Subscribe free"}
                       </a>
                     </div>
@@ -1368,7 +1347,7 @@ export function View({ v }: { v: any }) {
                     {L(v.magIssues).map((m: any, i10: number) => (
                       <Fragment key={i10}>
                         {" "}
-                        <a href={m?.href} aria-current={m?.cur} style={{"display":"flex","flexDirection":"column","gap":"12px","color":"#3E3C3D"}} className={cx("h0")}>
+                        <a href={m?.href} aria-current={m?.cur} style={{"display":"flex","flexDirection":"column","gap":"12px","color":"#3E3C3D"}} className={cx("h6")}>
                           {" "}
                           <div style={S(`aspect-ratio:773/1000;border-radius:4px;overflow:hidden;background:#F2EADA;box-shadow:0 14px 34px rgba(23,21,15,.18);outline:3px solid ${Q(m?.bd)};outline-offset:4px`)}>
                             <img src={m?.cover} alt={`She & Success, ${Q(m?.month)} issue`} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -1445,7 +1424,7 @@ export function View({ v }: { v: any }) {
                         {"Kripa brings the editorial instinct and human voice. SK brings the platform, reach and long-term infrastructure. Together, visibility becomes access, and access becomes lasting impact."}
                       </p>
                       {" "}
-                      <a href={"/meet-the-founders/"} style={{"display":"inline-flex","alignItems":"center","height":"50px","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"600","padding":"0 22px","borderRadius":"4px"}} className={cx("he")}>
+                      <a href={"/meet-the-founders/"} style={{"display":"inline-flex","alignItems":"center","height":"50px","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"600","padding":"0 22px","borderRadius":"4px"}} className={cx("hc")}>
                         {"Meet the founders →"}
                       </a>
                       {" "}
@@ -1709,7 +1688,7 @@ export function View({ v }: { v: any }) {
                       </p>
                     </div>
                     {" "}
-                    <a href={"https://sheandsuccessawards.ca/"} style={{"background":"#17150F","color":"#FCF8EF","borderRadius":"6px","padding":"36px","display":"flex","flexDirection":"column","gap":"12px"}} className={cx("h5")}>
+                    <a href={"https://sheandsuccessawards.ca/"} style={{"background":"#17150F","color":"#FCF8EF","borderRadius":"6px","padding":"36px","display":"flex","flexDirection":"column","gap":"12px"}} className={cx("h1")}>
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#E8C877"}}>
                         {"The recognition"}
                       </span>
@@ -1724,7 +1703,7 @@ export function View({ v }: { v: any }) {
                       </span>
                     </a>
                     {" "}
-                    <a href={"https://sheandsuccessfoundation.ca/"} style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","padding":"36px","display":"flex","flexDirection":"column","gap":"12px","color":"#3E3C3D"}} className={cx("hd")}>
+                    <a href={"https://sheandsuccessfoundation.ca/"} style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","padding":"36px","display":"flex","flexDirection":"column","gap":"12px","color":"#3E3C3D"}} className={cx("ha")}>
                       <span style={{"fontSize":"16px","fontWeight":"500","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                         {"The investment"}
                       </span>
@@ -1758,11 +1737,11 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"display":"flex","gap":"12px","flexWrap":"wrap"}}>
                       {" "}
-                      <button onClick={v.toContactBtn} style={{"height":"52px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px","cursor":"pointer"}} className={cx("hf")}>
+                      <button onClick={v.toContactBtn} style={{"height":"52px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px","cursor":"pointer"}} className={cx("hd")}>
                         {"Contact the team"}
                       </button>
                       {" "}
-                      <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"52px","display":"flex","alignItems":"center","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px"}} className={cx("hg")}>
+                      <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"height":"52px","display":"flex","alignItems":"center","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px"}} className={cx("he")}>
                         {"Subscribe free"}
                       </a>
                       {" "}
@@ -1891,7 +1870,7 @@ export function View({ v }: { v: any }) {
                           </Fragment>
                         ))}
                         {" "}
-                        <button type={"submit"} style={{"height":"48px","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontWeight":"600","fontSize":"16px","cursor":"pointer"}} className={cx("hf")}>
+                        <button type={"submit"} style={{"height":"48px","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontWeight":"600","fontSize":"16px","cursor":"pointer"}} className={cx("hd")}>
                           {"Send message"}
                         </button>
                         {" "}
@@ -1933,11 +1912,11 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","gap":"16px","flexWrap":"wrap","marginTop":"8px"}}>
                         {" "}
-                        <a href={"https://www.youtube.com/@Canadian-SME/videos"} target={"_blank"} rel={"noopener"} style={{"height":"50px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 22px","borderRadius":"4px"}} className={cx("he")}>
+                        <a href={"https://www.youtube.com/@Canadian-SME/videos"} target={"_blank"} rel={"noopener"} style={{"height":"50px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 22px","borderRadius":"4px"}} className={cx("hc")}>
                           {"Watch on YouTube"}
                         </a>
                         {" "}
-                        <a href={"#featured-pod"} style={{"height":"50px","display":"flex","alignItems":"center","border":"1px solid rgba(252,248,239,.45)","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 22px","borderRadius":"4px"}} className={cx("hc")}>
+                        <a href={"#featured-pod"} style={{"height":"50px","display":"flex","alignItems":"center","border":"1px solid rgba(252,248,239,.45)","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 22px","borderRadius":"4px"}} className={cx("h9")}>
                           {"How to get featured"}
                         </a>
                         {" "}
@@ -1969,7 +1948,7 @@ export function View({ v }: { v: any }) {
                     {L(v.episodesShown).map((a: any, i10: number) => (
                       <Fragment key={i10}>
                         {" "}
-                        <a href={a?.href} style={{"display":"flex","flexDirection":"column","gap":"16px","color":"#3E3C3D"}} className={cx("h0")}>
+                        <a href={a?.href} style={{"display":"flex","flexDirection":"column","gap":"16px","color":"#3E3C3D"}} className={cx("h6")}>
                           {" "}
                           <div style={{"aspectRatio":"16/9","borderRadius":"6px","overflow":"hidden","background":"#F2EADA"}}>
                             <img src={a?.img} alt={a?.alt} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -1994,7 +1973,7 @@ export function View({ v }: { v: any }) {
                     <>
                       {" "}
                       <div style={{"display":"flex","justifyContent":"center","marginTop":"64px"}}>
-                        <button onClick={v.showMoreEpisodes} style={{"height":"52px","border":"1px solid #3E3C3D","background":"transparent","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 28px","borderRadius":"4px","cursor":"pointer"}} className={cx("h3")}>
+                        <button onClick={v.showMoreEpisodes} style={{"height":"52px","border":"1px solid #3E3C3D","background":"transparent","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 28px","borderRadius":"4px","cursor":"pointer"}} className={cx("hb")}>
                           {"Show more episodes"}
                         </button>
                       </div>
@@ -2078,7 +2057,7 @@ export function View({ v }: { v: any }) {
                         {"Do you have a story, strategy or lesson that can empower other women entrepreneurs? We’re looking for practical, insightful voices to share their expertise and experiences."}
                       </p>
                       {" "}
-                      <button onClick={v.toPitchBtn} style={{"height":"50px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 22px","borderRadius":"4px","cursor":"pointer"}} className={cx("hf")}>
+                      <button onClick={v.toPitchBtn} style={{"height":"50px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 22px","borderRadius":"4px","cursor":"pointer"}} className={cx("hd")}>
                         {"Pitch your story"}
                       </button>
                       {" "}
@@ -2159,11 +2138,11 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","marginTop":"8px"}}>
                         {" "}
-                        <a href={"#ad-contact"} style={{"height":"52px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px"}} className={cx("he")}>
+                        <a href={"#ad-contact"} style={{"height":"52px","display":"flex","alignItems":"center","background":"#B31E24","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px"}} className={cx("hc")}>
                           {"Start a partnership"}
                         </a>
                         {" "}
-                        <a href={"#ad-rates"} style={{"height":"52px","display":"flex","alignItems":"center","border":"1px solid rgba(252,248,239,.45)","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px"}} className={cx("hc")}>
+                        <a href={"#ad-rates"} style={{"height":"52px","display":"flex","alignItems":"center","border":"1px solid rgba(252,248,239,.45)","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px"}} className={cx("h9")}>
                           {"View the rate card"}
                         </a>
                         {" "}
@@ -2357,7 +2336,7 @@ export function View({ v }: { v: any }) {
                         {T(v.rateNote)}
                       </p>
                       {" "}
-                      <a href={"#ad-contact"} style={{"alignSelf":"flex-start","height":"48px","display":"flex","alignItems":"center","background":"#3E3C3D","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","marginTop":"6px"}} className={cx("h3")}>
+                      <a href={"#ad-contact"} style={{"alignSelf":"flex-start","height":"48px","display":"flex","alignItems":"center","background":"#3E3C3D","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px","marginTop":"6px"}} className={cx("hb")}>
                         {"Request a proposal"}
                       </a>
                       {" "}
@@ -2611,7 +2590,7 @@ export function View({ v }: { v: any }) {
                               {" "}
                             </label>
                             {" "}
-                            <button type={"submit"} style={{"gridColumn":"1/-1","height":"54px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","borderRadius":"4px","cursor":"pointer"}} className={cx("hf")}>
+                            <button type={"submit"} style={{"gridColumn":"1/-1","height":"54px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","borderRadius":"4px","cursor":"pointer"}} className={cx("hd")}>
                               {"Send enquiry"}
                             </button>
                             {" "}
@@ -2652,12 +2631,12 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","marginTop":"12px"}}>
                       {" "}
-                      <a href={"#strategic"} style={{"height":"48px","display":"flex","alignItems":"center","background":"#3E3C3D","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("h3")}>
+                      <a href={"#strategic"} style={{"height":"48px","display":"flex","alignItems":"center","background":"#3E3C3D","color":"#FCF8EF","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("hb")}>
                         {"Strategic partners · "}
                         {T(v.strategicCount)}
                       </a>
                       {" "}
-                      <a href={"#media"} style={{"height":"48px","display":"flex","alignItems":"center","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("hg")}>
+                      <a href={"#media"} style={{"height":"48px","display":"flex","alignItems":"center","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("he")}>
                         {"Media partners · "}
                         {T(v.mediaCount)}
                       </a>
@@ -2707,7 +2686,7 @@ export function View({ v }: { v: any }) {
                             {" "}
                           </div>
                           {" "}
-                          <a href={p?.url} target={"_blank"} rel={"noopener"} style={{"flex":"none","height":"48px","display":"flex","alignItems":"center","gap":"8px","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("hg")}>
+                          <a href={p?.url} target={"_blank"} rel={"noopener"} style={{"flex":"none","height":"48px","display":"flex","alignItems":"center","gap":"8px","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("he")}>
                             {"Visit website ↗"}
                           </a>
                           {" "}
@@ -2759,7 +2738,7 @@ export function View({ v }: { v: any }) {
                             {" "}
                           </div>
                           {" "}
-                          <a href={p?.url} target={"_blank"} rel={"noopener"} style={{"flex":"none","height":"48px","display":"flex","alignItems":"center","gap":"8px","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("hg")}>
+                          <a href={p?.url} target={"_blank"} rel={"noopener"} style={{"flex":"none","height":"48px","display":"flex","alignItems":"center","gap":"8px","border":"1px solid #3E3C3D","color":"#3E3C3D","fontSize":"16px","fontWeight":"500","padding":"0 20px","borderRadius":"4px"}} className={cx("he")}>
                             {"Visit website ↗"}
                           </a>
                           {" "}
@@ -2785,7 +2764,7 @@ export function View({ v }: { v: any }) {
                       </h2>
                     </div>
                     {" "}
-                    <button onClick={v.toAdvertiseBtn} style={{"height":"52px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px","cursor":"pointer"}} className={cx("hb")}>
+                    <button onClick={v.toAdvertiseBtn} style={{"height":"52px","border":"0","background":"#B31E24","color":"#FCF8EF","font":"inherit","fontSize":"16px","fontWeight":"500","padding":"0 24px","borderRadius":"4px","cursor":"pointer"}} className={cx("h8")}>
                       {"Become a partner"}
                     </button>
                     {" "}
@@ -2887,7 +2866,7 @@ export function View({ v }: { v: any }) {
                   <>
                     {" "}
                     <div style={{"display":"flex","justifyContent":"center","marginTop":"48px"}}>
-                      <button onClick={v.showMoreList} style={{"height":"52px","border":"1px solid #3E3C3D","background":"transparent","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"0 28px","borderRadius":"4px","cursor":"pointer"}} className={cx("h3")}>
+                      <button onClick={v.showMoreList} style={{"height":"52px","border":"1px solid #3E3C3D","background":"transparent","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"0 28px","borderRadius":"4px","cursor":"pointer"}} className={cx("hb")}>
                         {"Load more articles"}
                       </button>
                     </div>
@@ -2901,119 +2880,7 @@ export function View({ v }: { v: any }) {
           {v.showHome ? (
             <>
               {" "}
-              <section data-screen-label={"Hero"} style={{"background":"#17150F","color":"#fff"}}>
-                {" "}
-                <div style={{"maxWidth":"1240px","margin":"0 auto","padding":"64px 20px 40px","display":"flex","flexDirection":"column","gap":"40px"}}>
-                  {" "}
-                  {L(v.slides).map((s: any, i9: number) => (
-                    <Fragment key={i9}>
-                      {" "}
-                      <div style={S(`display:${Q(s?.disp)};grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;min-height:470px`)}>
-                        {" "}
-                        <div style={{"display":"flex","flexDirection":"column","gap":"16px","alignItems":"flex-start"}}>
-                          {" "}
-                          <span style={{"fontSize":"13px","fontWeight":"600","letterSpacing":".2em","textTransform":"uppercase","color":"#E3DACA","display":"flex","gap":"10px","flexWrap":"wrap"}}>
-                            {T(s?.e1)}
-                            <span style={{"color":"#E8C877"}}>
-                              {"|"}
-                            </span>
-                            {T(s?.e2)}
-                            <span style={{"color":"#E8C877"}}>
-                              {"|"}
-                            </span>
-                            {T(s?.e3)}
-                          </span>
-                          {" "}
-                          <h1 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(32px,3.3vw,46px)","lineHeight":"1.12","fontWeight":"500","letterSpacing":"-.01em","textWrap":"pretty"}}>
-                            {T(s?.t1)}
-                            {" "}
-                            <em style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
-                              {T(s?.em)}
-                            </em>
-                            {" "}
-                            {T(s?.t2)}
-                          </h1>
-                          {" "}
-                          <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"17px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"500px"}}>
-                            {T(s?.x)}
-                          </p>
-                          {" "}
-                          <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","marginTop":"6px"}}>
-                            {" "}
-                            <a href={s?.h1} onClick={s?.o1} style={{"background":"#B31E24","color":"#fff","fontWeight":"600","fontSize":"16px","padding":"14px 22px","borderRadius":"4px"}} className={cx("hh")}>
-                              {T(s?.c1)}
-                            </a>
-                            {" "}
-                            <a href={s?.h2} onClick={s?.o2} style={{"border":"1px solid rgba(255,255,255,.45)","color":"#fff","fontWeight":"600","fontSize":"16px","padding":"13px 22px","borderRadius":"4px"}} className={cx("hi")}>
-                              {T(s?.c2)}
-                            </a>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
-                        {" "}
-                        {s?.isStack ? (
-                          <>
-                            {T(s?.stack)}
-                          </>
-                        ) : null}
-                        {" "}
-                        {s?.isCover ? (
-                          <>
-                            {" "}
-                            <a href={s?.h1} style={{"justifySelf":"center","display":"block","width":"min(100%,320px)","aspectRatio":"3/4","borderRadius":"4px","overflow":"hidden","background":"#2a2620","boxShadow":"0 30px 70px rgba(0,0,0,.55)","transform":"rotate(-2deg)"}} className={cx("hj")}>
-                              <img src={s?.img} alt={s?.alt} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
-                            </a>
-                            {" "}
-                          </>
-                        ) : null}
-                        {" "}
-                        {s?.isPhoto ? (
-                          <>
-                            {" "}
-                            <div style={{"aspectRatio":"16/9","borderRadius":"6px","overflow":"hidden","background":"#2a2620","boxShadow":"0 24px 60px rgba(0,0,0,.35)"}}>
-                              <img src={s?.img} alt={""} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
-                            </div>
-                            {" "}
-                          </>
-                        ) : null}
-                        {" "}
-                      </div>
-                      {" "}
-                    </Fragment>
-                  ))}
-                  {" "}
-                  <div style={{"display":"flex","alignItems":"center","justifyContent":"space-between","gap":"16px"}}>
-                    {" "}
-                    <div style={{"display":"flex","gap":"8px","alignItems":"center"}}>
-                      {" "}
-                      {L(v.dots).map((d: any, i11: number) => (
-                        <Fragment key={i11}>
-                          {" "}
-                          <button onClick={d?.onClick} aria-label={d?.label} style={S(`width:${Q(d?.w)};height:10px;border-radius:999px;border:0;background:${Q(d?.bg)};cursor:pointer;padding:0;transition:width .25s`)}></button>
-                          {" "}
-                        </Fragment>
-                      ))}
-                      {" "}
-                    </div>
-                    {" "}
-                    <div style={{"display":"flex","gap":"8px"}}>
-                      {" "}
-                      <button onClick={v.prevSlide} aria-label={"Previous slide"} style={{"width":"44px","height":"44px","borderRadius":"50%","border":"1px solid rgba(255,255,255,.35)","background":"transparent","color":"#fff","fontSize":"22px","cursor":"pointer"}} className={cx("hk")}>
-                        {"‹"}
-                      </button>
-                      {" "}
-                      <button onClick={v.nextSlide} aria-label={"Next slide"} style={{"width":"44px","height":"44px","borderRadius":"50%","border":"1px solid rgba(255,255,255,.35)","background":"transparent","color":"#fff","fontSize":"22px","cursor":"pointer"}} className={cx("hk")}>
-                        {"›"}
-                      </button>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-              </section>
+              {T(v.heroCard)}
               {" "}
               <section data-screen-label={"Top stories"} style={{"maxWidth":"1240px","margin":"0 auto","padding":"72px 20px 0"}}>
                 {" "}
@@ -3113,15 +2980,15 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"display":"flex","gap":"8px","alignItems":"center"}}>
                       {" "}
-                      <button onClick={v.newsPrev} aria-label={"Scroll back"} style={{"width":"42px","height":"42px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","fontSize":"20px","cursor":"pointer","color":"#3E3C3D"}} className={cx("hl")}>
+                      <button onClick={v.newsPrev} aria-label={"Scroll back"} style={{"width":"42px","height":"42px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","fontSize":"20px","cursor":"pointer","color":"#3E3C3D"}} className={cx("hf")}>
                         {"‹"}
                       </button>
                       {" "}
-                      <button onClick={v.newsNext} aria-label={"Scroll forward"} style={{"width":"42px","height":"42px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","fontSize":"20px","cursor":"pointer","color":"#3E3C3D"}} className={cx("hl")}>
+                      <button onClick={v.newsNext} aria-label={"Scroll forward"} style={{"width":"42px","height":"42px","borderRadius":"50%","border":"1px solid #E3DACA","background":"#FCF8EF","fontSize":"20px","cursor":"pointer","color":"#3E3C3D"}} className={cx("hf")}>
                         {"›"}
                       </button>
                       {" "}
-                      <button onClick={v.openNews} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer","marginLeft":"6px"}} className={cx("hl")}>
+                      <button onClick={v.openNews} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer","marginLeft":"6px"}} className={cx("hf")}>
                         {"All news"}
                       </button>
                       {" "}
@@ -3134,7 +3001,7 @@ export function View({ v }: { v: any }) {
                     {L(v.news).map((a: any, i10: number) => (
                       <Fragment key={i10}>
                         {" "}
-                        <a href={a?.href} style={{"flex":"0 0 285px","scrollSnapAlign":"start","background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D"}} className={cx("hm")}>
+                        <a href={a?.href} style={{"flex":"0 0 285px","scrollSnapAlign":"start","background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D"}} className={cx("hg")}>
                           {" "}
                           <div style={{"aspectRatio":"3/2","background":"#F2EADA"}}>
                             <img src={a?.img} alt={a?.alt} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -3221,7 +3088,7 @@ export function View({ v }: { v: any }) {
                       </strong>
                       {"."}
                     </p>
-                    <button onClick={v.openInterviews} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hl")}>
+                    <button onClick={v.openInterviews} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hf")}>
                       {"View all interviews →"}
                     </button>
                   </div>
@@ -3245,7 +3112,7 @@ export function View({ v }: { v: any }) {
                       {"Read the full issue free online."}
                     </p>
                     {" "}
-                    <a href={v.issuu} style={{"background":"#FCF8EF","color":"#3E3C3D","fontWeight":"600","fontSize":"16px","padding":"12px 16px","textAlign":"center","borderRadius":"4px"}} className={cx("hn")}>
+                    <a href={v.issuu} style={{"background":"#FCF8EF","color":"#3E3C3D","fontWeight":"600","fontSize":"16px","padding":"12px 16px","textAlign":"center","borderRadius":"4px"}} className={cx("hh")}>
                       {"Read the issue"}
                     </a>
                     {" "}
@@ -3310,7 +3177,7 @@ export function View({ v }: { v: any }) {
                   {L(v.featItems).map((a: any, i9: number) => (
                     <Fragment key={i9}>
                       {" "}
-                      <article style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s"}} className={cx("ho")}>
+                      <article style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s"}} className={cx("hi")}>
                         {" "}
                         <a href={a?.href} style={{"display":"block","aspectRatio":"16/9","background":"#F2EADA"}}>
                           <img src={a?.img} alt={a?.alt} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -3369,7 +3236,7 @@ export function View({ v }: { v: any }) {
                     </strong>
                     {" for Canadian women in business, new every week."}
                   </p>
-                  <button onClick={v.featAll} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hl")}>
+                  <button onClick={v.featAll} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hf")}>
                     {"View all articles →"}
                   </button>
                 </div>
@@ -3441,7 +3308,7 @@ export function View({ v }: { v: any }) {
                       </Fragment>
                     ))}
                     {" "}
-                    <button onClick={v.openFinance} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer","alignSelf":"flex-start","marginTop":"20px"}} className={cx("hl")}>
+                    <button onClick={v.openFinance} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer","alignSelf":"flex-start","marginTop":"20px"}} className={cx("hf")}>
                       {"All finance coverage →"}
                     </button>
                     {" "}
@@ -3475,11 +3342,11 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","marginTop":"6px"}}>
                       {" "}
-                      <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"background":"#B31E24","color":"#fff","fontWeight":"600","fontSize":"16px","padding":"14px 22px","borderRadius":"4px"}} className={cx("hh")}>
+                      <a href={(v.toNewsletter as any)?.href || "#newsletter"} onClick={v.toNewsletter} style={{"background":"#B31E24","color":"#fff","fontWeight":"600","fontSize":"16px","padding":"14px 22px","borderRadius":"4px"}} className={cx("hj")}>
                         {"Subscribe free"}
                       </a>
                       {" "}
-                      <a href={v.issuu} style={{"border":"1px solid rgba(255,255,255,.45)","color":"#fff","fontWeight":"600","fontSize":"16px","padding":"13px 22px","borderRadius":"4px"}} className={cx("hi")}>
+                      <a href={v.issuu} style={{"border":"1px solid rgba(255,255,255,.45)","color":"#fff","fontWeight":"600","fontSize":"16px","padding":"13px 22px","borderRadius":"4px"}} className={cx("hk")}>
                         {"Read the latest issue"}
                       </a>
                       {" "}
@@ -3563,7 +3430,7 @@ export function View({ v }: { v: any }) {
                       </Fragment>
                     ))}
                     {" "}
-                    <button onClick={v.openLeadership} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer","alignSelf":"flex-start","marginTop":"20px"}} className={cx("hl")}>
+                    <button onClick={v.openLeadership} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer","alignSelf":"flex-start","marginTop":"20px"}} className={cx("hf")}>
                       {"All leadership coverage →"}
                     </button>
                     {" "}
@@ -3594,7 +3461,7 @@ export function View({ v }: { v: any }) {
                     {L(v.exploreCards).map((c: any, i10: number) => (
                       <Fragment key={i10}>
                         {" "}
-                        <a href={(c?.onClick as any)?.href || "#"} onClick={c?.onClick} style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D"}} className={cx("hm")}>
+                        <a href={(c?.onClick as any)?.href || "#"} onClick={c?.onClick} style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D"}} className={cx("hg")}>
                           {" "}
                           <div style={{"position":"relative","aspectRatio":"16/9","background":"#F2EADA"}}>
                             <img src={c?.img} alt={""} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -3672,11 +3539,11 @@ export function View({ v }: { v: any }) {
                     {" "}
                     <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","marginTop":"6px"}}>
                       {" "}
-                      <a href={v.spot?.href} style={{"display":"inline-flex","alignItems":"center","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"13px 22px","borderRadius":"4px","cursor":"pointer"}} className={cx("hp")}>
+                      <a href={v.spot?.href} style={{"display":"inline-flex","alignItems":"center","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"13px 22px","borderRadius":"4px","cursor":"pointer"}} className={cx("hl")}>
                         {"Read the interview"}
                       </a>
                       {" "}
-                      <button onClick={v.openInterviews} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hl")}>
+                      <button onClick={v.openInterviews} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hf")}>
                         {"Meet more entrepreneurs"}
                       </button>
                       {" "}
@@ -3711,7 +3578,7 @@ export function View({ v }: { v: any }) {
                   {L(v.tools).map((t: any, i9: number) => (
                     <Fragment key={i9}>
                       {" "}
-                      <button role={"tab"} aria-selected={t?.sel} onClick={t?.onClick} style={S(`text-align:left;font:inherit;cursor:pointer;background:${Q(t?.bg)};color:${Q(t?.fg)};border:1px solid ${Q(t?.bd)};border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:6px`)} className={cx("hq")}>
+                      <button role={"tab"} aria-selected={t?.sel} onClick={t?.onClick} style={S(`text-align:left;font:inherit;cursor:pointer;background:${Q(t?.bg)};color:${Q(t?.fg)};border:1px solid ${Q(t?.bd)};border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:6px`)} className={cx("hm")}>
                         {" "}
                         <span style={{"fontSize":"18px","fontWeight":"600"}}>
                           {T(t?.name)}
@@ -3903,11 +3770,11 @@ export function View({ v }: { v: any }) {
                       {" "}
                       <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","marginTop":"6px"}}>
                         {" "}
-                        <a href={v.bwLead?.href} style={{"display":"inline-flex","alignItems":"center","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"13px 22px","borderRadius":"4px","cursor":"pointer"}} className={cx("hp")}>
+                        <a href={v.bwLead?.href} style={{"display":"inline-flex","alignItems":"center","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"13px 22px","borderRadius":"4px","cursor":"pointer"}} className={cx("hl")}>
                           {"Read her story"}
                         </a>
                         {" "}
-                        <a href={(v.toContact as any)?.href || "#"} onClick={v.toContact} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hr")}>
+                        <a href={(v.toContact as any)?.href || "#"} onClick={v.toContact} style={{"display":"inline-flex","alignItems":"center","gap":"6px","border":"1px solid #E3DACA","background":"#FCF8EF","color":"#3E3C3D","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"11px 18px","borderRadius":"4px","cursor":"pointer"}} className={cx("hn")}>
                           {"Nominate someone"}
                         </a>
                         {" "}
@@ -4040,7 +3907,7 @@ export function View({ v }: { v: any }) {
                     {" "}
                   </div>
                   {" "}
-                  <button onClick={v.openPodcastPage} style={{"background":"#FCF8EF","color":"#3E3C3D","fontWeight":"600","fontSize":"16px","padding":"14px 22px","borderRadius":"4px"}} className={cx("hn")}>
+                  <button onClick={v.openPodcastPage} style={{"background":"#FCF8EF","color":"#3E3C3D","fontWeight":"600","fontSize":"16px","padding":"14px 22px","borderRadius":"4px"}} className={cx("hh")}>
                     {"Explore all episodes →"}
                   </button>
                   {" "}
@@ -4049,7 +3916,7 @@ export function View({ v }: { v: any }) {
                     {L(v.episodesTop).map((a: any, i10: number) => (
                       <Fragment key={i10}>
                         {" "}
-                        <a href={a?.href} style={{"display":"flex","flexDirection":"column","gap":"12px","color":"#FCF8EF"}} className={cx("h4")}>
+                        <a href={a?.href} style={{"display":"flex","flexDirection":"column","gap":"12px","color":"#FCF8EF"}} className={cx("h0")}>
                           {" "}
                           <div style={{"aspectRatio":"16/9","borderRadius":"4px","overflow":"hidden","background":"#2a2620"}}>
                             <img src={a?.img} alt={a?.alt} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -4091,7 +3958,7 @@ export function View({ v }: { v: any }) {
                 {" "}
                 <div style={{"display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(300px,1fr))","gap":"24px"}}>
                   {" "}
-                  <a href={"https://sheandsuccessawards.ca/"} style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D"}} className={cx("hm")}>
+                  <a href={"https://sheandsuccessawards.ca/"} style={{"background":"#FCF8EF","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D"}} className={cx("hg")}>
                     {" "}
                     <div style={{"aspectRatio":"16/9","background":"#F2EADA"}}>
                       <img src={"https://hnspmjkodhlefntvsvrw.supabase.co/storage/v1/object/public/media/Azhar-1080jpg.jpeg"} alt={"She & Success Awards"} loading={"lazy"} style={{"width":"100%","height":"100%","objectFit":"cover","objectPosition":"center top","display":"block"}} />
@@ -4119,7 +3986,7 @@ export function View({ v }: { v: any }) {
                     {" "}
                   </a>
                   {" "}
-                  <a href={"https://sheandsuccessfoundation.ca/"} style={{"background":"#F2EADA","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D","padding":"28px","gap":"10px","justifyContent":"flex-end","minHeight":"280px"}} className={cx("hm")}>
+                  <a href={"https://sheandsuccessfoundation.ca/"} style={{"background":"#F2EADA","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#3E3C3D","padding":"28px","gap":"10px","justifyContent":"flex-end","minHeight":"280px"}} className={cx("hg")}>
                     {" "}
                     <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
                       {"Foundation"}
@@ -4139,7 +4006,7 @@ export function View({ v }: { v: any }) {
                     {" "}
                   </a>
                   {" "}
-                  <a href={"/contact-us/?topic=story"} style={{"background":"#B31E24","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#fff","borderColor":"#B31E24","padding":"28px","gap":"10px","justifyContent":"flex-end","minHeight":"280px"}} className={cx("hs")}>
+                  <a href={"/contact-us/?topic=story"} style={{"background":"#B31E24","border":"1px solid #E3DACA","borderRadius":"6px","overflow":"hidden","display":"flex","flexDirection":"column","transition":"box-shadow .2s","color":"#fff","borderColor":"#B31E24","padding":"28px","gap":"10px","justifyContent":"flex-end","minHeight":"280px"}} className={cx("ho")}>
                     {" "}
                     <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#F2EADA"}}>
                       {"Contribute"}
@@ -4184,7 +4051,7 @@ export function View({ v }: { v: any }) {
                     {L(v.provTiles).map((p: any, i10: number) => (
                       <Fragment key={i10}>
                         {" "}
-                        <a href={(p?.onClick as any)?.href || "#"} onClick={p?.onClick} style={S(`border:1px solid #E3DACA;border-radius:6px;background:#FCF8EF;padding:22px;display:flex;flex-direction:column;gap:10px;min-height:150px;color:#3E3C3D;opacity:${Q(p?.op)};transform:${Q(p?.tf)};transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.25,1),box-shadow .3s ease,border-color .3s ease;transition-delay:${Q(p?.delay)}`)} className={cx("ht")}>
+                        <a href={(p?.onClick as any)?.href || "#"} onClick={p?.onClick} style={S(`border:1px solid #E3DACA;border-radius:6px;background:#FCF8EF;padding:22px;display:flex;flex-direction:column;gap:10px;min-height:150px;color:#3E3C3D;opacity:${Q(p?.op)};transform:${Q(p?.tf)};transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.25,1),box-shadow .3s ease,border-color .3s ease;transition-delay:${Q(p?.delay)}`)} className={cx("hp")}>
                           {" "}
                           <div style={{"display":"flex","justifyContent":"space-between","alignItems":"baseline","gap":"10px"}}>
                             {" "}
@@ -4352,7 +4219,7 @@ export function View({ v }: { v: any }) {
                             {T(v.consentError)}
                           </span>
                           {" "}
-                          <button type={"submit"} style={{"gridColumn":"1/-1","display":"inline-flex","alignItems":"center","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"13px 22px","borderRadius":"4px","cursor":"pointer","justifyContent":"center","height":"50px"}} className={cx("hf")}>
+                          <button type={"submit"} style={{"gridColumn":"1/-1","display":"inline-flex","alignItems":"center","border":"0","background":"#B31E24","color":"#fff","font":"inherit","fontSize":"16px","fontWeight":"600","padding":"13px 22px","borderRadius":"4px","cursor":"pointer","justifyContent":"center","height":"50px"}} className={cx("hd")}>
                             {"Get the Briefing"}
                           </button>
                           {" "}
@@ -4387,19 +4254,19 @@ export function View({ v }: { v: any }) {
               {" "}
               <div style={{"display":"flex","gap":"8px","flexWrap":"wrap"}}>
                 {" "}
-                <a href={"https://www.linkedin.com/company/she-and-success-business-magazine"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("hc")}>
+                <a href={"https://www.linkedin.com/company/she-and-success-business-magazine"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("h9")}>
                   {"LinkedIn"}
                 </a>
                 {" "}
-                <a href={"https://www.instagram.com/sheandsuccess_businessmagazine/"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("hc")}>
+                <a href={"https://www.instagram.com/sheandsuccess_businessmagazine/"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("h9")}>
                   {"Instagram"}
                 </a>
                 {" "}
-                <a href={"https://www.facebook.com/sheandsuccessbusinessmagazine/"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("hc")}>
+                <a href={"https://www.facebook.com/sheandsuccessbusinessmagazine/"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("h9")}>
                   {"Facebook"}
                 </a>
                 {" "}
-                <a href={"https://x.com/shesuccessmag"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("hc")}>
+                <a href={"https://x.com/shesuccessmag"} style={{"border":"1px solid #3E3C3D","borderRadius":"999px","padding":"7px 12px","fontSize":"16px","color":"#fff"}} className={cx("h9")}>
                   {"X"}
                 </a>
                 {" "}
