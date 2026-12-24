@@ -17,7 +17,7 @@
 .aw-hc .hc-steps .hc-ne.in{display:inline-block;margin:0 0 0 12px;vertical-align:baseline}
 .aw-hc .hc-steps a:hover{color:var(--gold)}
 /* slide 2: dark panel with the class of 2026, light list of winners */
-.aw2{display:grid;grid-template-columns:minmax(320px,32%) 1fr}
+.aw2{display:grid;grid-template-columns:calc(max(0px,(100% - 1444px)/2) + min(32%,460px)) 1fr}
 .aw2-l{position:relative;overflow:hidden;background:#17140F;padding:72px 40px 0 max(62px,calc((100vw - 1444px)/2 + 62px))}
 .aw2-lc{position:relative;z-index:2}
 .aw2-l .hc-h{font-size:clamp(54px,5.2vw,80px)}
