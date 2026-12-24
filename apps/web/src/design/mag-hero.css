@@ -56,3 +56,22 @@
   .mag1-img{left:44%;width:52%}
   .mag-hc .mag1 h1{font-size:clamp(50px,5.6vw,70px)}
 }
+/* Dark-to-gold backdrop on all three slides (Dec 2026): deep brown on the text side, glowing to She & Success gold behind
+   the photo. Photos fade into it with a mask, so the gold shows through instead of a flat colour band. */
+.mag-hc .hc-slide{--s-bg:#17150F}
+.mag-hc .mag1 .hc-panel,.mag-hc .mag2 .hc-panel{background:radial-gradient(ellipse 62% 120% at 68% 50%,#C1911A 0%,#8A6514 34%,#3A2B10 66%,#17150F 100%)}
+.mag-hc .mag3 .hc-panel{background:radial-gradient(ellipse 62% 120% at 30% 50%,#C1911A 0%,#8A6514 34%,#3A2B10 66%,#17150F 100%)}
+.mag-hc .hc-media::before{display:none}
+.mag-hc .hc-media.r img{object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.mag-hc .hc-media.l img{object-position:50% 40%;-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 22%);mask-image:linear-gradient(270deg,transparent 0,#000 22%)}
+.mag1-img img{object-position:50% 20%}
+.mag-hc .mag1 .hc-quote .q,.mag-hc .mag1 .hc-quote .rule{color:#E2B23A}
+.mag-hc .mag1 .hc-quote .rule{background:#E2B23A}
+.mag-hc .hc-eb{color:#E2B23A}
+.mag-hc .hc-eb::after{background:#E2B23A}
+.mag-hc .hc-h em,.mag-hc h1 em{color:#E2B23A}
+.mag-hc .hc-btn{background:#C1911A;color:#17150F!important}
+@media (max-width:1023.98px){
+  .mag-hc .hc-media.r img,.mag-hc .hc-media.l img,.mag1-img img{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 18%);mask-image:linear-gradient(0deg,transparent 0,#000 18%)}
+}
+.mag-hc .mag3 .hc-media.l img{object-position:50% 0}

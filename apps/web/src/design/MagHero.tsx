@@ -52,10 +52,10 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
     <section ref={ref} className="hc mag-hc" data-hero aria-roledescription="carousel" aria-label="Highlights">
       <div className="hc-slides">
         {/* 01 — Inaugural cover */}
-        <div className="hc-slide hc-light on mag1" data-slide data-theme="light" role="group" aria-roledescription="slide" aria-label="1 of 3">
+        <div className="hc-slide hc-gold on mag1" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="1 of 3">
           <div className="hc-panel">
             <figure className="hc-media mag1-img">
-              <img src="/design/hero/mag-hero-cover.jpg" alt="Hon. Rechie Valdez and Kripa Anand holding the framed first She & Success cover" width={698} height={663} fetchPriority="high" />
+              <img src="/design/hero/mag-hero-photo-1.jpg" alt="The She & Success team celebrating with a framed copy of the first cover" width={1100} height={1222} fetchPriority="high" />
             </figure>
             <div className="hc-inner">
               <div className="hc-copy">
@@ -81,7 +81,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
               <small>October 2025</small>
             </aside>
           </div>
-          <div className="hc-strip">
+          <div className="hc-strip hc-on-cream">
             <div className="hc-strip-top">
               <h2>Editor’s picks</h2>
               <a className="hc-more" href="/latest/">
@@ -115,14 +115,10 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
         </div>
 
         {/* 02 — From Kripa's desk */}
-        <div className="hc-slide hc-dark mag2" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
+        <div className="hc-slide hc-gold mag2" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
           <div className="hc-panel">
             <figure className="hc-media r" style={{ ['--mwf' as string]: 0.52 }}>
-              <img src="/design/hero/mag-hero-kripa.jpg" alt="Kripa Anand, Founder and Editor, in the podcast studio" width={825} height={649} loading="lazy" />
-              <figcaption className="hc-badge">
-                <b>Kripa Anand</b>
-                <span>Founder &amp; Editor</span>
-              </figcaption>
+              <img src="/design/hero/mag-hero-photo-2.jpg" alt="Kripa Anand with the She & Success team in front of the magazine media wall" width={1100} height={1010} loading="lazy" />
             </figure>
             <div className="hc-inner">
               <div className="hc-copy">
@@ -168,10 +164,10 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
         </div>
 
         {/* 03 — The magazine archive */}
-        <div className="hc-slide hc-light mag3" data-slide data-theme="light" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
+        <div className="hc-slide hc-gold mag3" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
           <div className="hc-panel">
             <figure className="hc-media l" style={{ ['--mwf' as string]: 0.52 }}>
-              <img src="/design/hero/mag-hero-books.jpg" alt="" width={819} height={555} loading="lazy" />
+              <img src="/design/hero/mag-hero-photo-3.jpg" alt="The CanadianSME and She & Success team under the Building Canada’s Small Business Community sign" width={1400} height={989} loading="lazy" />
             </figure>
             <div className="hc-inner">
               <div className="hc-copy right">
@@ -189,7 +185,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
               </div>
             </div>
           </div>
-          <div className="hc-strip">
+          <div className="hc-strip hc-on-cream">
             <div className="hc-side" style={{ paddingTop: 30 }}>
               <div>
                 <p className="hc-eb2">From the archive</p>
