@@ -2882,6 +2882,41 @@ export function View({ v }: { v: any }) {
               {" "}
               {T(v.heroCard)}
               {" "}
+              <section data-screen-label={"About She & Success"} style={{"maxWidth":"1240px","margin":"0 auto","padding":"76px 20px 8px"}}>
+                {" "}
+                <div style={{"display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(min(100%,420px),1fr))","gap":"24px 72px","alignItems":"end","borderBottom":"1px solid #E3DACA","paddingBottom":"56px"}}>
+                  {" "}
+                  <div style={{"display":"flex","flexDirection":"column","gap":"14px"}}>
+                    {" "}
+                    <span style={{"fontSize":"16px","fontWeight":"600","letterSpacing":".24em","textTransform":"uppercase","color":"#B31E24"}}>
+                      {"She & Success"}
+                    </span>
+                    {" "}
+                    <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(44px,5.2vw,72px)","lineHeight":"1.04","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
+                      <em style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontWeight":"500","color":"#B31E24"}}>
+                        {"Success"}
+                      </em>
+                      {" looks like this."}
+                    </h2>
+                    {" "}
+                  </div>
+                  {" "}
+                  <div style={{"display":"flex","flexDirection":"column","gap":"14px","paddingBottom":"6px"}}>
+                    {" "}
+                    <p style={{"margin":"0","fontFamily":"'Cormorant Garamond',Georgia,serif","fontSize":"clamp(24px,2.2vw,30px)","lineHeight":"1.25","color":"#3E3C3D","textWrap":"pretty"}}>
+                      {"A national publication dedicated to women of ambition, influence and impact."}
+                    </p>
+                    {" "}
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
+                      {"Celebrating entrepreneurs, corporate leaders, changemakers and emerging voices across Canada, each defining success on her own terms."}
+                    </p>
+                    {" "}
+                  </div>
+                  {" "}
+                </div>
+                {" "}
+              </section>
+              {" "}
               <section data-screen-label={"Top stories"} style={{"maxWidth":"1240px","margin":"0 auto","padding":"72px 20px 0"}}>
                 {" "}
                 <div style={{"display":"flex","flexDirection":"column","gap":"8px","maxWidth":"760px","marginBottom":"28px"}}>
@@ -3329,11 +3364,11 @@ export function View({ v }: { v: any }) {
                     </span>
                     {" "}
                     <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(44px,5.2vw,72px)","lineHeight":"1.06","fontWeight":"500","letterSpacing":"-.01em","textWrap":"pretty"}}>
-                      {"Stories that build. "}
+                      {"You see the "}
                       <em style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontWeight":"500","color":"#E8C877"}}>
-                        {"Success"}
+                        {"success"}
                       </em>
-                      {" that lasts."}
+                      {". We tell the story."}
                     </h2>
                     {" "}
                     <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#E3DACA","maxWidth":"520px"}}>
