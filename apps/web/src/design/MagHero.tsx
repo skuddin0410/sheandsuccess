@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 
-import { initHeroCard } from './herocard'
+import { initHeader, initHeroCard } from './herocard'
 
 /**
  * Home-page hero card from the "She & Success Websites" design PDF (pages 1–4): three slides (inaugural cover,
@@ -31,7 +31,18 @@ const FIRST = [
 
 export default function MagHero({ issues }: { issues: HeroIssue[] }) {
   const ref = useRef<HTMLElement>(null)
-  useEffect(() => (ref.current ? initHeroCard(ref.current) : undefined), [])
+  useEffect(() => {
+    if (!ref.current) return
+    const offHero = initHeroCard(ref.current)
+    // The header goes back to light once the page is scrolled past the hero.
+    const head = document.querySelector<HTMLElement>('.xh')
+    const offHead = head ? initHeader(head) : () => {}
+    return () => {
+      offHero()
+      offHead()
+      head?.classList.remove('xh-scrolled')
+    }
+  }, [])
   // The first four issues: the reader's own covers and links when available, otherwise the design's covers.
   const covers = FIRST.map(([month, img]) => {
     const i = issues.find((x) => x.month === month)
@@ -106,7 +117,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
         {/* 02 — From Kripa's desk */}
         <div className="hc-slide hc-dark mag2" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
           <div className="hc-panel">
-            <figure className="hc-media r" style={{ ['--mw' as string]: '52%' }}>
+            <figure className="hc-media r" style={{ ['--mwf' as string]: 0.52 }}>
               <img src="/design/hero/mag-hero-kripa.jpg" alt="Kripa Anand, Founder and Editor, in the podcast studio" width={825} height={649} loading="lazy" />
               <figcaption className="hc-badge">
                 <b>Kripa Anand</b>
@@ -159,7 +170,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
         {/* 03 — The magazine archive */}
         <div className="hc-slide hc-light mag3" data-slide data-theme="light" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
           <div className="hc-panel">
-            <figure className="hc-media l" style={{ ['--mw' as string]: '52%' }}>
+            <figure className="hc-media l" style={{ ['--mwf' as string]: 0.52 }}>
               <img src="/design/hero/mag-hero-books.jpg" alt="" width={819} height={555} loading="lazy" />
             </figure>
             <div className="hc-inner">

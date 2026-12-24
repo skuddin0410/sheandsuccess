@@ -43,7 +43,7 @@ const share = [
 export const HERO = `<section class="hc fd-hc" data-hero aria-roledescription="carousel" aria-label="Highlights">
 <div class="hc-slides">
 <div class="hc-slide hc-dark on" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="1 of 3">
-  <div class="hc-panel"><figure class="hc-media r" style="--mw:58%"><img src="/hero/fd-hero-toronto.jpg" alt="She &amp; Success community members celebrating together in Toronto" width="836" height="654" fetchpriority="high"><figcaption class="hc-chip">Our community in Toronto</figcaption></figure>
+  <div class="hc-panel"><figure class="hc-media r" style="--mwf:.58"><img src="/hero/fd-hero-toronto.jpg" alt="She &amp; Success community members celebrating together in Toronto" width="836" height="654" fetchpriority="high"><figcaption class="hc-chip">Our community in Toronto</figcaption></figure>
   <div class="hc-inner"><div class="hc-copy"><p class="hc-eb">Mentorship across Canada</p>
   <h1>Who do you call<br> <em>when it’s your call?</em></h1>
   <p class="hc-p">You’re setting a price, hiring your first employee or walking into a bank. Talk it through with a woman who’s been there.</p>
@@ -52,7 +52,7 @@ export const HERO = `<section class="hc fd-hc" data-hero aria-roledescription="c
   <div class="hc-qs">${qs.map(([k, t, h]) => `<a href="${h}"><span class="hc-k">${k}</span><span class="hc-t">${t}${NE()}</span></a>`).join('')}</div></div>
 </div>
 <div class="hc-slide hc-light hc-redbtn" data-slide data-theme="light" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
-  <div class="hc-panel"><figure class="hc-media r" style="--mw:56%"><img src="/hero/fd-hero-notebook.jpg" alt="" width="880" height="635" loading="lazy"></figure>
+  <div class="hc-panel"><figure class="hc-media r" style="--mwf:.56"><img src="/hero/fd-hero-notebook.jpg" alt="" width="880" height="635" loading="lazy"></figure>
   <div class="hc-inner"><div class="hc-copy"><p class="hc-eb">Our first workshop</p>
   <p class="hc-h" role="heading" aria-level="2">What can I<br> <em>pay myself?</em></p>
   <p class="hc-p">Sales change every month. Your bills don’t. Revisit Financial Clarity for Women in Business, our first workshop with Naila Qazi.</p>

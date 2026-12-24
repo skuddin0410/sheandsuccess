@@ -51,9 +51,9 @@ export function hero() {
   return `<section class="hc aw-hc" data-hero aria-roledescription="carousel" aria-label="Highlights">
 <div class="hc-slides">
 <div class="hc-slide hc-gold on" data-slide data-theme="gold" role="group" aria-roledescription="slide" aria-label="1 of 3">
-  <div class="hc-panel"><figure class="hc-media r" style="--mw:58%"><img src="/img/hero/aw-hero-leaves.jpg" alt="" width="913" height="650" fetchpriority="high"></figure>
+  <div class="hc-panel"><figure class="hc-media r" style="--mwf:.58"><img src="/img/hero/aw-hero-leaves.jpg" alt="" width="913" height="650" fetchpriority="high"></figure>
   <div class="hc-inner"><div class="hc-copy"><p class="hc-eb">Inaugural awards&nbsp;&nbsp;/&nbsp;&nbsp;2026</p>
-  <h1>Her name, <em>in lights.</em></h1>
+  <h1>Her name,<br> <em>in lights.</em></h1>
   <p class="hc-p">A healthcare founder. A donor drive. A Fairtrade banana company. Meet the ten winners of our first national business awards.</p>
   <div class="hc-btns"><a class="hc-btn" href="/winners">Meet the 2026 winners ${ARR}</a><a class="hc-link" href="/#celebration">${PLAY}Watch the ceremony</a></div></div></div></div>
   <div class="hc-strip"><div class="hc-strip-top"><h2>The winners</h2><a class="hc-more" href="/winners">View all ten ${ARR}</a></div><div class="hc-cols">${top3}</div></div>
@@ -67,7 +67,7 @@ export function hero() {
   <div class="aw2-foot"><a class="hc-link" href="/#celebration">${PLAY}Watch the 2026 celebration</a><a class="hc-more" href="/judging-panel">How judging works ${ARR}</a></div></div></div>
 </div>
 <div class="hc-slide hc-gold" data-slide data-theme="gold" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
-  <div class="hc-panel"><figure class="hc-media l" style="--mw:55%"><img src="/img/hero/aw-hero-2027.jpg" alt="" width="875" height="653" loading="lazy"></figure>
+  <div class="hc-panel"><figure class="hc-media l" style="--mwf:.55"><img src="/img/hero/aw-hero-2027.jpg" alt="" width="875" height="653" loading="lazy"></figure>
   <div class="hc-inner"><div class="hc-copy right"><p class="hc-eb">Chapter 2&nbsp;&nbsp;/&nbsp;&nbsp;Coming soon</p>
   <p class="hc-h" role="heading" aria-level="2">Whose name <em>came to mind?</em></p>
   <p class="hc-p">The woman who gave you your first contract. The one who just landed hers. Maybe it’s you.</p>
