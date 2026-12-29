@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react'
 import { initHeader, initHeroCard } from './herocard'
 
 /**
- * Home-page hero card from the "She & Success Websites" design PDF (pages 1–4): four slides with the team's own photos and
+ * Home-page hero card from the "She & Success Websites" design PDF (pages 1–4): three slides with the team's own photos and
  * taglines (Kripa's edits, Dec 2026), each with its own strip underneath. The header follows the slide's colour.
  */
 export type HeroIssue = { slug?: string; month: string; cover: string }
@@ -50,7 +50,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
   return (
     <section ref={ref} className="hc mag-hc" data-hero aria-roledescription="carousel" aria-label="Highlights">
       <div className="hc-slides">
-        <div className="hc-slide hc-gold on mag-s mag1" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="1 of 4">
+        <div className="hc-slide hc-gold on mag-s mag1" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="1 of 3">
           <div className="hc-panel">
             <figure className="hc-media r" style={{ ['--mwf' as string]: 0.52 }}>
               <img src="/design/hero/mag-hero-photo-1.jpg" alt="The She & Success team celebrating with a framed copy of the first cover" width={1100} height={1222} fetchPriority="high" />
@@ -103,7 +103,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
           </div>
         </div>
 
-        <div className="hc-slide hc-gold mag-s mag2" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true" inert>
+        <div className="hc-slide hc-gold mag-s mag2" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
           <div className="hc-panel">
             <figure className="hc-media r" style={{ ['--mwf' as string]: 0.6 }}>
               <img src="/design/hero/mag-hero-photo-3.jpg" alt="The CanadianSME and She & Success team under the Building Canada’s Small Business Community sign" width={1400} height={989} loading="lazy" />
@@ -149,10 +149,10 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
           </div>
         </div>
 
-        <div className="hc-slide hc-gold mag-s mag3" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true" inert>
+        <div className="hc-slide hc-gold mag-s mag3 mag4" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
           <div className="hc-panel">
-            <figure className="hc-media r" style={{ ['--mwf' as string]: 0.52 }}>
-              <img src="/design/hero/mag-hero-photo-2.jpg" alt="Three women from the She & Success team in front of the magazine media wall" width={1100} height={1010} loading="lazy" />
+            <figure className="hc-media r" style={{ ['--mwf' as string]: 0.54 }}>
+              <img src="/design/hero/mag-hero-photo-4.jpg" alt="Three women at a Women Entrepreneurship Knowledge Hub event" width={800} height={534} loading="lazy" />
             </figure>
             <div className="hc-inner">
               <div className="hc-copy">
@@ -160,9 +160,12 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
                 <p className="hc-h mag-long" role="heading" aria-level={2}>
                   A national publication dedicated to women of <em>ambition, influence and impact.</em>
                 </p>
+                <p className="hc-p">
+                  Celebrating entrepreneurs, corporate leaders, changemakers and emerging voices across Canada, each defining success on her own terms.
+                </p>
                 <div className="hc-btns">
-                  <a className="hc-btn" href="/meet-the-founders/">
-                    Meet the co-founders <Arr />
+                  <a className="hc-btn" href="/newsletter/">
+                    Join the newsletter <Arr />
                   </a>
                 </div>
               </div>
@@ -194,39 +197,6 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
             </div>
           </div>
         </div>
-
-        <div className="hc-slide hc-gold mag-s mag4" data-slide data-theme="dark" role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true" inert>
-          <div className="hc-panel">
-            <figure className="hc-media r" style={{ ['--mwf' as string]: 0.54 }}>
-              <img src="/design/hero/mag-hero-photo-4.jpg" alt="Three women at a Women Entrepreneurship Knowledge Hub event" width={800} height={534} loading="lazy" />
-            </figure>
-            <div className="hc-inner">
-              <div className="hc-copy">
-                <p className="hc-eb">She &amp; Success</p>
-                <p className="hc-h mag-long" role="heading" aria-level={2}>
-                  Celebrating entrepreneurs, corporate leaders, changemakers and emerging voices across Canada, <em>each defining success on her own terms.</em>
-                </p>
-                <div className="hc-btns">
-                  <a className="hc-btn" href="/newsletter/">
-                    Join the newsletter <Arr />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="hc-strip hc-on-cream">
-            <div className="hc-side mag-join">
-              <div>
-                <p className="hc-eb2">The newsletter</p>
-                <h2>Join our newsletter family</h2>
-              </div>
-              <p>Get the magazine, new interviews and opportunities for women entrepreneurs in your inbox. Free to join, unsubscribe anytime.</p>
-              <a className="hc-more" href="/newsletter/">
-                Subscribe free <Arr />
-              </a>
-            </div>
-          </div>
-        </div>
       </div>
       <div className="hc-ctrl">
         <span className="hc-count">
@@ -236,7 +206,7 @@ export default function MagHero({ issues }: { issues: HeroIssue[] }) {
           <span className="hc-bar">
             <i data-bar />
           </span>
-          <span>04</span>
+          <span>03</span>
         </span>
         <button type="button" data-prev aria-label="Previous slide">
           <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true">
