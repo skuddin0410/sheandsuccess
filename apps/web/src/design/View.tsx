@@ -2981,15 +2981,27 @@ export function View({ v }: { v: any }) {
                     </span>
                     {" "}
                     <h2 style={{"fontFamily":"'Cormorant Garamond',Georgia,serif","margin":"0","fontSize":"clamp(40px,4.4vw,60px)","lineHeight":"1.06","fontWeight":"500","letterSpacing":"-.01em","color":"#3E3C3D","textWrap":"balance"}}>
-                      {"Meet the power duo behind She & Success"}
+                      {"Meet the Power Duo Behind She & Success"}
                     </h2>
                     {" "}
-                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"19px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
-                      {"Kripa Anand, a former journalist, broadcaster and host, and SK Uddin, founder of the CanadianSME Media Network."}
+                    <p style={{"margin":"0","fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontSize":"clamp(25px,2.2vw,30px)","lineHeight":"1.25","color":"#B31E24"}}>
+                      {"Two distinct journeys. One extraordinary vision."}
                     </p>
                     {" "}
                     <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
-                      {"Kripa brings the editorial instinct and human voice. SK brings the platform, reach and long-term infrastructure."}
+                      {"Kripa Anand, an entrepreneur, journalist, editor and media strategist in her twenties, with an instinct for storytelling and human connection, and SK Uddin, a serial entrepreneur, visionary and publisher with a passion for building influential business ecosystems, came together with a shared belief in the power of possibility."}
+                    </p>
+                    {" "}
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
+                      {"Their worlds of media, entrepreneurship, ambition and institution-building converged to create something bigger than a publication."}
+                    </p>
+                    {" "}
+                    <p style={{"margin":"0","fontFamily":"Lora,Georgia,serif","fontSize":"18px","lineHeight":"1.6","color":"#3E3C3D","textWrap":"pretty"}}>
+                      {"Together, they are shaping an institution where women’s ambition knows no boundaries, their achievements command recognition, and their influence shapes the future."}
+                    </p>
+                    {" "}
+                    <p style={{"margin":"0","fontFamily":"'Cormorant Garamond',Georgia,serif","fontStyle":"italic","fontSize":"clamp(25px,2.2vw,30px)","lineHeight":"1.25","color":"#3E3C3D"}}>
+                      {"Born in Canada. Built for the world."}
                     </p>
                     {" "}
                     <div style={{"display":"flex","gap":"12px","flexWrap":"wrap","alignItems":"center","marginTop":"6px"}}>

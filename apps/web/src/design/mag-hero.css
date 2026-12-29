@@ -66,11 +66,8 @@
 .mag-hc .mag1 .hc-media.r img{object-position:50% 22%}
 .mag-hc .mag2 .hc-media.r img{object-position:50% 60%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%);mask-image:linear-gradient(90deg,transparent 0,#000 12%)}
 .mag-hc .mag4 .hc-media.r img{object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%);mask-image:linear-gradient(90deg,transparent 0,#000 12%)}
-.mag-hc .mag-join{grid-template-columns:1.2fr 1.4fr auto;align-items:center;gap:56px;padding-top:34px}
-.mag-hc .mag-join p:not(.hc-eb2){font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;margin:0;color:#4E4943}
 @media (max-width:1023.98px){
   .mag-hc .mag-s .hc-copy{max-width:none}
-  .mag-hc .mag-join{grid-template-columns:1fr;gap:18px;padding-top:0}
 }
 @media (min-width:1024px){.mag-hc[data-slide="2"] .hc-ctrl{top:calc(clamp(430px,34.6vw,520px) - 76px)}}
 .mag-hc .mag3 .hc-media.r img{object-position:50% 0}
@@ -82,4 +79,15 @@
   [data-screen-label="Flip through"] .flip-grid a>div:first-child{padding:12px!important}
   [data-screen-label="Flip through"] .flip-grid a>div:first-child>span,[data-screen-label="Flip through"] .flip-grid a>div:last-child>span:last-child{display:none}
   [data-screen-label="Flip through"] .flip-grid a>div:last-child{padding:12px!important}
+}
+/* Slide 3 carries a headline and a supporting line, so it needs the full panel height */
+.mag-hc .mag3{--panel:clamp(520px,41vw,620px)}
+.mag-hc .mag3 .hc-p{max-width:460px}
+.mag-hc[data-slide="2"] .hc-ctrl{top:calc(var(--panel) - 76px)}
+.mag-hc .mag3 .hc-media.r img{object-position:50% 30%}
+/* Same strip height under every slide, so the hero never leaves a bar below the shorter ones */
+@media (min-width:1024px){
+  .mag-hc .mag-s{--strip:290px}
+  .mag-hc .mag-s .hc-strip{display:flex;flex-direction:column;justify-content:center}
+  .mag-hc .mag-s .hc-strip>*{width:100%}
 }
