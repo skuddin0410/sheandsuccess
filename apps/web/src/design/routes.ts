@@ -27,6 +27,7 @@ export const VIEW_PATH: Record<string, string> = {
   advertise: '/advertise-with-us/',
   founders: '/meet-the-founders/',
   magazine: '/magazine/',
+  newsletter: '/newsletter/',
   about: '/about-us/',
   contact: '/contact-us/',
 }
@@ -48,6 +49,7 @@ export const PAGE_VIEW: Record<string, string> = {
   'advertise-with-us': 'advertise',
   latest: 'latest',
   'meet-the-founders': 'founders',
+  newsletter: 'newsletter',
 }
 
 /** Province guide pages: WordPress slug -> design key. */

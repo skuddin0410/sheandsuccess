@@ -18,6 +18,7 @@ const clean = (s: string) => decodeURIComponent(s).toLowerCase()
 const VIEW_META: Record<string, [string, string]> = {
   latest: ['Latest', 'The newest stories, interviews and news for Canadian women entrepreneurs.'],
   'meet-the-founders': ['Meet the Founders', 'Kripa Anand and SK Uddin: two journeys and one shared purpose behind She & Success Business Magazine.'],
+  newsletter: ['Newsletter', 'Join the She & Success newsletter: the magazine, new interviews and opportunities for women entrepreneurs in your inbox.'],
   'advertise-with-us': ['Advertise With Us', 'Reach Canada’s women entrepreneurs through the She & Success magazine, website, podcast, awards and foundation.'],
 }
 
@@ -55,8 +56,8 @@ export default async function SlugPage({ params }: Props) {
   if (PROVINCE_SLUGS[slug]) return <MagazineApp boot={await pageBoot('province', path, { provKey: PROVINCE_SLUGS[slug] })} />
   if (slug === 'latest') return <MagazineApp boot={await listBoot({ view: 'latest', title: 'Latest', path })} />
   if (PAGE_VIEW[slug]) return <MagazineApp boot={await pageBoot(PAGE_VIEW[slug], path, slug === 'media-partners' ? { anchor: 'media' } : {})} />
-  // The old Subscription page: the sign-up form now sits at the bottom of the homepage.
-  if (slug === 'subscription') redirect('/#newsletter')
+  // The old Subscription page is now the Newsletter page.
+  if (slug === 'subscription') redirect('/newsletter/')
 
   const r = await resolve(slug)
   if (r.type === 'redirect') (r.permanent ? permanentRedirect : redirect)(r.to)
