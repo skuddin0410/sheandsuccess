@@ -69,8 +69,8 @@ a:hover{color:#B31E24}
     </nav>
     <div class="xh-tools">
       <button type="button" class="xh-search" onClick="{{ toggleSearch }}" aria-label="Search" aria-expanded="{{ searchExpanded }}"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="8" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="m16.5 16.5 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg></button>
-      <a class="xh-cta" href="#newsletter" onClick="{{ toNewsletter }}">Subscribe</a>
-      <a class="xh-mlink" href="#newsletter" onClick="{{ toNewsletter }}">Subscribe</a>
+      <a class="xh-cta" href="/newsletter/" onClick="{{ toNewsletter }}">Subscribe</a>
+      <a class="xh-mlink" href="/newsletter/" onClick="{{ toNewsletter }}">Subscribe</a>
       <button type="button" class="xh-burger" onClick="{{ openDrawer }}" aria-label="Open menu">Menu</button>
     </div>
   </div>
@@ -99,7 +99,7 @@ a:hover{color:#B31E24}
         </sc-for>
       </nav>
       <div style="padding:20px;margin-top:auto">
-        <a href="#newsletter" onClick="{{ toNewsletter }}" style="height:50px;display:flex;align-items:center;justify-content:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;border-radius:4px" style-hover="color:#FCF8EF">Subscribe free</a>
+        <a href="/newsletter/" onClick="{{ toNewsletter }}" style="height:50px;display:flex;align-items:center;justify-content:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;border-radius:4px" style-hover="color:#FCF8EF">Subscribe free</a>
       </div>
     </div>
   </div>
@@ -141,7 +141,7 @@ a:hover{color:#B31E24}
           </sc-for>
         </sc-if>
         <sc-if value="{{ art.missing }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:17px;color:#6E675C">{{ art.x }}</p></sc-if>
-        <p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#3E3C3D;border-top:1px solid #E3DACA;padding-top:18px"><em>Subscribe to <a href="#newsletter" onClick="{{ toNewsletter }}" style="color:#B31E24">She &amp; Success Business Magazine</a> to stay updated on funding opportunities, entrepreneurial insights and inspiring stories of women making a difference across Canada.</em></p>
+        <p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#3E3C3D;border-top:1px solid #E3DACA;padding-top:18px"><em>Subscribe to <a href="/newsletter/" onClick="{{ toNewsletter }}" style="color:#B31E24">She &amp; Success Business Magazine</a> to stay updated on funding opportunities, entrepreneurial insights and inspiring stories of women making a difference across Canada.</em></p>
         <p style="margin:0;font-size:16px;line-height:1.6;color:#6E675C"><strong>Disclaimer:</strong> This article is for informational purposes. She &amp; Success Business Magazine does not endorse or guarantee any products or services mentioned. Readers should conduct their own research and due diligence.</p>
       </div>
       <sc-if value="{{ art.hasBody }}" hint-placeholder-val="{{ false }}">
@@ -355,7 +355,7 @@ a:hover{color:#B31E24}
           <div style="flex:1 1 320px;background:#F2EADA;border-top:3px solid #ED3237;border-radius:6px;padding:32px;display:flex;flex-direction:column;gap:12px;align-items:flex-start">
             <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty;font-size:28px">{{ pv.name }} deadlines in your inbox</h3>
             <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;font-size:17px">The She &amp; Success Briefing filters funding intakes and provincial dates for where you operate.</p>
-            <a href="#newsletter" onClick="{{ toNewsletter }}" style="height:48px;display:flex;align-items:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;padding:0 20px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Subscribe free</a>
+            <a href="/newsletter/" onClick="{{ toNewsletter }}" style="height:48px;display:flex;align-items:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;padding:0 20px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Subscribe free</a>
           </div>
         </div>
       </div>
@@ -428,7 +428,34 @@ a:hover{color:#B31E24}
     <div style="max-width:1240px;margin:0 auto;padding:96px 20px 112px">
       <div style="background:#F2EADA;border-top:3px solid #ED3237;padding:48px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty;font-size:clamp(30px,2.8vw,34px);line-height:1.18">Have a story we should tell?</h2>
-        <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="/contact-us/?topic=story" style="display:inline-flex;align-items:center;height:50px;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Submit a story</a><a href="#newsletter" onClick="{{ toNewsletter }}" style="display:inline-flex;align-items:center;height:50px;border:1px solid #3E3C3D;color:#3E3C3D;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Subscribe free</a></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="/contact-us/?topic=story" style="display:inline-flex;align-items:center;height:50px;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Submit a story</a><a href="/newsletter/" onClick="{{ toNewsletter }}" style="display:inline-flex;align-items:center;height:50px;border:1px solid #3E3C3D;color:#3E3C3D;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Subscribe free</a></div>
+      </div>
+    </div>
+  </section>
+</sc-if>
+
+<sc-if value="{{ showNewsletter }}" hint-placeholder-val="{{ false }}">
+  <section data-screen-label="Newsletter page" style="max-width:1240px;margin:0 auto;padding:64px 20px 112px">
+    <div style="background:#F2EADA;padding:clamp(20px,2.4vw,32px);display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,56px);align-items:stretch">
+      <img src="/design/newsletter-first-cover.jpg" alt="The framed first cover of She &amp; Success at the magazine’s launch" style="flex:1 1 320px;width:100%;max-width:100%;min-width:0;min-height:420px;object-fit:cover;object-position:center top;display:block">
+      <div style="flex:1.4 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px;justify-content:center;padding:16px 0">
+        <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.06;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-align:center">Join our newsletter family</h1>
+        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-align:center;text-wrap:pretty">Get the magazine, new interviews and opportunities for women entrepreneurs in your inbox.</p>
+        <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}">
+          <div role="status" style="background:#FCF8EF;border-left:3px solid #C1911A;padding:24px;display:flex;flex-direction:column;gap:8px"><strong style="font-size:20px;color:#3E3C3D">You’re on the list</strong><p style="margin:0;font-size:16px;color:#3E3C3D">Thank you for subscribing to She &amp; Success.</p></div>
+        </sc-if>
+        <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ onSubscribe }}" novalidate="" style="display:flex;flex-direction:column;gap:14px;margin-top:8px">
+            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">First name<input value="{{ nlFirst }}" onInput="{{ onNlFirst }}" autocomplete="given-name" style="height:48px;border:1px solid #3E3C3D;border-radius:2px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:#3E3C3D"></label>
+            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">Email<input type="email" value="{{ email }}" onInput="{{ onEmail }}" aria-invalid="{{ emailInvalid }}" autocomplete="email" style="height:48px;border:1px solid #3E3C3D;border-radius:2px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:#3E3C3D"><span role="alert" style="font-size:16px;font-weight:500;color:#B31E24">{{ emailError }}</span></label>
+            <div style="display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:16px;line-height:1.45;color:#3E3C3D">
+              <input id="nlp-consent" type="checkbox" checked="{{ consent }}" onChange="{{ onConsent }}" style="width:18px;height:18px;margin:2px 0 0;accent-color:#B31E24">
+              <span><label for="nlp-consent" style="cursor:pointer">I agree to receive news and updates from She &amp; Success Business Magazine and can unsubscribe at any time.</label> <a href="/privacy-policy/" style="color:#B31E24;text-decoration:underline">Privacy policy</a></span>
+            </div>
+            <span role="alert" style="font-size:16px;color:#B31E24">{{ consentError }}</span>
+            <button type="submit" style="border:0;background:#17150F;color:#fff;font:inherit;font-size:17px;font-weight:600;height:54px;border-radius:2px;cursor:pointer" style-hover="background:#B31E24">Subscribe</button>
+          </form>
+        </sc-if>
       </div>
     </div>
   </section>
@@ -595,7 +622,7 @@ a:hover{color:#B31E24}
         <div style="display:flex;flex-direction:column;gap:10px;max-width:640px"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty;font-size:clamp(30px,2.8vw,34px);line-height:1.18">Have a story we should tell?</h2><p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;font-size:17px">Pitch an interview, a feature or your expertise to the editorial team.</p></div>
         <div style="display:flex;gap:12px;flex-wrap:wrap">
           <button onClick="{{ toContactBtn }}" style="height:52px;border:0;background:#B31E24;color:#FCF8EF;font:inherit;font-size:16px;font-weight:500;padding:0 24px;border-radius:4px;cursor:pointer" style-hover="background:#17150F">Contact the team</button>
-          <a href="#newsletter" onClick="{{ toNewsletter }}" style="height:52px;display:flex;align-items:center;border:1px solid #3E3C3D;color:#3E3C3D;font-size:16px;font-weight:500;padding:0 24px;border-radius:4px" style-hover="background:#3E3C3D;color:#FCF8EF">Subscribe free</a>
+          <a href="/newsletter/" onClick="{{ toNewsletter }}" style="height:52px;display:flex;align-items:center;border:1px solid #3E3C3D;color:#3E3C3D;font-size:16px;font-weight:500;padding:0 24px;border-radius:4px" style-hover="background:#3E3C3D;color:#FCF8EF">Subscribe free</a>
         </div>
       </div>
     </div>
@@ -959,16 +986,20 @@ a:hover{color:#B31E24}
 <sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}">
   {{ heroCard }}
 
-  <section data-screen-label="About She &amp; Success" style="max-width:1240px;margin:0 auto;padding:76px 20px 8px">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 72px;align-items:end;border-bottom:1px solid #E3DACA;padding-bottom:56px">
-      <div style="display:flex;flex-direction:column;gap:14px">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">She &amp; Success</span>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(44px,5.2vw,72px);line-height:1.04;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:balance"><em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#B31E24">Success</em> looks like this.</h2>
+  <section data-screen-label="Co-founders" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
+    <div style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+      <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:20px;align-items:flex-start">
+        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The co-founders</span>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.06;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:balance">Meet the power duo behind She &amp; Success</h2>
+        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:19px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Kripa Anand, a former journalist, broadcaster and host, and SK Uddin, founder of the CanadianSME Media Network.</p>
+        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Kripa brings the editorial instinct and human voice. SK brings the platform, reach and long-term infrastructure.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:6px">
+          <a href="/meet-the-founders/" style="display:inline-flex;align-items:center;height:50px;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Read their story</a>
+          <a href="https://www.instagram.com/sheandsuccess_businessmagazine/" target="_blank" rel="noopener" aria-label="She &amp; Success on Instagram" style="width:48px;height:48px;border-radius:50%;border:1px solid #3E3C3D;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center" style-hover="background:#17150F;color:#FCF8EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900A3.100 3.100 0 1 1 12 8.900a3.100 3.100 0 0 1 0 6.200zM17 5.900a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM16.500 2h-9A5.500 5.500 0 0 0 2 7.500v9A5.500 5.500 0 0 0 7.500 22h9a5.500 5.500 0 0 0 5.500-5.500v-9A5.500 5.500 0 0 0 16.500 2zm3.700 14.500a3.700 3.700 0 0 1-3.700 3.700h-9a3.700 3.700 0 0 1-3.700-3.700v-9a3.700 3.700 0 0 1 3.700-3.700h9a3.700 3.700 0 0 1 3.700 3.700z"></path></svg></a>
+          <a href="https://www.facebook.com/sheandsuccessbusinessmagazine/" target="_blank" rel="noopener" aria-label="She &amp; Success on Facebook" style="width:48px;height:48px;border-radius:50%;border:1px solid #3E3C3D;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center" style-hover="background:#17150F;color:#FCF8EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.2L14 2.2c-3.200 0-4 2.400-4 4v2.300H7.500V12H10v10h4V12h2.700l.4-3.500H14z"></path></svg></a>
+        </div>
       </div>
-      <div style="display:flex;flex-direction:column;gap:14px;padding-bottom:6px">
-        <p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,2.2vw,30px);line-height:1.25;color:#3E3C3D;text-wrap:pretty">A national publication dedicated to women of ambition, influence and impact.</p>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:19px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Celebrating entrepreneurs, corporate leaders, changemakers and emerging voices across Canada, each defining success on her own terms.</p>
-      </div>
+      <div style="flex:1 1 380px;display:flex;justify-content:center"><img src="/design/cofounders-kripa-sk.jpg" alt="Kripa Anand and SK Uddin on stage at the Small Business Summit 2025" loading="lazy" style="width:100%;max-width:520px;aspect-ratio:4/5;object-fit:cover;object-position:center top;display:block;border-radius:6px"></div>
     </div>
   </section>
 
@@ -1112,12 +1143,25 @@ a:hover{color:#B31E24}
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(44px,5.2vw,72px);line-height:1.06;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">You see the <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">success</em>. We tell the story.</h2>
         <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#E3DACA;max-width:520px">Subscribe to She &amp; Success. Expert advice and the stories of Canadian women entrepreneurs, delivered monthly.</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
-          <a href="#newsletter" onClick="{{ toNewsletter }}" style="background:#B31E24;color:#fff;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#ED3237;color:#fff">Subscribe free</a>
+          <a href="/newsletter/" onClick="{{ toNewsletter }}" style="background:#B31E24;color:#fff;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#ED3237;color:#fff">Subscribe free</a>
           <a href="{{ issuu }}" style="border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:16px;padding:13px 22px;border-radius:4px" style-hover="border-color:#fff;color:#fff">Read the latest issue</a>
         </div>
       </div>
       <div style="flex:1 1 380px;min-width:280px;display:flex;flex-direction:column;gap:12px"><img src="{{ coverB }}" alt="" style="width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center top;display:block;border-radius:4px;border:4px solid #FCF8EF;box-shadow:0 24px 48px rgba(0,0,0,.4)"><span style="font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">New issue every month</span></div>
     </div>
+  </section>
+
+  <section data-screen-label="Flip through" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
+    <div style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;margin-bottom:36px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The magazine</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(36px,3.8vw,52px);line-height:1.08;font-weight:500;letter-spacing:-.01em;color:#3E3C3D">Flip through our previous issues</h2></div>
+    <div class="flip-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px">
+      <sc-for list="{{ flipIssues }}" as="m" hint-placeholder-count="6">
+        <a href="{{ m.href }}" style="display:flex;flex-direction:column;background:#17150F;color:#FCF8EF;border-radius:6px;overflow:hidden" style-hover="background:#4A1A23;color:#FCF8EF">
+          <div style="position:relative;padding:26px 20px 22px;display:flex;justify-content:center"><img src="{{ m.cover }}" alt="She &amp; Success, {{ m.month }} issue" loading="lazy" style="height:300px;width:auto;aspect-ratio:773/1000;object-fit:cover;object-position:center top;display:block;box-shadow:0 18px 40px rgba(0,0,0,.5)"><span aria-hidden="true" style="position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:34px;line-height:1">›</span></div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding:14px 20px;border-top:1px solid rgba(255,255,255,.16);font-size:16px"><span>{{ m.month }}</span><span style="color:#E8C877;font-weight:600">Flip through</span></div>
+        </a>
+      </sc-for>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:28px"><a href="/magazine/" style="display:inline-flex;align-items:center;height:50px;border:1px solid #3E3C3D;color:#3E3C3D;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">See every issue</a></div>
   </section>
 
   <section data-screen-label="Topic: Leadership" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
@@ -1244,7 +1288,7 @@ a:hover{color:#B31E24}
       <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
         <a href="{{ bwLead.href }}" style="flex:1 1 420px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#F2EADA"><img src="{{ bwLead.big }}" alt="{{ bwLead.name }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
         <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-          <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Business Woman of the Month · <span style="white-space:nowrap">Latest profile, {{ bwLead.month }}</span></span>
+          <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Business Woman of the Month · <span>Latest profile, {{ bwLead.month }}</span></span>
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">{{ bwLead.name }}</h2>
           <p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Each month, She &amp; Success profiles a Canadian businesswoman whose leadership, resilience and results are moving her industry forward.</p>
           <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">

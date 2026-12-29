@@ -163,7 +163,7 @@ class Magazine extends React.Component {
   subscribe = async (e) => {
     e.preventDefault()
     const bad = !EMAIL_RE.test(this.state.email), nc = !this.state.consent
-    if (bad || nc) { this.setState({ emailError: bad ? 'Enter a valid email address.' : '', consentError: nc ? 'Please confirm you agree to receive the Briefing.' : '' }); return }
+    if (bad || nc) { this.setState({ emailError: bad ? 'Enter a valid email address.' : '', consentError: nc ? 'Please confirm you agree to receive the newsletter.' : '' }); return }
     this.setState({ emailError: '', consentError: '', sending: 'newsletter' })
     const s = this.state
     const r = await sendForm('newsletter', { email: s.email, first: s.nlFirst, last: s.nlLast, province: s.nlProv, stage: s.nlStage, consent: true, consentText: CONSENT_TEXT })
@@ -327,7 +327,7 @@ class Magazine extends React.Component {
       values: [['01', 'Credible', 'We report, we don’t flatter. Named sources, real numbers, no unattributed claims.'], ['02', 'Bold', 'We name the gap — in funding, in boardrooms, in coverage — and we name who is closing it.'], ['03', 'Inclusive', 'Every province, every sector, every stage. Immigrant, Indigenous, rural and racialised founders are core coverage, not special editions.'], ['04', 'Generous', 'Give to gain. We share contacts, funding routes and playbooks rather than gatekeeping them.']].map((v) => ({ n: v[0], t: v[1], x: v[2] })),
       navTop, drawerItems, wide: s.wide, narrow: !s.wide, searchOpen: s.searchOpen, searchExpanded: String(s.searchOpen),
       toggleSearch: () => this.setState((st) => ({ searchOpen: !st.searchOpen, drawer: false, query: st.searchOpen ? '' : st.query })), drawerOpen: s.drawer, openDrawer: () => this.setState({ drawer: true, searchOpen: false }), closeDrawer: () => this.setState({ drawer: false }),
-      toContactBtn: () => this.go('contact'), toNewsletter: this.link('/#newsletter'), toContact: this.link(VIEW_PATH.contact),
+      toContactBtn: () => this.go('contact'), toNewsletter: this.link('/newsletter/'), toContact: this.link(VIEW_PATH.contact),
       heroCard: <MagHero issues={(this.boot.firstIssues || this.boot.issues || []).map((i) => ({ slug: i.slug, month: i.month, cover: i.cover }))} />,
       slides: SL.map((x, i) => ({ ...x, disp: i === s.slide ? 'grid' : 'none', isStack: !!x.stack, isCover: !!x.cover && !x.stack, isPhoto: !x.cover, e1: x.e[0], e2: x.e[1], e3: x.e[2], h1: x.h1 || '#', h2: x.h2 || '#' })),
       dots: SL.map((x, i) => ({ label: 'Show slide ' + (i + 1), bg: i === s.slide ? '#fff' : 'rgba(255,255,255,.35)', w: i === s.slide ? '28px' : '10px', onClick: () => slideTo(i) })),
@@ -352,6 +352,8 @@ class Magazine extends React.Component {
       editorMonth: this.boot.issue?.month || new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' }),
       journeys: [['Starting', 'Ideas, registration and first customers.', 'entre', 'Start here'], ['Growing', 'Cash flow, marketing and your first hires.', 'growth', 'Grow'], ['Leading', 'Teams, decisions and leading through change.', 'leadership', 'Lead'], ['Scaling', 'New markets, funding and national reach.', 'finance', 'Scale']]
         .map((j) => ({ t: j[0], x: j[1], href: VIEW_PATH[j[2]], cta: j[3] })),
+      showNewsletter: !q && view === 'newsletter',
+      flipIssues: (this.boot.flipIssues || []).map((i) => ({ month: i.month, cover: i.cover, href: '/magazine/' + i.slug + '/' })),
       showFounders: !q && view === 'founders', founders: FOUNDERS,
       toPitchBtn: () => this.nav('/contact-us/?topic=podcast'),
       cfTopic: s.cfTopic, cfTopics: CF_TOPICS, onCfTopic: (e) => this.setState({ cfTopic: e.target.value }),
@@ -374,7 +376,7 @@ class Magazine extends React.Component {
     const { query, tab } = this.state
     const view = this.view, b = this.boot
     const q = query.trim().toLowerCase()
-    const PAGES = ['article', 'about', 'contact', 'province', 'podcast', 'partners', 'advertise', 'doc', 'founders', 'magazine']
+    const PAGES = ['article', 'about', 'contact', 'province', 'podcast', 'partners', 'advertise', 'doc', 'founders', 'magazine', 'newsletter']
     const s = this.state, set = (k) => (e) => this.setState({ [k]: e.target.value })
     const num = (v) => parseFloat(v) || 0
     let resLabel, resMain, resRows, resNote

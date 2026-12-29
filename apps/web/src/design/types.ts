@@ -40,6 +40,8 @@ export type Boot = {
   issues?: IndexData['issues']
   /** The first four issues (oldest first), for the home page hero card. */
   firstIssues?: IndexData['issues']
+  /** Issues before the latest one, for the home page's flip-through shelf. */
+  flipIssues?: IndexData['issues']
   posts: BootPost[]
   query?: string
   provKey?: string

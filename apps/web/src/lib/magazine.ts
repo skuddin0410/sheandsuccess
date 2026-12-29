@@ -60,7 +60,7 @@ export async function homeBoot(query = ''): Promise<Boot> {
   const all = d.issues || []
   const FIRST = ['October 2025', 'November 2025', 'December 2025', 'January 2026']
   const firstIssues = FIRST.map((m) => all.find((i) => i.month === m)).filter((i): i is NonNullable<typeof i> => !!i)
-  return { ...base(d), view: 'home', path: '/', posts: homePosts(d.posts), query, firstIssues }
+  return { ...base(d), view: 'home', path: '/', posts: homePosts(d.posts), query, firstIssues, flipIssues: all.filter((i) => i.slug).slice(1, 7) }
 }
 
 /** Topic and category lists. `view` is a design view key (latest, finance…) or '' for other categories. */
