@@ -3,6 +3,7 @@ import 'server-only'
 import type { IndexData, IndexPost, PostData } from '@sheandsuccess/shared'
 
 import { NAV } from '@/design/data'
+import { EDITORIAL, PICKS_UNTIL } from '@/design/home/editorial'
 import type { Boot, BootArticle, BootPost } from '@/design/types'
 import { getIndex } from '@/lib/cms'
 
@@ -25,6 +26,7 @@ const light = (p: IndexPost, withText = true): BootPost => ({
   img: p.img || p.big,
   big: p.big || p.img,
   alt: p.alt || p.t,
+  ...(withText ? { m: p.m, q: p.q, ep: p.ep, f: p.f } : {}),
 })
 
 const under = (paths: string[], path: string) => paths.some((x) => x === path || x.startsWith(`${path}/`))
@@ -33,6 +35,8 @@ const under = (paths: string[], path: string) => paths.some((x) => x === path ||
 function homePosts(all: IndexPost[]): BootPost[] {
   const keep = new Set<string>()
   all.slice(0, 40).forEach((p) => keep.add(p.s))
+  // Stories the editors chose, however old (CMS tick boxes and src/design/home/editorial.ts).
+  all.forEach((p) => (p.ep || p.f || EDITORIAL[p.s]) && keep.add(p.s))
   const perCat = new Map<string, number>()
   for (const p of all) {
     const n = perCat.get(p.c) || 0
@@ -57,10 +61,10 @@ const base = (d: IndexData, allIssues = false): Base => ({ today: today(), issue
 
 export async function homeBoot(query = ''): Promise<Boot> {
   const d = await getIndex()
-  const all = d.issues || []
-  const FIRST = ['October 2025', 'November 2025', 'December 2025', 'January 2026']
-  const firstIssues = FIRST.map((m) => all.find((i) => i.month === m)).filter((i): i is NonNullable<typeof i> => !!i)
-  return { ...base(d), view: 'home', path: '/', posts: homePosts(d.posts), query, firstIssues, flipIssues: all.filter((i) => i.slug).slice(1, 7) }
+  // Three editions before the current one: newest first, one per month, never the current month again.
+  const months = new Set([d.issue.month])
+  const previousIssues = (d.issues || []).filter((i) => i.slug && !months.has(i.month) && months.add(i.month)).slice(0, 3)
+  return { ...base(d), view: 'home', path: '/', posts: homePosts(d.posts), query, previousIssues, usePicks: new Date().toISOString().slice(0, 10) < PICKS_UNTIL }
 }
 
 /** Topic and category lists. `view` is a design view key (latest, finance…) or '' for other categories. */

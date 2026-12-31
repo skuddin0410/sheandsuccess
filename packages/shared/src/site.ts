@@ -154,6 +154,10 @@ export type IndexPost = {
   /** large image */ big: string
   /** image alt text */ alt: string
   /** author's name */ a: string
+  /** reading time in minutes */ m?: number
+  /** pull quote, copied exactly from the article (set in the CMS) */ q?: string
+  /** ticked "Editor's pick" in the CMS */ ep?: boolean
+  /** ticked "Show in big homepage spots" in the CMS */ f?: boolean
 }
 
 /** Answer of /api/site/index. */

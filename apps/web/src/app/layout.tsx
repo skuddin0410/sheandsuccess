@@ -20,6 +20,7 @@ import '@/design/design.css'
 import '@/design/hover.css'
 import '@/design/herocard.css'
 import '@/design/mag-hero.css'
+import '@/design/home/home.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

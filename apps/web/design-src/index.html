@@ -50,13 +50,13 @@ a:hover{color:#B31E24}
     </div>
   </div>
 </div>
-<header class="xh xh-follow mag-xh">
+<header class="xh xh-dark mag-xh">
   <div class="xh-in">
     <a class="xh-logo" href="#" onClick="{{ goHome }}" aria-label="She &amp; Success Magazine, home"><img class="xh-darkl" src="assets/logo.png" alt="" width="800" height="300"><img class="xh-light" src="assets/logo-light.png" alt="" width="800" height="300"></a>
     <nav class="xh-nav" aria-label="Primary" data-navmenu="1">
       <sc-for list="{{ navTop }}" as="n" hint-placeholder-count="6">
         <div class="xh-item">
-          <button type="button" onClick="{{ n.onClick }}" aria-expanded="{{ n.expanded }}" aria-haspopup="{{ n.popup }}" aria-current="{{ n.cur }}">{{ n.label }}</button>
+          <button type="button" onClick="{{ n.onClick }}" aria-expanded="{{ n.expanded }}" aria-haspopup="{{ n.popup }}" aria-current="{{ n.cur }}">{{ n.label }}<sc-if value="{{ n.hasMenu }}"><span class="xh-car" aria-hidden="true"></span></sc-if></button>
           <sc-if value="{{ n.open }}" hint-placeholder-val="{{ false }}">
             <div role="menu" class="xh-menu" style="width:{{ n.w }};grid-template-columns:{{ n.cols }}">
               <sc-for list="{{ n.items }}" as="m" hint-placeholder-count="4">
@@ -85,25 +85,7 @@ a:hover{color:#B31E24}
     </div>
   </sc-if>
 </header>
-<sc-if value="{{ drawerOpen }}" hint-placeholder-val="{{ false }}">
-  <div style="position:fixed;inset:0;z-index:50;display:flex;justify-content:flex-end">
-    <div onClick="{{ closeDrawer }}" style="position:absolute;inset:0;background:rgba(23,21,15,.6)"></div>
-    <div role="dialog" aria-label="Menu" style="position:relative;width:min(380px,100%);height:100%;background:#17150F;color:#FCF8EF;display:flex;flex-direction:column;overflow-y:auto">
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid #3E3C3D">
-        <span style="font-size:16px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">Menu</span>
-        <button onClick="{{ closeDrawer }}" aria-label="Close menu" style="width:44px;height:44px;border:1px solid rgba(252,248,239,.35);border-radius:50%;background:transparent;font-size:22px;cursor:pointer;color:#FCF8EF">×</button>
-      </div>
-      <nav style="display:flex;flex-direction:column;padding:8px 20px">
-        <sc-for list="{{ drawerItems }}" as="d" hint-placeholder-count="12">
-          <button onClick="{{ d.onClick }}" style="text-align:left;border:0;border-bottom:1px solid #3E3C3D;background:transparent;font:inherit;font-size:17px;font-weight:400;color:#FCF8EF;padding:14px 0;cursor:pointer" style-hover="color:#E8C877">{{ d.label }}</button>
-        </sc-for>
-      </nav>
-      <div style="padding:20px;margin-top:auto">
-        <a href="/newsletter/" onClick="{{ toNewsletter }}" style="height:50px;display:flex;align-items:center;justify-content:center;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:500;border-radius:4px" style-hover="color:#FCF8EF">Subscribe free</a>
-      </div>
-    </div>
-  </div>
-</sc-if>
+{{ phoneMenu }}
 
 
 
@@ -389,6 +371,26 @@ a:hover{color:#B31E24}
       </div>
     </div>
 
+    <section data-screen-label="Co-founders" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
+      <div style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+        <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:20px;align-items:flex-start">
+          <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The co-founders</span>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.06;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:balance">Meet the Power Duo Behind She &amp; Success</h2>
+          <p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(25px,2.2vw,30px);line-height:1.25;color:#B31E24">Two distinct journeys. One extraordinary vision.</p>
+          <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Kripa Anand, an entrepreneur, journalist, editor and media strategist in her twenties, with an instinct for storytelling and human connection, and SK Uddin, a serial entrepreneur, visionary and publisher with a passion for building influential business ecosystems, came together with a shared belief in the power of possibility.</p>
+          <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Their worlds of media, entrepreneurship, ambition and institution-building converged to create something bigger than a publication.</p>
+          <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Together, they are shaping an institution where women’s ambition knows no boundaries, their achievements command recognition, and their influence shapes the future.</p>
+          <p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(25px,2.2vw,30px);line-height:1.25;color:#3E3C3D">Born in Canada. Built for the world.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:6px">
+            <a href="/contact-us/?topic=editorial" style="display:inline-flex;align-items:center;height:50px;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Write to the editors</a>
+            <a href="https://www.instagram.com/sheandsuccess_businessmagazine/" target="_blank" rel="noopener" aria-label="She &amp; Success on Instagram" style="width:48px;height:48px;border-radius:50%;border:1px solid #3E3C3D;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center" style-hover="background:#17150F;color:#FCF8EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900A3.100 3.100 0 1 1 12 8.900a3.100 3.100 0 0 1 0 6.200zM17 5.900a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM16.500 2h-9A5.500 5.500 0 0 0 2 7.500v9A5.500 5.500 0 0 0 7.500 22h9a5.500 5.500 0 0 0 5.500-5.500v-9A5.500 5.500 0 0 0 16.500 2zm3.700 14.500a3.700 3.700 0 0 1-3.700 3.700h-9a3.700 3.700 0 0 1-3.700-3.700v-9a3.700 3.700 0 0 1 3.700-3.700h9a3.700 3.700 0 0 1 3.700 3.700z"></path></svg></a>
+            <a href="https://www.facebook.com/sheandsuccessbusinessmagazine/" target="_blank" rel="noopener" aria-label="She &amp; Success on Facebook" style="width:48px;height:48px;border-radius:50%;border:1px solid #3E3C3D;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center" style-hover="background:#17150F;color:#FCF8EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.2L14 2.2c-3.200 0-4 2.400-4 4v2.300H7.500V12H10v10h4V12h2.700l.4-3.500H14z"></path></svg></a>
+          </div>
+        </div>
+        <div style="flex:1 1 380px;display:flex;justify-content:center"><img src="/design/cofounders-kripa-sk.jpg" alt="Kripa Anand and SK Uddin on stage at the Small Business Summit 2025" loading="lazy" style="width:100%;max-width:520px;aspect-ratio:4/5;object-fit:cover;object-position:center top;display:block;border-radius:6px"></div>
+      </div>
+    </section>
+
     <div style="max-width:1240px;margin:0 auto;padding:96px 20px 0">
       <div style="background:#F2EADA;border-left:3px solid #C1911A;border-radius:0 6px 6px 0;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:16px;max-width:980px">
         <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Our shared vision</span>
@@ -406,6 +408,22 @@ a:hover{color:#B31E24}
           <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;font-size:17px">{{ f.bio }}</p>
         </article>
       </sc-for>
+    </div>
+
+    <div style="max-width:1240px;margin:0 auto;padding:96px 20px 0">
+      <div style="background:#17150F;color:#FCF8EF;border-radius:6px;padding:clamp(40px,6vw,80px);display:flex;flex-wrap:wrap;gap:48px 80px">
+        <div style="flex:1 1 280px;max-width:340px;display:flex;flex-direction:column;gap:20px">
+          <span style="font-size:16px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">From the Editor’s Desk</span>
+          <img src="https://sheandsuccess.ca/wp-content/uploads/2026/01/WhatsApp-Image-2025-10-08-at-124632-PM-1-2.jpeg" alt="Kripa Anand" style="width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center top;display:block;border:3px solid #E8C877">
+          <div style="display:flex;flex-direction:column;gap:4px"><strong style="font-size:18px;font-weight:500">Kripa Anand</strong><span style="font-size:16px;color:#E3DACA">Editor, She &amp; Success Business Magazine</span></div>
+        </div>
+        <div style="flex:1 1 480px;display:flex;flex-direction:column;gap:22px;max-width:700px">
+          <p style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty;color:#FCF8EF;font-weight:500;font-size:clamp(30px,2.8vw,34px);line-height:1.18">“Women-led businesses are among the fastest-growing in Canada, yet the journey often comes with unique challenges.”</p>
+          <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;color:#E3DACA">Welcome to She &amp; Success Business Magazine, a platform created to champion and empower Canadian women entrepreneurs. Our commitment is to support you by creating a space that encourages inspiration, meaningful connection and sustained growth.</p>
+          <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;color:#E3DACA">She &amp; Success is more than a magazine. Through our magazine, national podcast, awards, daily spotlights and foundation initiatives, we aim to bring women together, encourage collaboration and support one another in meaningful ways.</p>
+          <a href="/contact-us/?topic=editorial" style="align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;color:#E8C877;font-size:17px;font-weight:500">Write to the editor →</a>
+        </div>
+      </div>
     </div>
 
     <div style="max-width:1240px;margin:0 auto;padding:96px 20px 0">
@@ -435,29 +453,9 @@ a:hover{color:#B31E24}
 </sc-if>
 
 <sc-if value="{{ showNewsletter }}" hint-placeholder-val="{{ false }}">
-  <section data-screen-label="Newsletter page" style="max-width:1240px;margin:0 auto;padding:64px 20px 112px">
-    <div style="background:#F2EADA;padding:clamp(20px,2.4vw,32px);display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,56px);align-items:stretch">
-      <img src="/design/newsletter-first-cover.jpg" alt="The framed first cover of She &amp; Success at the magazine’s launch" style="flex:1 1 320px;width:100%;max-width:100%;min-width:0;min-height:420px;object-fit:cover;object-position:center top;display:block">
-      <div style="flex:1.4 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px;justify-content:center;padding:16px 0">
-        <h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.06;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-align:center">Join our newsletter family</h1>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-align:center;text-wrap:pretty">Get the magazine, new interviews and opportunities for women entrepreneurs in your inbox.</p>
-        <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}">
-          <div role="status" style="background:#FCF8EF;border-left:3px solid #C1911A;padding:24px;display:flex;flex-direction:column;gap:8px"><strong style="font-size:20px;color:#3E3C3D">You’re on the list</strong><p style="margin:0;font-size:16px;color:#3E3C3D">Thank you for subscribing to She &amp; Success.</p></div>
-        </sc-if>
-        <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
-          <form onSubmit="{{ onSubscribe }}" novalidate="" style="display:flex;flex-direction:column;gap:14px;margin-top:8px">
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">First name<input value="{{ nlFirst }}" onInput="{{ onNlFirst }}" autocomplete="given-name" style="height:48px;border:1px solid #3E3C3D;border-radius:2px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:#3E3C3D"></label>
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">Email<input type="email" value="{{ email }}" onInput="{{ onEmail }}" aria-invalid="{{ emailInvalid }}" autocomplete="email" style="height:48px;border:1px solid #3E3C3D;border-radius:2px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:#3E3C3D"><span role="alert" style="font-size:16px;font-weight:500;color:#B31E24">{{ emailError }}</span></label>
-            <div style="display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:16px;line-height:1.45;color:#3E3C3D">
-              <input id="nlp-consent" type="checkbox" checked="{{ consent }}" onChange="{{ onConsent }}" style="width:18px;height:18px;margin:2px 0 0;accent-color:#B31E24">
-              <span><label for="nlp-consent" style="cursor:pointer">I agree to receive news and updates from She &amp; Success Business Magazine and can unsubscribe at any time.</label> <a href="/privacy-policy/" style="color:#B31E24;text-decoration:underline">Privacy policy</a></span>
-            </div>
-            <span role="alert" style="font-size:16px;color:#B31E24">{{ consentError }}</span>
-            <button type="submit" style="border:0;background:#17150F;color:#fff;font:inherit;font-size:17px;font-weight:600;height:54px;border-radius:2px;cursor:pointer" style-hover="background:#B31E24">Subscribe</button>
-          </form>
-        </sc-if>
-      </div>
-    </div>
+  <section data-screen-label="Newsletter page" class="hm nl-page">
+    <img src="/design/newsletter-first-cover.jpg" alt="The framed first cover of She &amp; Success at the magazine’s launch">
+    {{ briefingForm }}
   </section>
 </sc-if>
 
@@ -555,6 +553,20 @@ a:hover{color:#B31E24}
           <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;color:#E3DACA">Welcome to She &amp; Success Business Magazine, a platform created to champion and empower Canadian women entrepreneurs. Our commitment is to support you by creating a space that encourages inspiration, meaningful connection and sustained growth.</p>
           <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty;color:#E3DACA">She &amp; Success is more than a magazine. Through our magazine, national podcast, awards, daily spotlights and foundation initiatives, we aim to bring women together, encourage collaboration and support one another in meaningful ways.</p>
         </div>
+      </div>
+    </div>
+
+    <div id="gallery" style="max-width:1240px;margin:0 auto;padding:112px 20px 0">
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:32px;max-width:720px">
+        <span style="font-size:16px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The gallery</span>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;font-size:clamp(30px,2.8vw,34px);line-height:1.18">Behind She &amp; Success</h2>
+      </div>
+      <div class="gal">
+        <figure><img src="/design/hero/mag-hero-photo-3.jpg" alt="Seven colleagues standing in front of a wall of framed certificates under a Building Canada’s Small Business Community sign" loading="lazy"><figcaption>The CanadianSME and She &amp; Success team</figcaption></figure>
+        <figure><img src="/design/rechie-valdez-kripa-anand.webp" alt="Hon. Rechie Valdez and Kripa Anand holding the framed first cover" loading="lazy"><figcaption>Our first cover</figcaption></figure>
+        <figure><img src="/design/hero/mag-hero-photo-4.jpg" alt="Three women smiling at a Women Entrepreneurship Knowledge Hub event" loading="lazy"><figcaption>At the WEKH event</figcaption></figure>
+        <figure><img src="/design/hero/mag-gal-3.jpg" alt="Two women in conversation on chairs in the podcast studio" loading="lazy"><figcaption>In the studio</figcaption></figure>
+        <figure><img src="/design/home/community-toronto.jpg" alt="A large crowd of women cheering together at a gathering in Toronto" loading="lazy"><figcaption>Toronto, Ontario</figcaption></figure>
       </div>
     </div>
 
@@ -983,256 +995,10 @@ a:hover{color:#B31E24}
   </section>
 </sc-if>
 
-<sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}">
-  {{ heroCard }}
-
-  <section data-screen-label="Co-founders" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
-      <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:20px;align-items:flex-start">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The co-founders</span>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(40px,4.4vw,60px);line-height:1.06;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:balance">Meet the Power Duo Behind She &amp; Success</h2>
-        <p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(25px,2.2vw,30px);line-height:1.25;color:#B31E24">Two distinct journeys. One extraordinary vision.</p>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Kripa Anand, an entrepreneur, journalist, editor and media strategist in her twenties, with an instinct for storytelling and human connection, and SK Uddin, a serial entrepreneur, visionary and publisher with a passion for building influential business ecosystems, came together with a shared belief in the power of possibility.</p>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Their worlds of media, entrepreneurship, ambition and institution-building converged to create something bigger than a publication.</p>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#3E3C3D;text-wrap:pretty">Together, they are shaping an institution where women’s ambition knows no boundaries, their achievements command recognition, and their influence shapes the future.</p>
-        <p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(25px,2.2vw,30px);line-height:1.25;color:#3E3C3D">Born in Canada. Built for the world.</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:6px">
-          <a href="/meet-the-founders/" style="display:inline-flex;align-items:center;height:50px;background:#B31E24;color:#FCF8EF;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">Read their story</a>
-          <a href="https://www.instagram.com/sheandsuccess_businessmagazine/" target="_blank" rel="noopener" aria-label="She &amp; Success on Instagram" style="width:48px;height:48px;border-radius:50%;border:1px solid #3E3C3D;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center" style-hover="background:#17150F;color:#FCF8EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900A3.100 3.100 0 1 1 12 8.900a3.100 3.100 0 0 1 0 6.200zM17 5.900a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM16.500 2h-9A5.500 5.500 0 0 0 2 7.500v9A5.500 5.500 0 0 0 7.500 22h9a5.500 5.500 0 0 0 5.500-5.500v-9A5.500 5.500 0 0 0 16.500 2zm3.700 14.500a3.700 3.700 0 0 1-3.700 3.700h-9a3.700 3.700 0 0 1-3.700-3.700v-9a3.700 3.700 0 0 1 3.700-3.700h9a3.700 3.700 0 0 1 3.700 3.700z"></path></svg></a>
-          <a href="https://www.facebook.com/sheandsuccessbusinessmagazine/" target="_blank" rel="noopener" aria-label="She &amp; Success on Facebook" style="width:48px;height:48px;border-radius:50%;border:1px solid #3E3C3D;color:#3E3C3D;display:inline-flex;align-items:center;justify-content:center" style-hover="background:#17150F;color:#FCF8EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.2L14 2.2c-3.200 0-4 2.400-4 4v2.300H7.500V12H10v10h4V12h2.700l.4-3.500H14z"></path></svg></a>
-        </div>
-      </div>
-      <div style="flex:1 1 380px;display:flex;justify-content:center"><img src="/design/cofounders-kripa-sk.jpg" alt="Kripa Anand and SK Uddin on stage at the Small Business Summit 2025" loading="lazy" style="width:100%;max-width:520px;aspect-ratio:4/5;object-fit:cover;object-position:center top;display:block;border-radius:6px"></div>
-    </div>
-  </section>
-
-  <section data-screen-label="Top stories" style="max-width:1240px;margin:0 auto;padding:72px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Exclusive</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">This week in She &amp; Success</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Original reporting and features for Canadian women in business.</p></div>
-    <div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start">
-      <a href="{{ topLead.href }}" onClick="{{ openArticle }}" style="flex:1.3 1 440px;min-width:0;display:flex;flex-direction:column;gap:14px;color:#3E3C3D">
-        <div style="aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#F2EADA"><img src="{{ topLead.big }}" alt="{{ topLead.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">{{ topLead.c }}</span>
-        <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">{{ topLead.t }}</h3>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:17px;line-height:1.6;color:#3E3C3D">{{ topLead.x }}</p>
-        <span style="font-size:16px;color:#6E675C">By <strong style="color:#3E3C3D">Kripa Anand</strong> · {{ topLead.d }} · 4 min read</span>
-      </a>
-      <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column">
-        <sc-for list="{{ topSide }}" as="a" hint-placeholder-count="3">
-          <article style="display:grid;grid-template-columns:minmax(110px,170px) minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid #E3DACA">
-            <a href="{{ a.href }}" style="display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-            <div style="display:flex;flex-direction:column;gap:6px">
-              <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">{{ a.c }}</span>
-              <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:21px;line-height:1.3;font-weight:500;text-wrap:pretty"><a href="{{ a.href }}">{{ a.t }}</a></h3>
-              <span style="font-size:16px;color:#6E675C">{{ a.d }}</span>
-            </div>
-          </article>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Latest news" style="margin-top:72px;background:#F2EADA;border-top:1px solid #E3DACA;border-bottom:1px solid #E3DACA">
-    <div style="max-width:1240px;margin:0 auto;padding:48px 20px">
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px">
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Latest news</h2>
-        <div style="display:flex;gap:8px;align-items:center">
-          <button onClick="{{ newsPrev }}" aria-label="Scroll back" style="width:42px;height:42px;border-radius:50%;border:1px solid #E3DACA;background:#FCF8EF;font-size:20px;cursor:pointer;color:#3E3C3D" style-hover="border-color:#3E3C3D">‹</button>
-          <button onClick="{{ newsNext }}" aria-label="Scroll forward" style="width:42px;height:42px;border-radius:50%;border:1px solid #E3DACA;background:#FCF8EF;font-size:20px;cursor:pointer;color:#3E3C3D" style-hover="border-color:#3E3C3D">›</button>
-          <button onClick="{{ openNews }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer;margin-left:6px" style-hover="border-color:#3E3C3D">All news</button>
-        </div>
-      </div>
-      <div ref="{{ newsRef }}" style="display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px">
-        <sc-for list="{{ news }}" as="a" hint-placeholder-count="6">
-          <a href="{{ a.href }}" style="flex:0 0 285px;scroll-snap-align:start;background:#FCF8EF;border:1px solid #E3DACA;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s;color:#3E3C3D" style-hover="box-shadow:0 10px 28px rgba(23,21,15,.10);color:#3E3C3D">
-            <div style="aspect-ratio:3/2;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
-            <div style="padding:16px;display:flex;flex-direction:column;gap:8px">
-              <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Latest News</span>
-              <span style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.32;font-weight:600;text-wrap:pretty">{{ a.t }}</span>
-              <span style="font-size:16px;color:#6E675C">{{ a.d }}</span>
-            </div>
-          </a>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Interviews" style="max-width:1240px;margin:0 auto;padding:72px 20px 0;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
-    <div style="flex:1 1 640px;min-width:0">
-      <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Interviews</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">In conversation</h2></div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:32px 24px">
-        <sc-for list="{{ ivAll }}" as="a" hint-placeholder-count="6">
-          <article style="display:flex;flex-direction:column;gap:10px">
-            <a href="{{ a.href }}" style="display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-            <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:21px;line-height:1.3;font-weight:500;text-wrap:pretty"><a href="{{ a.href }}">{{ a.t }}</a></h3>
-            <span style="font-size:16px;color:#6E675C">Email Interview · {{ a.d }}</span>
-            <a href="{{ a.href }}" style="font-size:16px;font-weight:600;color:#B31E24">Read the interview →</a>
-          </article>
-        </sc-for>
-      </div>
-      <div style="margin-top:32px;padding-top:20px;border-top:1px solid #E3DACA;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><p style="margin:0;font-size:16px;color:#3E3C3D">More conversations with <strong style="color:#3E3C3D">Canadian women founders and leaders</strong>.</p><button onClick="{{ openInterviews }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer" style-hover="border-color:#3E3C3D">View all interviews →</button></div>
-    </div>
-    <aside style="flex:0 1 300px;min-width:260px;display:flex;flex-direction:column;gap:20px">
-      <div style="background:#17150F;color:#fff;padding:24px;border-radius:6px;display:flex;flex-direction:column;gap:12px">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">Digital edition</span>
-        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:27px;font-weight:500;line-height:1.2">November 2026 issue</h3>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:16px;line-height:1.5;color:#E3DACA">Read the full issue free online.</p>
-        <a href="{{ issuu }}" style="background:#FCF8EF;color:#3E3C3D;font-weight:600;font-size:16px;padding:12px 16px;text-align:center;border-radius:4px" style-hover="background:#E8C877;color:#3E3C3D">Read on Issuu</a>
-      </div>
-      <div style="border:1px solid #E3DACA;border-radius:6px;overflow:hidden">
-        <img src="https://sheandsuccess.ca/wp-content/uploads/2026/01/Azhar-1080jpg.jpeg" alt="She &amp; Success Awards" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center top;display:block">
-        <div style="padding:18px;display:flex;flex-direction:column;gap:8px">
-          <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Awards</span>
-          <strong style="font-size:17px;color:#3E3C3D">She &amp; Success Business Awards</strong>
-          <a href="https://sheandsuccessawards.ca/" style="font-size:16px;font-weight:600;color:#B31E24">Visit the awards →</a>
-        </div>
-      </div>
-    </aside>
-  </section>
-
-  <section data-screen-label="Featured stories" style="max-width:1240px;margin:0 auto;padding:80px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Editor’s picks</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Featured stories</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Picked by our editors for Canada’s women in business.</p></div>
-    <div role="group" aria-label="Filter stories" style="display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 28px">
-      <sc-for list="{{ featChips }}" as="c" hint-placeholder-count="6">
-        <button onClick="{{ c.onClick }}" aria-pressed="{{ c.on }}" style="border:1px solid {{ c.bd }};background:{{ c.bg }};color:{{ c.fg }};font:inherit;font-size:16px;font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer">{{ c.label }}</button>
-      </sc-for>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px">
-      <sc-for list="{{ featItems }}" as="a" hint-placeholder-count="8">
-        <article style="background:#FCF8EF;border:1px solid #E3DACA;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s" style-hover="box-shadow:0 10px 28px rgba(23,21,15,.10)">
-          <a href="{{ a.href }}" style="display:block;aspect-ratio:16/9;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-          <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
-            <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">{{ a.c }}</span>
-            <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:21px;line-height:1.3;font-weight:500;text-wrap:pretty"><a href="{{ a.href }}">{{ a.t }}</a></h3>
-            <sc-if value="{{ a.hasX }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:16px;line-height:1.5;color:#3E3C3D;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">{{ a.x }}</p></sc-if>
-            <div style="margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:8px;font-size:16px;color:#6E675C">
-              <span style="width:26px;height:26px;border-radius:50%;background:#F2EADA;color:#B31E24;font-weight:600;font-size:16px;display:flex;align-items:center;justify-content:center">S</span>
-              <span><strong style="color:#3E3C3D">She &amp; Success</strong> · {{ a.d }}</span>
-            </div>
-          </div>
-        </article>
-      </sc-for>
-    </div>
-    <div style="margin-top:32px;padding-top:20px;border-top:1px solid #E3DACA;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><p style="margin:0;font-size:16px;color:#3E3C3D">More stories in <strong style="color:#3E3C3D">{{ featName }}</strong> for Canadian women in business, new every week.</p><button onClick="{{ featAll }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer" style-hover="border-color:#3E3C3D">View all articles →</button></div>
-  </section>
-
-  <section data-screen-label="Topic: Finance" style="max-width:1240px;margin:0 auto;padding:80px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Topic</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Women in Finance</h2></div>
-    <div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start">
-      <article style="flex:1.2 1 440px;min-width:0;display:flex;flex-direction:column;gap:14px">
-        <a href="{{ topicALead.href }}" style="display:block;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#F2EADA"><img src="{{ topicALead.big }}" alt="{{ topicALead.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-        <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;text-wrap:pretty"><a href="{{ topicALead.href }}">{{ topicALead.t }}</a></h3>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:16.5px;line-height:1.55;color:#3E3C3D">{{ topicALead.x }}</p>
-        <span style="font-size:16px;color:#6E675C">{{ topicALead.d }}</span>
-      </article>
-      <div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column">
-        <sc-for list="{{ topicARest }}" as="a" hint-placeholder-count="4">
-          <article style="display:grid;grid-template-columns:minmax(100px,140px) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #E3DACA">
-            <a href="{{ a.href }}" style="display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-            <div style="display:flex;flex-direction:column;gap:6px">
-              <h4 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:20px;line-height:1.3;font-weight:500;text-wrap:pretty"><a href="{{ a.href }}">{{ a.t }}</a></h4>
-              <span style="font-size:16px;color:#6E675C">{{ a.d }}</span>
-            </div>
-          </article>
-        </sc-for>
-        <button onClick="{{ openFinance }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer;align-self:flex-start;margin-top:20px" style-hover="border-color:#3E3C3D">All finance coverage →</button>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Subscribe band" style="margin-top:88px;background:linear-gradient(115deg,#17150F 45%,#C1911A 120%);color:#fff;overflow:hidden">
-    <div style="max-width:1240px;margin:0 auto;padding:64px 20px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-      <div style="flex:1 1 460px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">She &amp; Success Business Magazine</span>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(44px,5.2vw,72px);line-height:1.06;font-weight:500;letter-spacing:-.01em;text-wrap:pretty">You see the <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">success</em>. We tell the story.</h2>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#E3DACA;max-width:520px">Subscribe to She &amp; Success. Expert advice and the stories of Canadian women entrepreneurs, delivered monthly.</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
-          <a href="/newsletter/" onClick="{{ toNewsletter }}" style="background:#B31E24;color:#fff;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#ED3237;color:#fff">Subscribe free</a>
-          <a href="{{ issuu }}" style="border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:16px;padding:13px 22px;border-radius:4px" style-hover="border-color:#fff;color:#fff">Read the latest issue</a>
-        </div>
-      </div>
-      <div style="flex:1 1 380px;min-width:280px;display:flex;flex-direction:column;gap:12px"><img src="{{ coverB }}" alt="" style="width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center top;display:block;border-radius:4px;border:4px solid #FCF8EF;box-shadow:0 24px 48px rgba(0,0,0,.4)"><span style="font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">New issue every month</span></div>
-    </div>
-  </section>
-
-  <section data-screen-label="Flip through" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;margin-bottom:36px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The magazine</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(36px,3.8vw,52px);line-height:1.08;font-weight:500;letter-spacing:-.01em;color:#3E3C3D">Flip through our previous issues</h2></div>
-    <div class="flip-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px">
-      <sc-for list="{{ flipIssues }}" as="m" hint-placeholder-count="6">
-        <a href="{{ m.href }}" style="display:flex;flex-direction:column;background:#17150F;color:#FCF8EF;border-radius:6px;overflow:hidden" style-hover="background:#4A1A23;color:#FCF8EF">
-          <div style="position:relative;padding:26px 20px 22px;display:flex;justify-content:center"><img src="{{ m.cover }}" alt="She &amp; Success, {{ m.month }} issue" loading="lazy" style="height:300px;width:auto;aspect-ratio:773/1000;object-fit:cover;object-position:center top;display:block;box-shadow:0 18px 40px rgba(0,0,0,.5)"><span aria-hidden="true" style="position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:34px;line-height:1">›</span></div>
-          <div style="display:flex;justify-content:space-between;gap:12px;padding:14px 20px;border-top:1px solid rgba(255,255,255,.16);font-size:16px"><span>{{ m.month }}</span><span style="color:#E8C877;font-weight:600">Flip through</span></div>
-        </a>
-      </sc-for>
-    </div>
-    <div style="display:flex;justify-content:center;margin-top:28px"><a href="/magazine/" style="display:inline-flex;align-items:center;height:50px;border:1px solid #3E3C3D;color:#3E3C3D;font-size:16px;font-weight:600;padding:0 22px;border-radius:4px" style-hover="background:#17150F;color:#FCF8EF">See every issue</a></div>
-  </section>
-
-  <section data-screen-label="Topic: Leadership" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Topic</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Leadership</h2></div>
-    <div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start">
-      <article style="flex:1.2 1 440px;min-width:0;display:flex;flex-direction:column;gap:14px">
-        <a href="{{ topicBLead.href }}" style="display:block;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#F2EADA"><img src="{{ topicBLead.big }}" alt="{{ topicBLead.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-        <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;text-wrap:pretty"><a href="{{ topicBLead.href }}">{{ topicBLead.t }}</a></h3>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:16.5px;line-height:1.55;color:#3E3C3D">{{ topicBLead.x }}</p>
-        <span style="font-size:16px;color:#6E675C">{{ topicBLead.d }}</span>
-      </article>
-      <div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column">
-        <sc-for list="{{ topicBRest }}" as="a" hint-placeholder-count="4">
-          <article style="display:grid;grid-template-columns:minmax(100px,140px) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #E3DACA">
-            <a href="{{ a.href }}" style="display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-            <div style="display:flex;flex-direction:column;gap:6px">
-              <h4 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:20px;line-height:1.3;font-weight:500;text-wrap:pretty"><a href="{{ a.href }}">{{ a.t }}</a></h4>
-              <span style="font-size:16px;color:#6E675C">{{ a.d }}</span>
-            </div>
-          </article>
-        </sc-for>
-        <button onClick="{{ openLeadership }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer;align-self:flex-start;margin-top:20px" style-hover="border-color:#3E3C3D">All leadership coverage →</button>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Explore by topic" style="margin-top:88px;background:#F2EADA;border-top:1px solid #E3DACA;border-bottom:1px solid #E3DACA">
-    <div style="max-width:1240px;margin:0 auto;padding:64px 20px">
-      <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Browse</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Explore by topic</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Pick a subject and dive in: interviews, guides and stories from Canadian women in business.</p></div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px">
-        <sc-for list="{{ exploreCards }}" as="c" hint-placeholder-count="6">
-          <a href="#" onClick="{{ c.onClick }}" style="background:#FCF8EF;border:1px solid #E3DACA;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s;color:#3E3C3D" style-hover="box-shadow:0 10px 28px rgba(23,21,15,.10);color:#3E3C3D">
-            <div style="position:relative;aspect-ratio:16/9;background:#F2EADA"><img src="{{ c.img }}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"><span style="position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:#FCF8EF;display:flex;align-items:center;justify-content:center;font-weight:600">↗</span></div>
-            <div style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1">
-              <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:26px;font-weight:500;letter-spacing:-.01em">{{ c.name }}</h3>
-              <p style="margin:0;font-size:16px;line-height:1.5;color:#3E3C3D">{{ c.desc }}</p>
-              <div style="margin-top:auto;padding-top:12px;border-top:1px solid #E3DACA;display:flex;flex-direction:column;gap:4px">
-                <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#6E675C">Latest</span>
-                <span style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.35;font-weight:600">{{ c.latest }}</span>
-              </div>
-            </div>
-          </a>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Entrepreneur spotlight" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="border:1px solid #E3DACA;border-radius:8px;overflow:hidden;display:flex;flex-wrap:wrap;background:#FCF8EF">
-      <div style="flex:1 1 460px;padding:48px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Entrepreneur Spotlight</span>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">The women behind Canada’s most inspiring businesses</h2>
-        <p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Every successful business begins with someone willing to solve a problem and build something meaningful. She &amp; Success shares the journeys, lessons and ambitions of women founders from communities across Canada.</p>
-        <div style="width:100%;border-top:1px solid #E3DACA;margin:8px 0 4px"></div>
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#6E675C">Featured Interview</span>
-        <h3 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:29px;line-height:1.22;font-weight:500;color:#3E3C3D;text-wrap:pretty">{{ spot.t }}</h3>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:16.5px;line-height:1.55;color:#3E3C3D">{{ spot.x }}</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
-          <a href="{{ spot.href }}" style="display:inline-flex;align-items:center;border:0;background:#B31E24;color:#fff;font:inherit;font-size:16px;font-weight:600;padding:13px 22px;border-radius:4px;cursor:pointer" style-hover="background:#17150F;color:#fff">Read the interview</a>
-          <button onClick="{{ openInterviews }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer" style-hover="border-color:#3E3C3D">Meet more entrepreneurs</button>
-        </div>
-      </div>
-      <div style="flex:1 1 380px;background:#F2EADA;padding:32px;display:flex;align-items:center;justify-content:center"><img src="{{ spot.big }}" alt="{{ spot.alt }}" loading="lazy" style="max-width:100%;height:auto;max-height:560px;display:block;border-radius:4px"></div>
-    </div>
-  </section>
-
-  <section id="tools" data-screen-label="Free tools" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Free tools</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Calculators built for Canadian rules</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Federal and provincial rates, updated for the current tax year. No sign-up.</p></div>
+<sc-if value="{{ showTools }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Tools page">
+  <section id="tools" data-screen-label="Free tools" style="max-width:1240px;margin:0 auto;padding:64px 20px 88px">
+    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Free tools</span><h1 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Calculators built for Canadian rules</h1><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Federal and provincial rates, updated for the current tax year. No sign-up.</p></div>
     <div role="tablist" aria-label="Calculators" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
       <sc-for list="{{ tools }}" as="t" hint-placeholder-count="3">
         <button role="tab" aria-selected="{{ t.sel }}" onClick="{{ t.onClick }}" style="text-align:left;font:inherit;cursor:pointer;background:{{ t.bg }};color:{{ t.fg }};border:1px solid {{ t.bd }};border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:6px" style-hover="border-color:#B31E24">
@@ -1286,102 +1052,7 @@ a:hover{color:#B31E24}
     </div>
   </section>
 
-  <section data-screen-label="Business Woman of the Month" style="margin-top:88px;background:#F2EADA;border-top:1px solid #E3DACA;border-bottom:1px solid #E3DACA">
-    <div style="max-width:1240px;margin:0 auto;padding:64px 20px;display:flex;flex-direction:column;gap:44px">
-      <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-        <a href="{{ bwLead.href }}" style="flex:1 1 420px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#F2EADA"><img src="{{ bwLead.big }}" alt="{{ bwLead.name }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-        <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-          <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Business Woman of the Month · <span>Latest profile, {{ bwLead.month }}</span></span>
-          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">{{ bwLead.name }}</h2>
-          <p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Each month, She &amp; Success profiles a Canadian businesswoman whose leadership, resilience and results are moving her industry forward.</p>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
-            <a href="{{ bwLead.href }}" style="display:inline-flex;align-items:center;border:0;background:#B31E24;color:#fff;font:inherit;font-size:16px;font-weight:600;padding:13px 22px;border-radius:4px;cursor:pointer" style-hover="background:#17150F;color:#fff">Read her story</a>
-            <a href="#" onClick="{{ toContact }}" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #E3DACA;background:#FCF8EF;color:#3E3C3D;font:inherit;font-size:16px;font-weight:600;padding:11px 18px;border-radius:4px;cursor:pointer" style-hover="border-color:#3E3C3D;color:#3E3C3D">Nominate someone</a>
-          </div>
-        </div>
-      </div>
-      <div>
-        <h3 style="margin:0 0 16px;font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#6E675C">Past honourees</h3>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:20px">
-          <sc-for list="{{ bwRest }}" as="a" hint-placeholder-count="5">
-            <a href="{{ a.href }}" style="display:flex;flex-direction:column;gap:8px;color:#3E3C3D">
-              <div style="aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#F2EADA"><img src="{{ a.img }}" alt="{{ a.name }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
-              <strong style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:16px">{{ a.name }}</strong>
-              <span style="font-size:16px;color:#6E675C">{{ a.month }}</span>
-            </a>
-          </sc-for>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Communities" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Communities</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Women building Canada</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Dedicated coverage of the founders and networks shaping Canadian business.</p></div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px 28px">
-      <sc-for list="{{ communities }}" as="c" hint-placeholder-count="4">
-        <div style="display:flex;flex-direction:column;gap:12px;border-top:3px solid #3E3C3D;padding-top:14px">
-          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:23px;font-weight:500;color:#3E3C3D">{{ c.name }}</h3>
-          <a href="{{ c.lead.href }}" style="display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#F2EADA"><img src="{{ c.lead.img }}" alt="{{ c.lead.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></a>
-          <h4 style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:20px;line-height:1.3;font-weight:500;text-wrap:pretty"><a href="{{ c.lead.href }}">{{ c.lead.t }}</a></h4>
-          <div style="display:flex;flex-direction:column">
-            <sc-for list="{{ c.links }}" as="l" hint-placeholder-count="2">
-              <a href="{{ l.href }}" style="font-size:16px;line-height:1.4;font-weight:600;color:#3E3C3D;padding:10px 0;border-top:1px solid #E3DACA">{{ l.t }}</a>
-            </sc-for>
-          </div>
-          <button onClick="{{ c.onClick }}" style="align-self:flex-start;border:0;background:transparent;padding:0;font:inherit;font-size:16px;font-weight:600;color:#B31E24;cursor:pointer">Explore stories →</button>
-        </div>
-      </sc-for>
-    </div>
-  </section>
-
-  <section data-screen-label="Podcast" style="margin-top:88px;background:#17150F;color:#fff">
-    <div style="max-width:1240px;margin:0 auto;padding:56px 20px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
-      <div style="flex:1 1 520px;display:flex;flex-direction:column;gap:14px">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">She &amp; Success Podcast</span>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em">Insights you can take <em style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#E8C877">anywhere</em></h2>
-        <p style="margin:0;font-family:Lora,Georgia,serif;font-size:18px;line-height:1.6;color:#E3DACA;max-width:620px">Candid conversations with Canadian women founders, executives and experts — the strategies, setbacks and lessons behind their success.</p>
-      </div>
-      <button onClick="{{ openPodcastPage }}" style="background:#FCF8EF;color:#3E3C3D;font-weight:600;font-size:16px;padding:14px 22px;border-radius:4px" style-hover="background:#E8C877;color:#3E3C3D">Explore all episodes →</button>
-      <div style="flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:8px">
-        <sc-for list="{{ episodesTop }}" as="a" hint-placeholder-count="3">
-          <a href="{{ a.href }}" style="display:flex;flex-direction:column;gap:12px;color:#FCF8EF" style-hover="color:#E8C877">
-            <div style="aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#2a2620"><img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
-            <span style="font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">Episode · {{ a.d }}</span>
-            <span style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.2;font-weight:500">{{ a.t }}</span>
-          </a>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <section data-screen-label="Events" style="max-width:1240px;margin:0 auto;padding:88px 20px 0">
-    <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:28px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Events &amp; Community</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Connect with Canada’s women in business</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">Recognition, community and opportunities to share your story.</p></div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
-      <a href="https://sheandsuccessawards.ca/" style="background:#FCF8EF;border:1px solid #E3DACA;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s;color:#3E3C3D" style-hover="box-shadow:0 10px 28px rgba(23,21,15,.10);color:#3E3C3D">
-        <div style="aspect-ratio:16/9;background:#F2EADA"><img src="https://sheandsuccess.ca/wp-content/uploads/2026/01/Azhar-1080jpg.jpeg" alt="She &amp; Success Awards" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div>
-        <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-          <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">National awards</span>
-          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:26px;font-weight:500">She &amp; Success Business Awards</h3>
-          <p style="margin:0;font-size:16px;line-height:1.5;color:#3E3C3D">Meet the 2026 winners, view the finalists, and get ready: the 2027 Awards are coming soon.</p>
-          <span style="font-size:16px;font-weight:600;color:#B31E24;margin-top:4px">Meet the 2026 winners →</span>
-        </div>
-      </a>
-      <a href="https://sheandsuccessfoundation.ca/" style="background:#FCF8EF;border:1px solid #E3DACA;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s;color:#3E3C3D;background:#F2EADA;padding:28px;gap:10px;justify-content:flex-end;min-height:280px" style-hover="box-shadow:0 10px 28px rgba(23,21,15,.10);color:#3E3C3D">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">Foundation</span>
-        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:29px;font-weight:500">She &amp; Success Foundation</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#3E3C3D">The community arm of She &amp; Success, supporting women entrepreneurs across Canada.</p>
-        <span style="font-size:16px;font-weight:600;color:#B31E24;margin-top:4px">Learn more →</span>
-      </a>
-      <a href="/contact-us/?topic=story" style="background:#FCF8EF;border:1px solid #E3DACA;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s;color:#fff;background:#B31E24;border-color:#B31E24;padding:28px;gap:10px;justify-content:flex-end;min-height:280px" style-hover="box-shadow:0 10px 28px rgba(23,21,15,.10);color:#fff">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#F2EADA">Contribute</span>
-        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:29px;font-weight:500">Share your story</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#FCF8EF">Pitch an interview, a feature or your expertise to the She &amp; Success editorial team.</p>
-        <span style="font-size:16px;font-weight:600;margin-top:4px">Submit a story →</span>
-      </a>
-    </div>
-  </section>
-
-  <section id="provinces" data-screen-label="Provinces" style="margin-top:88px;background:linear-gradient(120deg,#17150F 0%,#17150F 45%,#3A2C14 78%,#8A6512 115%)">
+  <section id="provinces" data-screen-label="Provinces" style="background:linear-gradient(120deg,#17150F 0%,#17150F 45%,#3A2C14 78%,#8A6512 115%)">
    <div style="max-width:1240px;margin:0 auto;padding:88px 20px">
     <div style="display:flex;flex-direction:column;gap:8px;max-width:760px;margin-bottom:36px"><span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#E8C877">Where you operate</span><h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#FCF8EF;text-wrap:pretty">Business in your province</h2><p style="margin:0;font-size:17px;line-height:1.55;color:#E3DACA;text-wrap:pretty">Sales tax, workers’ compensation, payroll tax and programs for women entrepreneurs — tracked province by province.</p></div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px">
@@ -1398,51 +1069,16 @@ a:hover{color:#B31E24}
     </div>
    </div>
   </section>
+  </div>
+</sc-if>
 
-  <section id="newsletter" data-screen-label="Newsletter" style="margin-top:88px;background:#F2EADA;border-top:1px solid #E3DACA">
-    <div style="max-width:1240px;margin:0 auto;padding:72px 20px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
-      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:16px">
-        <span style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#B31E24">The She &amp; Success Briefing · Free</span>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;margin:0;font-size:clamp(30px,2.8vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;color:#3E3C3D;text-wrap:pretty">Stories, funding and opportunities, in five minutes</h2>
-        <p style="margin:0;font-size:17px;line-height:1.55;color:#3E3C3D;text-wrap:pretty">One short email for Canadian women entrepreneurs. Tell us your province and we’ll skip what doesn’t apply.</p>
-        <ol style="list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:14px">
-          <li style="display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:baseline"><span style="font-size:20px;font-weight:600;color:#B31E24">01</span><span style="font-size:16px;line-height:1.45;color:#3E3C3D">Grant and financing intakes opening or closing soon</span></li>
-          <li style="display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:baseline"><span style="font-size:20px;font-weight:600;color:#B31E24">02</span><span style="font-size:16px;line-height:1.45;color:#3E3C3D">New interviews and the Business Woman of the Month</span></li>
-          <li style="display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:baseline"><span style="font-size:20px;font-weight:600;color:#B31E24">03</span><span style="font-size:16px;line-height:1.45;color:#3E3C3D">Events, awards and community opportunities across Canada</span></li>
-        </ol>
-      </div>
-      <div style="flex:1 1 460px;background:#FCF8EF;border:1px solid #E3DACA;border-radius:8px;padding:28px">
-        <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}">
-          <div role="status" style="display:flex;flex-direction:column;gap:8px"><strong style="font-size:20px;color:#3E3C3D">You’re on the list</strong><p style="margin:0;font-size:16px;color:#3E3C3D">Check your inbox to confirm your subscription.</p></div>
-        </sc-if>
-        <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
-          <form onSubmit="{{ onSubscribe }}" novalidate="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">First name<input value="{{ nlFirst }}" onInput="{{ onNlFirst }}" autocomplete="given-name" style="height:44px;border:1px solid #E3DACA;border-radius:4px;padding:0 12px;font:inherit;font-size:16px;background:#FCF8EF;color:#3E3C3D"></label>
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">Last name<input value="{{ nlLast }}" onInput="{{ onNlLast }}" autocomplete="family-name" style="height:44px;border:1px solid #E3DACA;border-radius:4px;padding:0 12px;font:inherit;font-size:16px;background:#FCF8EF;color:#3E3C3D"></label>
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D;grid-column:1/-1">Email address<input id="nl-email" type="email" value="{{ email }}" onInput="{{ onEmail }}" aria-invalid="{{ emailInvalid }}" autocomplete="email" style="height:44px;border:1px solid #E3DACA;border-radius:4px;padding:0 12px;font:inherit;font-size:16px;background:#FCF8EF;color:#3E3C3D"><span style="font-size:16px;font-weight:500;color:#B31E24;min-height:16px">{{ emailError }}</span></label>
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">Province
-              <select value="{{ nlProv }}" onChange="{{ onNlProv }}" style="height:44px;border:1px solid #E3DACA;border-radius:4px;padding:0 12px;font:inherit;font-size:16px;background:#FCF8EF;color:#3E3C3D;padding:0 10px"><option value="">Select a province</option><sc-for list="{{ taxOptions }}" as="o" hint-placeholder-count="13"><option value="{{ o.k }}">{{ o.name }}</option></sc-for></select>
-            </label>
-            <label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#3E3C3D">Business stage
-              <select value="{{ nlStage }}" onChange="{{ onNlStage }}" style="height:44px;border:1px solid #E3DACA;border-radius:4px;padding:0 12px;font:inherit;font-size:16px;background:#FCF8EF;color:#3E3C3D;padding:0 10px"><option value="">Select a stage</option><sc-for list="{{ stages }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for></select>
-            </label>
-            <label style="grid-column:1/-1;display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:16px;line-height:1.45;color:#3E3C3D;cursor:pointer">
-              <input type="checkbox" checked="{{ consent }}" onChange="{{ onConsent }}" style="width:18px;height:18px;margin:2px 0 0;accent-color:#B31E24">
-              <span>I agree to receive news and updates from She &amp; Success Business Magazine and can unsubscribe at any time.</span>
-            </label>
-            <span style="grid-column:1/-1;font-size:16px;color:#B31E24">{{ consentError }}</span>
-            <button type="submit" style="grid-column:1/-1;display:inline-flex;align-items:center;border:0;background:#B31E24;color:#fff;font:inherit;font-size:16px;font-weight:600;padding:13px 22px;border-radius:4px;cursor:pointer;justify-content:center;height:50px" style-hover="background:#17150F">Get the Briefing</button>
-            <span style="grid-column:1/-1;font-size:16px;color:#6E675C;text-align:center">Free to join. No spam. Unsubscribe anytime.</span>
-          </form>
-        </sc-if>
-      </div>
-    </div>
-  </section>
+<sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}">
+  {{ homePage }}
 </sc-if>
 </main>
 
 <footer style="background:#17150F;color:#E3DACA">
-  <div style="max-width:1240px;margin:0 auto;padding:64px 20px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:36px">
+  <div style="max-width:1320px;margin:0 auto;padding:64px 20px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:36px">
     <div style="display:flex;flex-direction:column;gap:16px;grid-column:span 2;min-width:0">
       <img src="assets/logo-light.png" alt="She &amp; Success Business Magazine" style="height:84px;width:auto;display:block;align-self:flex-start">
       <p style="margin:0;font-size:16px;line-height:1.6;max-width:420px">Canada’s business magazine for women entrepreneurs: practical news, interviews and stories to help you start, run and grow.</p>
@@ -1458,8 +1094,8 @@ a:hover{color:#B31E24}
       <a href="#" onClick="{{ fNews }}" style="color:#E3DACA;font-size:16px">Latest News</a>
       <a href="#" onClick="{{ fInterviews }}" style="color:#E3DACA;font-size:16px">Interviews</a>
       <a href="#" onClick="{{ openPodcastPage }}" style="color:#E3DACA;font-size:16px">Podcast</a>
-      <a href="#tools" onClick="{{ fTools }}" style="color:#E3DACA;font-size:16px">Business Tools</a>
-      <a href="#provinces" onClick="{{ fProv }}" style="color:#E3DACA;font-size:16px">Provinces</a>
+      <a href="/tools/" style="color:#E3DACA;font-size:16px">Business Tools</a>
+      <a href="/tools/#provinces" style="color:#E3DACA;font-size:16px">Local Guides</a>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px">
       <h3 style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#fff;margin:0 0 4px">Company</h3>
@@ -1468,9 +1104,12 @@ a:hover{color:#B31E24}
       <a href="#" onClick="{{ footContact }}" style="color:#E3DACA;font-size:16px">Contact Us</a>
       <a href="https://sheandsuccessawards.ca/" style="color:#E3DACA;font-size:16px">Awards</a>
       <a href="https://sheandsuccessfoundation.ca/" style="color:#E3DACA;font-size:16px">Foundation</a>
+      <a href="/newsletter/" style="color:#E3DACA;font-size:16px">Newsletter</a>
+      <a href="/privacy-policy/" style="color:#E3DACA;font-size:16px">Privacy Policy</a>
+      <a href="/terms-of-use/" style="color:#E3DACA;font-size:16px">Terms of Use</a>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px">
-      <h3 style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#fff;margin:0 0 4px">Work With Us</h3>
+      <h3 style="font-size:16px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#fff;margin:0 0 4px">Partner &amp; advertise</h3>
       <a href="#" onClick="{{ toAdvertise }}" style="color:#E3DACA;font-size:16px">Advertise With Us</a>
       <a href="#" onClick="{{ openPartners }}" style="color:#E3DACA;font-size:16px">Strategic Partners</a>
       <a href="#" onClick="{{ openPartners }}" style="color:#E3DACA;font-size:16px">Media Partners</a>
@@ -1486,7 +1125,7 @@ a:hover{color:#B31E24}
     </div>
   </div>
   <div style="border-top:1px solid #3E3C3D">
-    <div style="max-width:1240px;margin:0 auto;padding:18px 20px;font-size:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+    <div style="max-width:1320px;margin:0 auto;padding:18px 20px;font-size:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
       <span>© 2026 She &amp; Success Business Magazine. All rights reserved.</span>
       <span style="display:flex;gap:16px;flex-wrap:wrap"><a href="/privacy-policy/" style="color:#E3DACA">Privacy Policy</a><a href="/terms-of-use/" style="color:#E3DACA">Terms of Use</a><span>A CanadianSME Media Network publication</span></span>
     </div>

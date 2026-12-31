@@ -11,8 +11,6 @@ const end = src.indexOf('</x-dc>')
 // Small, named edits to the design before converting (live data instead of fixed text, real asset paths).
 const PATCHES = [
   ['<span style="font-weight:600;color:#fff">Friday, December 4, 2026</span>', '<span style="font-weight:600;color:#fff">{{ today }}</span>'],
-  ['>November 2026 issue</h3>', '>{{ issueMonth }} issue</h3>'],
-  ['>Read on Issuu</a>', '>Read the issue</a>'],
   // Article "About the author" box: the article's own author (the design showed Kripa Anand's for one story).
   ['<img src="https://sheandsuccess.ca/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-08-at-12.46.32-PM-1-300x300.jpeg" alt="Kripa Anand"', '<img src="{{ art.authorImg }}" alt="{{ art.author }}"'],
   ['<strong style="font-size:18px;font-weight:600">Kripa Anand</strong>', '<strong style="font-size:18px;font-weight:600">{{ art.author }}</strong>'],

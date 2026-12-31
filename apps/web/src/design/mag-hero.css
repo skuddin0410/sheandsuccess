@@ -1,93 +1,30 @@
-/* The design PDF has no date/social bar above the menu (the social links stay in the footer). */
+/* Magazine header (black masthead on every page; review guide, 31 Dec 2026). The social links stay in the footer. */
 .mag-topbar{display:none}
-/* Magazine-only parts of the hero card and header (design PDF pages 1–4). */
-/* Line the header and hero up with the rest of the magazine's pages (1240px content column). */
-.mag-hc,.mag-xh{--hc-max:1344px}
-.mag-xh .xh-nav{gap:clamp(20px,4.3vw,62px)}
+.mag-xh{--hc-max:1440px;--xh-acc:#ED3237}
+.mag-xh .xh-in{height:104px;padding:0 80px}
+.mag-xh .xh-nav{gap:clamp(20px,2.9vw,44px)}
 .mag-xh .xh-item{position:relative;display:flex}
+.mag-xh .xh-nav button{min-height:44px;font-size:18px}
+.mag-xh .xh-tools{gap:28px}
+.mag-xh .xh-search{width:44px;height:44px}
+.xh-car{display:inline-block;width:7px;height:7px;margin:0 0 4px 9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.mag-xh button[aria-expanded=true] .xh-car{transform:rotate(225deg);margin-bottom:0}
 .mag-xh .xh-menu{position:absolute;top:calc(100% + 18px);left:-14px;background:#FCF8EF;color:#17150F;border:1px solid #E3DACA;border-top:3px solid #ED3237;box-shadow:0 18px 44px rgba(23,21,15,.22);padding:8px;display:grid;z-index:30}
 .mag-xh .xh-menu button{text-align:left;border:0;background:transparent;font:inherit;font-size:16px;font-weight:500;color:#17150F;padding:10px 12px;border-radius:2px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
 .mag-xh .xh-menu button::after{display:none}
 .mag-xh .xh-menu button:hover{background:#F2EADA;color:#B31E24}
-.mag-xh .xh-menu small{font-size:15px;font-weight:400;color:#6E675C}
-.mag-xh .xh-searchbar{border-top:1px solid var(--xh-rule,#E3DACA);background:#FCF8EF;color:#17150F}
-@media (max-width:1023.98px){.mag-xh .xh-search{display:none}}
-/* slide 1: photo in the middle on a soft studio backdrop, quote on the right */
-/* slide 2 */
-.mag-hc .mag2 .hc-media.r::before{width:34%}
-.mag-hc .mag2 .hc-h em{color:#FBF7F0}
-.mag-hc .mag2 .hc-copy{max-width:640px}
-.mag-hc .mag2 .hc-p{color:#FBF7F0}
-.mag-hc .hc-on-cream{--s-fg:#17150F;--s-mut:#4E4943;--s-acc:#E3343A;--s-rule:#E6DDCF;background:#FBF7F0;color:#17150F;max-width:none;padding-left:max(72px,calc((100vw - var(--hc-max,1444px))/2 + 72px));padding-right:max(72px,calc((100vw - var(--hc-max,1444px))/2 + 72px))}
-.mag-hc .mag2 .hc-side{padding-top:10px}
-/* slide 3 */
-.mag-hc .mag3 .hc-media.l::before{width:16%}
-.mag-hc .hc-covers{gap:20px 60px}
-.mag-hc .hc-covers .ne{width:14px;height:14px;color:#E3343A}
-.mag-hc .hc-side h2 em{font-style:italic}
+.mag-xh .xh-menu small{font-size:16px;font-weight:400;color:#6E675C}
+.mag-xh .xh-nav>*:last-child .xh-menu{left:auto;right:-14px}
+.mag-xh :focus-visible{outline-color:#E8C877}
+.mag-xh .xh-menu :focus-visible{outline-color:#B31E24}
+@media (max-width:1240px){.mag-xh .xh-in{padding:0 40px}}
+@media (max-width:1140px) and (min-width:1024px){.mag-xh .xh-nav button{font-size:16px}.mag-xh .xh-tools{gap:14px}.mag-xh .xh-in{gap:16px;padding:0 24px}}
 @media (max-width:1023.98px){
-  .mag-hc .hc-on-cream{padding:28px 20px}
-  .mag-hc[data-slide="1"] .hc-ctrl{background:#17150F}
+  .mag-xh .xh-in{height:84px;padding:0 24px}
+  .mag-xh .xh-logo img{width:184px;height:69px}
+  .mag-xh .xh-search{display:none}
+  .mag-xh .xh-mlink{color:#FCF8EF;font-size:17px;padding:10px 0}
+  .mag-xh .xh-burger{margin-right:-11px}
 }
-/* fine-tuning against the design */
-.mag-hc .hc-cols img{width:122px;height:106px}
-.mag-hc .hc-cols>a:nth-child(2) img{width:148px}
-.mag-hc .hc-cols .hc-t{font-size:clamp(22px,1.95vw,28px)}
-.mag-hc .mag2 .hc-side{grid-template-columns:minmax(380px,1fr) 2fr}
-.mag-hc .mag3{--panel:clamp(430px,34.6vw,520px);--strip:322px}
-.mag-hc .mag3 .hc-side{grid-template-columns:minmax(300px,.85fr) 2.6fr}
-@media (max-width:1023.98px){.mag-hc .mag3{--panel:auto;--strip:auto}.mag-hc[data-slide="2"] .hc-ctrl{top:auto}.mag-hc .mag2 .hc-side,.mag-hc .mag3 .hc-side{grid-template-columns:1fr}}
-/* Laptops and small desktops: no room for the quote beside the photo, so the photo takes the right side. */
-@media (min-width:1024px) and (max-width:1239.98px){
-}
-/* Dark-to-gold backdrop on all three slides (Dec 2026): deep brown on the text side, glowing to She & Success gold behind
-   the photo. Photos fade into it with a mask, so the gold shows through instead of a flat colour band. */
-.mag-hc .hc-slide{--s-bg:#17150F}
-.mag-hc .mag1 .hc-panel,.mag-hc .mag2 .hc-panel{background:radial-gradient(ellipse 62% 120% at 68% 50%,#C1911A 0%,#8A6514 34%,#3A2B10 66%,#17150F 100%)}
-.mag-hc .mag3 .hc-panel{background:radial-gradient(ellipse 62% 120% at 30% 50%,#C1911A 0%,#8A6514 34%,#3A2B10 66%,#17150F 100%)}
-.mag-hc .hc-media::before{display:none}
-.mag-hc .hc-media.r img{object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
-.mag-hc .hc-media.l img{object-position:50% 40%;-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 22%);mask-image:linear-gradient(270deg,transparent 0,#000 22%)}
-.mag-hc .hc-eb{color:#E2B23A}
-.mag-hc .hc-eb::after{background:#E2B23A}
-.mag-hc .hc-h em,.mag-hc h1 em{color:#E2B23A}
-.mag-hc .hc-btn{background:#C1911A;color:#17150F!important}
-@media (max-width:1023.98px){
-  .mag-hc .hc-media.r img,.mag-hc .hc-media.l img{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 18%);mask-image:linear-gradient(0deg,transparent 0,#000 18%)}
-}
-.mag-hc .mag3 .hc-media.l img{object-position:50% 0}
-
-/* Four slides, one layout (Kripa's edits, Dec 2026): her line on the left, the team photo on the right. */
-.mag-hc .mag-s .hc-panel{background:radial-gradient(ellipse 62% 120% at 68% 50%,#C1911A 0%,#8A6514 34%,#3A2B10 66%,#17150F 100%)}
-.mag-hc .mag-s .hc-copy{max-width:min(600px,46%)}
-.mag-hc .mag-s h1,.mag-hc .mag-s .hc-h{font-size:clamp(48px,5.4vw,82px);line-height:1}
-.mag-hc .mag-s .mag-long{font-size:clamp(34px,3.35vw,50px);line-height:1.12;letter-spacing:-.005em}
-.mag-hc .mag-s .hc-h em{color:#E2B23A}
-.mag-hc .mag1 .hc-media.r img{object-position:50% 22%}
-.mag-hc .mag2 .hc-media.r img{object-position:50% 60%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%);mask-image:linear-gradient(90deg,transparent 0,#000 12%)}
-.mag-hc .mag4 .hc-media.r img{object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%);mask-image:linear-gradient(90deg,transparent 0,#000 12%)}
-@media (max-width:1023.98px){
-  .mag-hc .mag-s .hc-copy{max-width:none}
-}
-@media (min-width:1024px){.mag-hc[data-slide="2"] .hc-ctrl{top:calc(clamp(430px,34.6vw,520px) - 76px)}}
-.mag-hc .mag3 .hc-media.r img{object-position:50% 0}
-@media (max-width:1023.98px){.mag-hc .mag-s .hc-inner{padding-bottom:26px}}
-/* Flip-through shelf: two covers per row on phones */
-@media (max-width:640px){
-  [data-screen-label="Flip through"] .flip-grid{grid-template-columns:1fr 1fr!important;gap:12px!important}
-  [data-screen-label="Flip through"] .flip-grid img{height:auto!important;width:100%!important}
-  [data-screen-label="Flip through"] .flip-grid a>div:first-child{padding:12px!important}
-  [data-screen-label="Flip through"] .flip-grid a>div:first-child>span,[data-screen-label="Flip through"] .flip-grid a>div:last-child>span:last-child{display:none}
-  [data-screen-label="Flip through"] .flip-grid a>div:last-child{padding:12px!important}
-}
-/* Slide 3 carries a headline and a supporting line, so it needs the full panel height */
-.mag-hc .mag3{--panel:clamp(520px,41vw,620px)}
-.mag-hc .mag3 .hc-p{max-width:460px}
-.mag-hc[data-slide="2"] .hc-ctrl{top:calc(var(--panel) - 76px)}
-.mag-hc .mag3 .hc-media.r img{object-position:50% 30%}
-/* Same strip height under every slide, so the hero never leaves a bar below the shorter ones */
-@media (min-width:1024px){
-  .mag-hc .mag-s{--strip:290px}
-  .mag-hc .mag-s .hc-strip{display:flex;flex-direction:column;justify-content:center}
-  .mag-hc .mag-s .hc-strip>*{width:100%}
-}
+@media (max-width:379.98px){.mag-xh .xh-in{padding:0 16px;gap:8px}.mag-xh .xh-tools{gap:4px}}
+@media (max-width:359.98px){.mag-xh .xh-mlink{display:none}}
