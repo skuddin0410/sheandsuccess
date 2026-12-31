@@ -318,7 +318,7 @@ export const siteEndpoints: Endpoint[] = [
       limit: 5000,
       depth: 1,
       pagination: false,
-      select: { ...CARD_SELECT, authors: true },
+      select: { ...CARD_SELECT, authors: true, readingTime: true, isEditorsPick: true, isFeatured: true, extras: { pullQuote: true } },
       ...PUBLIC,
     })
     const posts: IndexPost[] = (r.docs as Doc[]).map((d) => {
@@ -340,6 +340,11 @@ export const siteEndpoints: Endpoint[] = [
         big: mediaUrl(media, base, 'xlarge'),
         alt: mediaAlt(media) || str(d.title),
         a: rows(d.authors).length ? authorName(d) : '',
+        // Homepage extras, sent only when set so the list stays small.
+        ...(Number(d.readingTime) ? { m: Number(d.readingTime) } : {}),
+        ...(str(obj(d.extras)?.pullQuote) ? { q: str(obj(d.extras)?.pullQuote) } : {}),
+        ...(d.isEditorsPick ? { ep: true } : {}),
+        ...(d.isFeatured ? { f: true } : {}),
       }
     })
     // Newest She & Success issue on read.canadiansme.ca (the homepage's "Read the latest issue" links).

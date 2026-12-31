@@ -30,6 +30,7 @@ export const VIEW_PATH: Record<string, string> = {
   newsletter: '/newsletter/',
   about: '/about-us/',
   contact: '/contact-us/',
+  tools: '/tools/',
 }
 
 /** Category path (as in /category/<path>/) -> design view key, for the topic views above. */
@@ -50,6 +51,7 @@ export const PAGE_VIEW: Record<string, string> = {
   latest: 'latest',
   'meet-the-founders': 'founders',
   newsletter: 'newsletter',
+  tools: 'tools',
 }
 
 /** Province guide pages: WordPress slug -> design key. */

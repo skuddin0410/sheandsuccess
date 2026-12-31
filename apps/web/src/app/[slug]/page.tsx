@@ -19,6 +19,7 @@ const VIEW_META: Record<string, [string, string]> = {
   latest: ['Latest', 'The newest stories, interviews and news for Canadian women entrepreneurs.'],
   'meet-the-founders': ['Meet the Founders', 'Kripa Anand and SK Uddin: two journeys and one shared purpose behind She & Success Business Magazine.'],
   newsletter: ['Newsletter', 'Join the She & Success newsletter: the magazine, new interviews and opportunities for women entrepreneurs in your inbox.'],
+  tools: ['Tools & Local Guides', 'Free GST/HST, loan and break-even calculators, and business guides for all 13 provinces and territories.'],
   'advertise-with-us': ['Advertise With Us', 'Reach Canada’s women entrepreneurs through the She & Success magazine, website, podcast, awards and foundation.'],
 }
 

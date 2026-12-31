@@ -15,11 +15,21 @@ export class CmsNotFound extends Error {}
 async function site<T>(path: string, params: Record<string, string | number | undefined> = {}): Promise<T> {
   const url = new URL(`${cmsUrl()}/api/site/${path}`)
   for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== '') url.searchParams.set(k, String(v))
-  const res = await fetch(url, {
+  const load = () => fetch(url, {
     headers: { accept: 'application/json' },
     cache: 'no-store',
     signal: AbortSignal.timeout(process.env.NODE_ENV === 'production' ? 15_000 : 120_000),
   })
+  // One more try after a server error or a dropped connection (the CMS may be starting up).
+  const began = Date.now()
+  let res = await load().catch((e) => {
+    if (Date.now() - began > 8_000) throw e // it was a timeout: do not keep the reader waiting twice
+    return null
+  })
+  if (!res || res.status >= 500) {
+    await new Promise((r) => setTimeout(r, 600))
+    res = await load()
+  }
   if (res.status === 404) throw new CmsNotFound(url.pathname)
   if (!res.ok) throw new Error(`CMS ${res.status} for ${url.pathname}`)
   return (await res.json()) as T

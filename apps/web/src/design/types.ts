@@ -11,6 +11,11 @@ export type BootPost = {
   img: string
   big: string
   alt: string
+  /** Reading time, pull quote, Editor's pick, Featured (from the CMS). */
+  m?: number
+  q?: string
+  ep?: boolean
+  f?: boolean
 }
 
 export type BootArticle = {
@@ -38,10 +43,10 @@ export type Boot = {
   today: string
   issue: IndexData['issue']
   issues?: IndexData['issues']
-  /** The first four issues (oldest first), for the home page hero card. */
-  firstIssues?: IndexData['issues']
-  /** Issues before the latest one, for the home page's flip-through shelf. */
-  flipIssues?: IndexData['issues']
+  /** The three issues before the latest one, newest first, one per month (home page). */
+  previousIssues?: IndexData['issues']
+  /** Use the editorial picks (src/design/home/editorial.ts); false once they expire. */
+  usePicks?: boolean
   posts: BootPost[]
   query?: string
   provKey?: string
